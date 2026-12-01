@@ -104,7 +104,7 @@ brew install --cask brewforge/extras/tutti
 
 Tutti Remote 的 iPhone App 免费下载，遥控需要 Mac 端 Tutti Pro。
 
-**黑五首发价 US$8.99 含税买断，活动至太平洋时间 11 月 30 日结束。** 12 月 1 日起常规价为 US$19.99。提供 7 天 Pro 试用，每个授权同时激活 1 台 Mac，并提供 14 天退款。试用结束后，免费功能继续可用。[比较权益与购买 Pro](https://tutti.barrybarrywu.com/zh/#pricing)。
+**US$19.99 含税买断。**提供 7 天 Pro 试用，每个授权同时激活 1 台 Mac，并提供 14 天退款。试用结束后，免费功能继续可用。[比较权益与购买 Pro](https://tutti.barrybarrywu.com/zh/#pricing)。
 
 ## 更多控制方式
 
