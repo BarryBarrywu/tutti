@@ -104,7 +104,7 @@ brew install --cask brewforge/extras/tutti
 
 Tutti Remote 的 iPhone App 免费下载，遥控需要 Mac 端 Tutti Pro。
 
-**US$19.99 含税买断。**提供 7 天 Pro 试用，每个授权同时激活 1 台 Mac，并提供 14 天退款。试用结束后，免费功能继续可用。[比较权益与购买 Pro](https://tutti.barrybarrywu.com/zh/#pricing)。
+**单份 Pro 授权 US$19.99，两份独立授权 US$34.99，均为含税买断。**提供 7 天 Pro 试用，每个授权同时激活 1 台 Mac，并提供 14 天退款。试用结束后，免费功能继续可用。[比较权益与购买 Pro](https://tutti.barrybarrywu.com/zh/#pricing)。
 
 ## 更多控制方式
 
