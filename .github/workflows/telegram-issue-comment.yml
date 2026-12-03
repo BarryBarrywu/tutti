@@ -14,14 +14,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Send notification
-        uses: cbrgm/telegram-github-action@v1
-        with:
-          token: ${{ secrets.TELEGRAM_TOKEN }}
-          to: ${{ vars.TELEGRAM_SUPPORT_CHAT_ID }}
-          parse-mode: ""
-          message: |
-            New public Issue comment from @${{ github.event.comment.user.login }}
-
-            #${{ github.event.issue.number }} · ${{ github.event.issue.title }}
-            ${{ github.event.comment.html_url }}
-          disable-web-page-preview: true
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT_ID: ${{ vars.TELEGRAM_SUPPORT_CHAT_ID }}
+        run: |
+          message=$(jq -r '"New public Issue comment from @\(.comment.user.login)\n\n#\(.issue.number) · \(.issue.title)\n\(.comment.html_url)"' "$GITHUB_EVENT_PATH")
+          curl --fail --silent --show-error --output /dev/null \
+            --data-urlencode "chat_id=$CHAT_ID" \
+            --data-urlencode "text=$message" \
+            --data-urlencode 'link_preview_options={"is_disabled":true}' \
+            "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendMessage"

@@ -10,6 +10,9 @@ on:
         description: "Release tag to announce (e.g. v1.5.0)"
         required: true
 
+permissions:
+  contents: read
+
 jobs:
   notify:
     runs-on: ubuntu-latest
@@ -21,41 +24,35 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release download "$TAG" \
+          if [[ ! $TAG =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Expected a Tutti release tag (vX.Y.Z)" >&2
+            exit 1
+          fi
+          gh release download \
             --repo BarryBarrywu/tutti \
-            --pattern "*.zip" --pattern "*.dmg"
+            --pattern "Tutti-${TAG#v}.zip" --pattern "Tutti.dmg" -- "$TAG"
 
-      - name: Locate assets
-        id: assets
+      - name: Send announcement and installers
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT_ID: "-1003724503153" # @tuttiapp channel
         run: |
-          echo "zip=$(ls Tutti-*.zip)" >> "$GITHUB_OUTPUT"
-          echo "dmg=$(ls Tutti.dmg)" >> "$GITHUB_OUTPUT"
+          zip="Tutti-${TAG#v}.zip"
+          if [[ ! -f $zip || ! -f Tutti.dmg ]]; then
+            echo "Expected $zip and Tutti.dmg" >&2
+            exit 1
+          fi
 
-      # Keep this short: Telegram sendMessage caps at 4096 chars, and the full
-      # release notes blow past that. Announce + link; the notes live on GitHub.
-      - name: Send announcement
-        uses: cbrgm/telegram-github-action@v1
-        with:
-          token: ${{ secrets.TELEGRAM_TOKEN }}
-          to: "-1003724503153" # @tuttiapp channel
-          message: |
-            🎉 Tutti ${{ env.TAG }} is out
+          api="https://api.telegram.org/bot$TELEGRAM_TOKEN"
+          message=$(printf '🎉 Tutti %s is out\n\nhttps://github.com/BarryBarrywu/tutti/releases/tag/%s' "$TAG" "$TAG")
+          curl --fail --silent --show-error --output /dev/null \
+            --data-urlencode "chat_id=$CHAT_ID" \
+            --data-urlencode "text=$message" \
+            --data-urlencode 'link_preview_options={"is_disabled":true}' \
+            "$api/sendMessage"
 
-            https://github.com/BarryBarrywu/tutti/releases/tag/${{ env.TAG }}
-          disable-web-page-preview: true
-
-      - name: Send zip
-        uses: cbrgm/telegram-github-action@v1
-        with:
-          token: ${{ secrets.TELEGRAM_TOKEN }}
-          to: "-1003724503153" # @tuttiapp channel
-          media: ${{ steps.assets.outputs.zip }}
-          media-type: document
-
-      - name: Send dmg
-        uses: cbrgm/telegram-github-action@v1
-        with:
-          token: ${{ secrets.TELEGRAM_TOKEN }}
-          to: "-1003724503153" # @tuttiapp channel
-          media: ${{ steps.assets.outputs.dmg }}
-          media-type: document
+          for asset in "$zip" Tutti.dmg; do
+            curl --fail --silent --show-error --output /dev/null \
+              --form-string "chat_id=$CHAT_ID" --form "document=@$asset" \
+              "$api/sendDocument"
+          done
