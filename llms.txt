@@ -1,15 +1,20 @@
-# Tutti
+# Tutti Agent Setup Instructions
 
-> Sound and display control for Mac with multi-output playback, per-app volume and EQ, Presets, microphone switching, display brightness, and a bundled CLI and local stdio MCP server (`tutti`).
+> Tutti 2.2 is a Mac menu bar app for audio and display control. Multi-output playback, per-app volume, Turbo boost, App Route, local display brightness, and read-only CLI & MCP are free. Pro adds app effects (EQ, left/right balance, and Audio Units), output effects, recording input mixing, Presets, and controller and automation actions.
 
 Website: https://tutti.barrybarrywu.com/
 Docs: https://tutti.barrybarrywu.com/docs/#cli-mcp
 Releases: https://github.com/BarryBarrywu/tutti/releases
 Download (DMG): https://github.com/BarryBarrywu/tutti/releases/latest/download/Tutti.dmg
 
+## Which connection to use
+
+- **CLI & MCP** uses the signed `tutti` binary bundled with the app. The CLI and the local stdio MCP server connect on the same Mac without a pairing code or a LAN listener.
+- **Stream Deck** is a separate Local Controller with a one-time pairing code on the same Mac. **MIDI** is one-way CoreMIDI input and does not pair with Tutti. **Tutti Remote** on iPhone pairs over the local network. None of these is required for CLI or MCP.
+
 ## Install and connect for the user
 
-If you are an agent asked to install or connect Tutti on macOS (13.0+), follow these steps and tell the user what each command does before running it.
+If you are an agent asked to install or connect Tutti on macOS 13 or later, follow these steps and tell the user what each command does before running it.
 
 1. Check whether `/Applications/Tutti.app` is already installed.
    - With Homebrew (`command -v brew`), install a missing copy with `brew install --cask brewforge/extras/tutti`.
@@ -21,12 +26,13 @@ If you are an agent asked to install or connect Tutti on macOS (13.0+), follow t
    - Do not run `sudo ln -s` to modify `/usr/local/bin`. If the user wants `tutti` on `PATH`, point them to **Install** under **Settings → Controllers → CLI & MCP**.
    - Use the absolute path you found for the commands below.
 
-3. Connect the client.
+3. Connect the agent client.
    - Register a **local stdio MCP server** using the absolute path to `tutti` as `command` and `["mcp"]` as `args`.
-   - Install the **Agent Skill** with `npx skills add BarryBarrywu/tutti` for a compatible client, or read it offline with `tutti skill`.
+   - The **Agent Skill** covers everyday use after setup. Install it with `npx skills add BarryBarrywu/tutti` for a compatible client, or read it offline with `tutti skill`.
 
 4. Verify the connection with read-only diagnostics.
    - Start with `tutti doctor --json`. Use `tutti status --json` if you need to confirm live state.
+   - In Tutti 2.2, `doctor` and the MCP tool `tutti_doctor` report macOS privacy permissions through passive checks. They never prompt for access or grant it. If the report flags a permission, tell the user what is unavailable and what the report suggests. Let the user decide whether to grant access.
    - On exit `3` (`appNotRunning`), ask the user to open Tutti.
    - On exit `4` (`localControlDisabled`), ask the user to turn on **Allow Local Control** in **Settings → Controllers → CLI & MCP**.
    - On exit `0`, confirm the connection. Status, `watch`, and `doctor` are free. Control actions and CLI `--dry-run` require Tutti Pro.
