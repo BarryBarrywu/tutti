@@ -18,7 +18,7 @@
 <p align="center"><sub>No virtual audio driver or system extension</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="Tutti 2.0 in light and dark appearance: category navigation, multi-output audio with 6-band output EQ, headphone correction and Audio Unit effects, per-app volume, presets, and display brightness controls">
+  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="Tutti 2.2 in light and dark appearance, showing the Favorites panel with presets, grouped audio outputs and Now Playing">
 </p>
 
 ## What's new in Tutti 2.2

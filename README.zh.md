@@ -18,7 +18,7 @@
 <p align="center"><sub>无需虚拟音频驱动或系统扩展</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="Tutti 2.0 浅色与深色面板：分类导航、多设备输出与六段输出 EQ、耳机校正和 Audio Unit 效果链、单个 App 音量、预设与显示器亮度控制">
+  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="Tutti 2.2 浅色与深色外观，收藏面板中显示预设、音频输出分组和正在播放">
 </p>
 
 ## Tutti 2.2 新功能
