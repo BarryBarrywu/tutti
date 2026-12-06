@@ -2,7 +2,7 @@
 
 <p align="center"><img src="docs/screenshots/icon.png" width="80" alt="Tutti App 图标"></p>
 <h1 align="center">Tutti</h1>
-<p align="center"><strong>Mac 声音与显示器控制中心。</strong><br>一桌设备，一拍即合。</p>
+<p align="center"><strong>Mac 菜单栏里的音频与显示器控制工具。</strong><br>让耳机和音箱同时播放，为每个应用选择输出，在同一个面板调节显示器亮度。</p>
 
 <p align="center">
   <a href="https://github.com/BarryBarrywu/tutti/releases/latest/download/Tutti.dmg"><strong>下载 Mac 版</strong></a> ·
@@ -18,32 +18,24 @@
 <p align="center"><sub>无需虚拟音频驱动或系统扩展</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="Tutti 2.2 浅色与深色外观，收藏面板中显示预设、音频输出分组和正在播放">
+  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="浅色收藏面板显示工作台、观影预设和四个已选音频输出；深色显示器面板可调节亮度、分辨率和刷新率">
 </p>
 
-## Tutti 2.2 新功能
+## Tutti 可以做什么？
 
-已有 Pro 用户可免费升级 2.2。[查看更新说明](https://github.com/BarryBarrywu/tutti/releases)。
+- **让多个设备同时播放。** 在菜单栏勾选耳机和音箱，两边就能听到同一段音频。多设备同播和各设备音量调节在 macOS 13 及以上免费使用。
+- **音箱放音乐，耳机开会。** 在 macOS 14.4 及以上，Tutti 2.2 的免费应用路由可以把会议应用单独送到耳机。给音乐应用加均衡器、调左右平衡或加载 Audio Unit 需要 Pro。
+- **从工作桌切到家庭影院。** 在 macOS 15 及以上，可以免费调节受支持显示器的亮度。用 Pro 预设保存音频输出、音量和屏幕亮度，晚上切一次预设就能换到音箱并调暗屏幕。分辨率、刷新率和主显示器需手动切换。
 
-- **应用路由免费开放，原应用均衡器并入 Pro 应用效果链。** 现在可以免费为每个应用指定输出。新的应用效果链支持均衡器、左右平衡以及 Apple 和第三方 Audio Unit。旧版非平直的均衡器设置会自动迁移。未开通 Pro 时，迁移后的均衡器保持停用、保留参数，无需升级也可移除。
-- **Tutti Pro 支持 MIDI 控制器。** 用 12 款内置控制器模板或 MIDI Learn 绑定推子、旋钮和按钮。「当前前台应用」映射随前台应用切换，「追平后接管」会等推子追上当前音量后再接管。Tutti 通过 CoreMIDI 单向接收信号并显示原生屏幕提示，不驱动硬件 LED 或电动推子。
-- **Stream Deck 插件 1.0.0.0。** 插件作为本机控制器，仅与同一台 Mac 上的 Tutti 配对。按键可以调节音量、静音、改变显示器亮度和切换预设。Stream Deck+ 旋钮可以逐格微调，触控条会显示当前数值，并附有适用于 Stream Deck+ 的入门配置（Starter Profile）。插件正在 Elgato Marketplace 审核中，上架后可免费下载。控制操作需要 Tutti Pro。
-- **统一效果控件，设置可搜索。** 展开应用或输出设备可使用相同的效果控件，点击效果会打开对应的「声音处理」窗口。在设置中按 **⌘F** 即可搜索选项。「控制器」页面集中管理 iPhone 遥控、Stream Deck、MIDI 以及命令行与 MCP。
-- **播放和控制修复。** 输出设备启用 Audio Unit 时，打开或关闭终端等使用默认音频路由的应用不再导致播放短暂停顿。此次更新也改善了共享 Audio Unit 宿主异常后的恢复，修复快捷指令重复静音的行为，并让 CLI & MCP 诊断只检查隐私权限状态，不发起授权请求。
+## 安装
 
-## 为什么选择 Tutti？
+[下载最新版 DMG](https://github.com/BarryBarrywu/tutti/releases/latest/download/Tutti.dmg)，将 Tutti 拖入「应用程序」后打开。也可以使用 Homebrew：
 
-### 让每台音箱各司其职
+```bash
+brew install --cask brewforge/extras/tutti
+```
 
-多个输出一起播放，还能分别调整。可以把左声道交给一台音箱、右声道交给另一台，调整每台设备的左右平衡，或给较快的输出增加延迟，以匹配较慢的设备。延迟微调不能让蓝牙音频提前到达。
-
-### 声音和屏幕，一起切换场景
-
-用一个预设保存音频输出、音量、App 设置、显示器选择和亮度。看电影时使用音箱并调暗屏幕，工作时再恢复另一套输出与亮度，不必逐项重新设置。分辨率、刷新率和主显示器变更仍仅供本机手动控制，不保存进预设。
-
-### 坐在沙发上，也能控制整套设备
-
-通过局域网，用 iPhone 上的 [Tutti Remote](https://apps.apple.com/app/tutti-remote/id6788375184) 选择输出、调整设备和 App 音量、控制音乐播放或改变显示器亮度。
+点击菜单栏图标，选择要使用的输出；勾选多个设备即可一起播放，再统一或分别调整音量。Tutti 会自动检查更新，[版本说明](https://github.com/BarryBarrywu/tutti/releases)记录每次更新的变化。已有 Pro 用户可免费升级到 2.2。
 
 ## 日常控制，也在同一个面板
 
@@ -57,17 +49,9 @@
 
 ## Tutti 的日常用法
 
-### 下班后，把桌面切换成小影院
-
-工作时用耳机、保持适合阅读的屏幕亮度。晚上切换到提前保存的「电影」预设，换成音箱、恢复常用音量，同时调暗屏幕。坐到沙发上，再用 iPhone 调整声音和亮度。
-
 ### 自己用耳机听，学生跟着音箱练
 
 教学或排练时，让同一首伴奏同时从耳机和音箱播放：自己戴着耳机跟随音乐，学生听音箱练习。分别调整耳机与外放音量；如果两边存在时间差，可以给较快的输出增加延迟，再把常用组合保存成预设。
-
-### 音箱放音乐，耳机接电话
-
-通过免费的应用路由把会议应用指定到耳机，音乐仍通过音箱播放。两者的音量可以分开调，不用改 Mac 主音量。开通 Pro 后，即使多个应用共用同一个输出，也可以只给音乐应用加均衡器。
 
 ### 用一根推子控制眼前的应用
 
@@ -88,16 +72,6 @@
 Tutti 可以通过延后出声较快的一路，补偿设备之间相对固定的时间差，但不能让较慢的蓝牙音箱提前出声。部分蓝牙设备可能在切歌、暂停恢复、重连或连续播放时再次不同步，即使保存的延迟数值没有变化。如果反复调整仍无法保持同步，建议尝试有线连接或单设备播放。恢复已保存的设置和一次校准，都不代表之后会持续自动对齐。
 
 [了解蓝牙同步的限制](https://tutti.barrybarrywu.com/zh/blog/fix-bluetooth-audio-delay-mac/)
-
-## 安装
-
-[下载最新版 DMG](https://github.com/BarryBarrywu/tutti/releases/latest/download/Tutti.dmg)，将 Tutti 拖入「应用程序」后打开。也可以使用 Homebrew：
-
-```bash
-brew install --cask brewforge/extras/tutti
-```
-
-点击菜单栏图标，选择要使用的输出；勾选多个设备即可一起播放，再统一或分别调整音量。Tutti 会自动检查更新，[版本说明](https://github.com/BarryBarrywu/tutti/releases)记录每次更新的变化。
 
 ## 免费与 Pro
 
@@ -122,11 +96,11 @@ Tutti Remote 的 iPhone App 免费下载，遥控需要 Mac 端 Tutti Pro。
 
 ## 比较 Tutti、SoundSource、FineTune 与 BetterDisplay
 
-按实际工作流选择。Tutti 将音频与显示器控制放在一起，下面的工具也有 Tutti 未覆盖的能力。
+如果想用一个预设同时切换音箱和屏幕亮度，可以选 Tutti Pro。需要把 AirPlay 接收设备加入输出组，可看 SoundSource；想用开源工具调节单个应用的音量和路由，可看 FineTune；需要创建虚拟显示器或自定义分辨率，可看 BetterDisplay。
 
 | 使用需求 | Tutti | SoundSource 6 | FineTune | BetterDisplay 5 |
 |---|---|---|---|---|
-| 多设备同播 | 支持声道拆分、平衡与延迟微调 | 输出分组，含 AirPlay | 多设备路由 | 未列出 |
+| 多设备同播 | 同播免费；声道拆分、平衡与延迟微调需 Pro | 输出分组，含 AirPlay | 多设备路由 | 未列出 |
 | 单个应用音量、路由与效果 | 音量、Turbo 和应用路由免费。应用效果链需 Pro，支持均衡器、左右平衡和 Audio Unit | 音量、十段 EQ 与路由 | 音量、十段 EQ 与路由 | 未列出 |
 | 输出声音处理与音效 | 六段 EQ、离线耳机校正、Audio Unit 效果链 | 耳机均衡器、Audio Unit 音效 | AutoEQ 耳机校正 | 未列出 |
 | 录音输入混音 | Input Mix（立体声）与 Split Input（4 通道） | 未列出 | 未列出 | 未列出 |

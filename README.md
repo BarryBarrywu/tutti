@@ -2,7 +2,7 @@
 
 <p align="center"><img src="docs/screenshots/icon.png" width="80" alt="Tutti app icon"></p>
 <h1 align="center">Tutti</h1>
-<p align="center"><strong>Sound and display control for Mac.</strong><br>Bring your setup together.</p>
+<p align="center"><strong>Audio and display controls in the Mac menu bar.</strong><br>Play through headphones and speakers together, choose an output for each app, and adjust display brightness from the same panel.</p>
 
 <p align="center">
   <a href="https://github.com/BarryBarrywu/tutti/releases/latest/download/Tutti.dmg"><strong>Download for Mac</strong></a> ·
@@ -18,32 +18,24 @@
 <p align="center"><sub>No virtual audio driver or system extension</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="Tutti 2.2 in light and dark appearance, showing the Favorites panel with presets, grouped audio outputs and Now Playing">
+  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="Tutti Favorites with Work Desk and Movie Night presets and four selected audio outputs (light), alongside the Displays panel with brightness, resolution and refresh rate controls (dark)">
 </p>
 
-## What's new in Tutti 2.2
+## What can I do with Tutti?
 
-Existing Pro owners get 2.2 at no extra charge. [Read the release notes](https://github.com/BarryBarrywu/tutti/releases).
+- **Play the same audio on several devices.** Select headphones and speakers in the menu bar to hear the same track on both. Multi-output playback and individual output volumes are free on macOS 13 or later.
+- **Keep calls in your headphones while music plays on speakers.** On macOS 14.4 or later, free App Route in Tutti 2.2 lets you choose where each app plays. Adding EQ, left/right balance, or Audio Units to an app requires Pro.
+- **Switch from work to movie night.** Adjust brightness on supported displays for free on macOS 15 or later. With a Pro preset, recall your speakers, their volume, and a dimmer screen together. Resolution, refresh rate, and main-display selection are manual controls.
 
-- **App Route is now free, and App EQ moves into Pro app effects.** Choose an output for each app for free. The old inline EQ is now part of an effects chain with EQ, left/right balance, and Apple and third-party Audio Units. Tutti migrates existing non-flat EQ settings automatically. Without Pro, the migrated EQ stays off, keeps its settings, and you can remove it without upgrading.
-- **MIDI controllers for Tutti Pro.** Bind faders, knobs, and buttons with 12 built-in controller templates or MIDI Learn. A **Focus App** mapping follows the frontmost app, and **Pickup** waits until a fader matches the current level before taking over. Tutti receives MIDI through CoreMIDI and shows native on-screen feedback instead of driving hardware LEDs or motorized faders.
-- **Stream Deck plugin 1.0.0.0.** Pair the plugin as a Local Controller on the same Mac. Keys can change volume, mute, adjust display brightness, and switch Presets. Stream Deck+ dials make fine adjustments a step at a time and show the current value on the touch strip. A Starter Profile for Stream Deck+ is included. The plugin is under review on Elgato Marketplace and will be free to download. Control actions require Tutti Pro.
-- **Matching effects controls and settings search.** Apps and outputs now share the same effect controls and open a Sound Processing window for editing. Press **⌘F** in Settings to find an option. The **Controllers** page brings together iPhone Remote, Stream Deck, MIDI, and CLI & MCP.
-- **Playback and control fixes.** Opening or closing Terminal or another app on the default audio route no longer briefly interrupts playback when an output Audio Unit is active. This update also improves recovery from shared Audio Unit host failures, fixes repeated mute commands in Shortcuts, and makes CLI & MCP diagnostics check privacy permissions without requesting access.
+## Install
 
-## Why Tutti?
+[Download the latest DMG](https://github.com/BarryBarrywu/tutti/releases/latest/download/Tutti.dmg), move Tutti to Applications, and open it. Or install with Homebrew:
 
-### Give each speaker a part
+```bash
+brew install --cask brewforge/extras/tutti
+```
 
-Play through several outputs together, then tune them individually. Send the left channel to one speaker and the right to another, adjust each device's balance, or add delay to faster outputs to match a slower one. Delay tuning cannot make Bluetooth audio arrive sooner.
-
-### Switch your sound and screens together
-
-Save your audio outputs, volumes, app settings, display selection, and brightness as one preset. A movie setup can use your speakers and dimmer screens; a work setup can restore different outputs and brightness. Resolution, refresh rate, and main-display changes remain local manual controls and are not saved in presets.
-
-### Stay in control from the couch
-
-Use [Tutti Remote](https://apps.apple.com/app/tutti-remote/id6788375184) on your iPhone to choose outputs, adjust device and app volume, control music playback, or change display brightness over your local network.
+Click the menu bar icon and select the outputs you want to use. Select more than one for multi-output playback, then adjust the group volume or each output separately. Tutti checks for updates automatically; [release notes](https://github.com/BarryBarrywu/tutti/releases) describe what's changed. Existing Pro owners can upgrade to 2.2 at no extra charge.
 
 ## One panel for everyday controls
 
@@ -57,17 +49,9 @@ See the [full feature list and interactive demo](https://tutti.barrybarrywu.com/
 
 ## Tutti in your day
 
-### From work desk to movie night
-
-Work with headphones and screens set for reading. When it's time for a movie, switch to a preset you've saved to select your speakers, restore their volume, and dim your displays together. Once you're on the couch, adjust volume and brightness from your iPhone.
-
 ### Headphones for you, speakers for the lesson
 
 During a lesson or rehearsal, play the same backing track through headphones and speakers: follow the music in your headphones while students practice along with the speakers. Adjust headphone and speaker volume separately. If one output plays ahead of the other, add delay to the faster one, then save your usual setup as a preset.
-
-### Play music on speakers, keep calls in your headphones
-
-Use free App Route to send your meeting app to your headphones while music keeps playing through your speakers. Adjust either app’s volume without touching your Mac’s overall level. With Pro, you can also EQ just the music without changing how other apps sound, even if they share the same output.
 
 ### Keep one hand on a fader
 
@@ -88,16 +72,6 @@ Both adjustments can affect color accuracy; turn them off for color-critical edi
 Tutti can compensate for a relatively stable time difference by delaying the faster output. It cannot make a slower Bluetooth speaker play sooner. Some Bluetooth devices may fall out of sync after a track change, pause/resume, reconnection or during continuous playback, even when the saved setting stays the same. If adjustment does not hold, try a wired connection or use one output. Neither restoring a saved setting nor a one-time calibration guarantees ongoing synchronization.
 
 [Bluetooth synchronization limits](https://tutti.barrybarrywu.com/blog/fix-bluetooth-audio-delay-mac/)
-
-## Install
-
-[Download the latest DMG](https://github.com/BarryBarrywu/tutti/releases/latest/download/Tutti.dmg), move Tutti to Applications, and open it. Or install with Homebrew:
-
-```bash
-brew install --cask brewforge/extras/tutti
-```
-
-Click the menu bar icon and select the outputs you want to use. Select more than one for multi-output playback, then adjust the group volume or each output separately. Tutti checks for updates automatically; [release notes](https://github.com/BarryBarrywu/tutti/releases) describe what's changed.
 
 ## Free & Pro
 
@@ -122,11 +96,11 @@ Use the [Agent Setup Instructions](https://raw.githubusercontent.com/BarryBarryw
 
 ## Compare Tutti, SoundSource, FineTune, and BetterDisplay
 
-Choose by the workflow you need. Tutti combines audio and display controls; the alternatives below also offer capabilities outside Tutti's scope.
+Tutti Pro can recall speakers and display brightness in one preset. For output groups that include AirPlay receivers, see SoundSource. FineTune offers open-source per-app volume and routing. For virtual displays or custom resolutions, see BetterDisplay.
 
 | Workflow | Tutti | SoundSource 6 | FineTune | BetterDisplay 5 |
 |---|---|---|---|---|
-| Multi-output playback | Yes; stereo split, balance and delay tuning | Output groups, including AirPlay | Multi-device routing | Not listed |
+| Multi-output playback | Free playback. Pro adds stereo split, balance and delay tuning | Output groups, including AirPlay | Multi-device routing | Not listed |
 | Per-app volume, routing & effects | Volume, Turbo and App Route (Free). App effects (Pro) with EQ, left/right balance and Audio Units | Volume + 10-band EQ + routing | Volume + 10-band EQ + routing | Not listed |
 | Output processing & effects | 6-band EQ, offline headphone correction, Audio Unit chains | Headphone EQ, Audio Unit effects | AutoEQ headphone correction | Not listed |
 | Recording input mixing | Input Mix (stereo) & Split Input (4-ch) | Not listed | Not listed | Not listed |
