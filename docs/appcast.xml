@@ -6,6 +6,513 @@
         <description>Tutti release feed</description>
         <language>en</language>
         <item>
+            <title>2.2.0</title>
+            <pubDate>Mon, 07 Dec 2026 00:32:26 +0800</pubDate>
+            <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.2.0</link>
+            <sparkle:version>42</sparkle:version>
+            <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2 id="added"&gt;Added&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;MIDI controller support:&lt;/strong&gt; Control Tutti with
+physical faders, knobs, and buttons using 12 built-in controller
+templates or custom &lt;strong&gt;MIDI Learn&lt;/strong&gt; mappings. Target the
+&lt;strong&gt;Focus App&lt;/strong&gt; to follow whichever app is in front, and use
+&lt;strong&gt;Pickup&lt;/strong&gt; mode so faders wait to catch up to the current
+level before taking over. Tutti receives MIDI one-way via CoreMIDI with
+native on-screen feedback and does not send state back to hardware.
+(thanks Яков Тясто)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Stream Deck plugin:&lt;/strong&gt; Pair directly with Tutti as a
+local controller on the same Mac. Use keys for volume, display
+brightness, and Presets, or fine-tune levels with Stream Deck+ dials.
+The plugin is currently under review on Elgato Marketplace and will be
+available once published. (thanks Francis Arcas)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Free App Route and a new Pro app effects chain:&lt;/strong&gt;
+Pick the output device for each app for free. The old inline App EQ now
+lives inside a per-app Tutti Pro effects chain—expand any app in the
+menu bar to add and manage an equalizer, left/right balance, and Apple
+or third-party Audio Units, and edit them in their Sound Processing
+window. Any existing customized EQ settings migrate automatically;
+without Pro, migrated EQ stays disabled with its settings preserved, and
+you can remove it anytime without upgrading.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="changed"&gt;Changed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Unified menu bar effect controls:&lt;/strong&gt; Expanded app and
+output rows now share the same effect control layout and
+interactions.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Search in Settings and a reorganized Controllers
+page:&lt;/strong&gt; Press &lt;strong&gt;⌘F&lt;/strong&gt; to jump straight to any
+setting. The updated &lt;strong&gt;Controllers&lt;/strong&gt; page brings iPhone
+Remote, Stream Deck, MIDI, and CLI &amp;amp; MCP together in one place.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="fixed"&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed a brief playback pause when an app using the default audio
+route, such as Terminal, opened or closed while an Audio Unit was active
+on an output. (thanks 安竹)&lt;/li&gt;
+&lt;li&gt;Improved recovery after output effects or the shared Audio Unit host
+encounter an error, and made audio host shutdown more reliable.&lt;/li&gt;
+&lt;li&gt;Removed a stale retry prompt that could linger after deleting the
+last output effect.&lt;/li&gt;
+&lt;li&gt;CLI &amp;amp; MCP diagnostics now check macOS privacy permission status
+without prompting for access, and external controllers now share unified
+command handling.&lt;/li&gt;
+&lt;li&gt;Fixed Apple Shortcuts mute commands for output groups with a mix of
+muted and unmuted outputs, so repeating a mute command keeps the whole
+group muted.&lt;/li&gt;
+&lt;li&gt;The Raycast extension now notifies you when a command cannot be sent
+to Tutti.&lt;/li&gt;
+&lt;li&gt;Improved macOS privacy permission tracking and guidance for
+restoring access.&lt;/li&gt;
+&lt;li&gt;Fixed Input Mix test signal levels and made level meter updates more
+efficient.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.2.0/Tutti-2.2.0.zip" length="14254926" type="application/octet-stream" sparkle:edSignature="mm4w1TiPyk48gJATYQ7A6HVlHkppQPSfpK9LRK8I4bYLWDByoIXxJwWb4RsLflzuU9uQSrND0XkvKeMemDKXCA==" />
+        <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;MIDI 控制器支持&lt;/strong&gt;：用实体推子、旋钮和按钮直接控制
+Tutti。内置 12 款常见控制器模板，也支持通过 &lt;strong&gt;MIDI Learn&lt;/strong&gt;
+自由绑定。选择「当前前台应用」可自动跟随正在使用的
+App；开启「追平后接管」会等推子推到当前音量后再接管，避免音量突然跳变。基于
+CoreMIDI
+单向接收信号，调节时显示原生屏幕提示，不向硬件回传状态。（感谢用户 Яков
+Тясто）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Stream Deck 插件&lt;/strong&gt;：作为本机控制器直接与同一台 Mac
+上的 Tutti 配对。按键可调节音量、显示器亮度和切换预设，Stream Deck+
+旋钮支持精细微调。插件目前正在 Elgato Marketplace
+审核，上架后可使用。（感谢用户 Francis Arcas）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;应用路由免费开放，应用效果链归入
+Pro&lt;/strong&gt;：现在可以免费为每个应用指定输出设备。原本在应用行内调节的均衡器，现已升级为
+Tutti Pro
+的应用效果链——在菜单栏展开任意应用即可直接添加和管理均衡器、左右声道平衡，以及
+Apple 和第三方 Audio
+Unit，并可在对应的「声音处理」窗口中编辑。之前调过的均衡器设置会自动迁移；未开通
+Pro 时保持停用并保留原有参数，也可以随时移除。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="变更"&gt;变更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;统一菜单栏效果控件&lt;/strong&gt;：应用行与输出设备行展开后现已采用一致的效果控件布局与交互。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;设置搜索与全新「控制器」页面&lt;/strong&gt;：在设置中按
+&lt;strong&gt;⌘F&lt;/strong&gt; 即可快速定位选项；重组后的「控制器」页面将 iPhone
+遥控、Stream Deck、MIDI 以及 CLI &amp;amp; MCP 集中到一处管理。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修复"&gt;修复&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;修复输出设备启用 Audio Unit
+时，打开或关闭终端等使用默认音频路由的应用会导致播放短暂停顿的问题。（感谢用户安竹）&lt;/li&gt;
+&lt;li&gt;提升输出效果或共享 Audio Unit
+宿主异常后的恢复能力，并让音频宿主的退出关闭更稳定。&lt;/li&gt;
+&lt;li&gt;移除最后一个输出效果后，不再残留重试提示。&lt;/li&gt;
+&lt;li&gt;CLI 与 MCP
+诊断现在可在不弹出系统授权请求的情况下检查隐私权限状态；各外部控制入口现已共享统一的命令处理流程。&lt;/li&gt;
+&lt;li&gt;修复输出组中部分设备已静音、部分未静音时的 Apple
+快捷指令静音行为，重复执行静音命令现会保持整组静音。&lt;/li&gt;
+&lt;li&gt;Raycast 扩展在无法将命令发送到 Tutti 时，现在会明确提示。&lt;/li&gt;
+&lt;li&gt;改进 macOS 隐私权限的状态跟踪与重新授权指引。&lt;/li&gt;
+&lt;li&gt;修复输入混音（Input
+Mix）测试信号电平偏移，并提升电平表刷新效率。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;MIDI 控制器支援&lt;/strong&gt;：用實體推桿、旋鈕和按鈕直接控制
+Tutti。內建 12 款常見控制器範本，也支援透過 &lt;strong&gt;MIDI Learn&lt;/strong&gt;
+自由對應。選擇「目前前景應用程式」可自動跟隨使用中的
+App；開啟「追平後接管」會等推桿推到目前音量後才接管，避免音量突然跳動。透過
+CoreMIDI
+單向接收訊號，調整時顯示原生螢幕提示，不會將狀態回傳至硬體。（感謝使用者
+Яков Тясто）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Stream Deck 外掛&lt;/strong&gt;：作為本機控制器，直接與同一部 Mac
+上的 Tutti 配對。按鍵可調整音量、螢幕亮度和切換預設，Stream Deck+
+旋鈕支援精細微調。外掛目前正在 Elgato Marketplace
+審核，上架後即可使用。（感謝使用者 Francis Arcas）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;應用程式路由免費開放，App 效果鏈納入
+Pro&lt;/strong&gt;：現在可以免費為每個 App 指定輸出裝置。原本在 App
+列中調整的等化器，現已升級為 Tutti Pro 的 App 效果鏈——在選單列展開任意
+App 即可直接新增與管理等化器、左右聲道平衡，以及 Apple 和第三方 Audio
+Unit，並可在對應的「聲音處理」視窗中編輯。先前調整過的等化器設定會自動移轉；未開通
+Pro 時保持停用並保留原有參數，也能隨時移除。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="變更"&gt;變更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;統一選單列效果控制項&lt;/strong&gt;：App
+列與輸出裝置列展開後現已採用一致的效果控制項版面與互動方式。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;設定搜尋與全新「控制器」頁面&lt;/strong&gt;：在設定中按
+&lt;strong&gt;⌘F&lt;/strong&gt; 即可快速找到選項；重新整理的「控制器」頁面將 iPhone
+遙控、Stream Deck、MIDI 與 CLI &amp;amp; MCP 集中到同一處管理。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修復"&gt;修復&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;修正輸出裝置啟用 Audio Unit
+時，開啟或關閉「終端機」等使用預設音訊路由的 App
+會造成播放短暫中斷的問題。（感謝使用者安竹）&lt;/li&gt;
+&lt;li&gt;提升輸出效果或共用 Audio Unit
+主程式異常後的復原能力，並讓音訊主程式的關閉更穩定。&lt;/li&gt;
+&lt;li&gt;移除最後一個輸出效果後，不再殘留重試提示。&lt;/li&gt;
+&lt;li&gt;CLI 與 MCP
+診斷現在可在不跳出系統授權要求的情況下檢查隱私權限狀態；各外部控制入口現已共用統一的指令處理流程。&lt;/li&gt;
+&lt;li&gt;修正輸出組中部分裝置已靜音、部分未靜音時的 Apple
+捷徑靜音行為，重複執行靜音指令現會維持整組靜音。&lt;/li&gt;
+&lt;li&gt;Raycast 擴充功能在無法將指令傳送到 Tutti 時，現在會明確提示。&lt;/li&gt;
+&lt;li&gt;改善 macOS 隱私權限的狀態追蹤與重新授權指引。&lt;/li&gt;
+&lt;li&gt;修正輸入混音（Input
+Mix）測試訊號電平偏差，並提升電平表更新效率。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;MIDI コントローラ対応：&lt;/strong&gt;
+物理フェーダー、ノブ、ボタンで Tutti を操作できます。内蔵の 12
+種類のコントローラテンプレートに加え、&lt;strong&gt;MIDI Learn&lt;/strong&gt;
+での自由な割り当てにも対応。「最前面のアプリ」を対象にすればアクティブなアプリを自動で追従し、「ピックアップ」モードではフェーダーが現在の音量に追いつくまで反映を待って急な音量変化を防ぎます。CoreMIDI
+による一方向受信とネイティブの画面表示フィードバックに対応し、機器側への状態送信は行いません。（Яков
+Тясто さんに感謝）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Stream Deck プラグイン：&lt;/strong&gt; 同じ Mac 上の Tutti
+とローカルコントローラとして直接ペアリングできます。キーで音量やディスプレイ輝度の調整・プリセット切替ができ、Stream
+Deck+ のダイヤルで細かな微調整も可能です。現在 Elgato Marketplace
+で審査中で、公開後に利用できます。（Francis Arcas さんに感謝）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;アプリごとの出力先指定を無料化、Pro
+にアプリ用エフェクトチェーンを追加：&lt;/strong&gt;
+アプリごとに再生先の出力デバイスを無料で選べるようになりました。従来の行内イコライザは
+Tutti Pro
+のアプリ用エフェクトチェーンへ統合され、メニューバーで任意のアプリを展開してイコライザ、左右バランス、Apple
+製・サードパーティ製 Audio Unit
+を追加・管理し、対応する「サウンド処理」ウインドウで編集できます。調整済みの既存
+EQ 設定は自動で移行され、Pro
+未利用時は無効のまま設定を保持します（アップグレードせずに削除も可能）。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="変更"&gt;変更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;メニューバーのエフェクト操作を統一：&lt;/strong&gt;
+アプリ行と出力行を展開した際のエフェクト操作レイアウトと操作感を統一しました。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;設定内検索と刷新した「コントローラ」ページ：&lt;/strong&gt;
+設定画面で &lt;strong&gt;⌘F&lt;/strong&gt;
+を押して目的の項目をすぐ探せます。再構成された「コントローラ」ページに、iPhone
+リモート、Stream Deck、MIDI、CLI &amp;amp; MCP をまとめました。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修正"&gt;修正&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;出力で Audio Unit
+が動作しているときに、ターミナルなどデフォルトのオーディオ経路を使うアプリを開閉すると再生が一瞬途切れる問題を修正しました。（安竹
+さんに感謝）&lt;/li&gt;
+&lt;li&gt;出力エフェクトや共有 Audio Unit
+ホストでエラーが起きた後の復旧を改善し、オーディオホストの終了処理をより安定させました。&lt;/li&gt;
+&lt;li&gt;最後の出力エフェクトを削除した後も再試行の案内が残る問題を修正しました。&lt;/li&gt;
+&lt;li&gt;CLI &amp;amp; MCP の診断が、アクセス許可を求めずに macOS
+のプライバシー権限状態を確認できるようになりました。外部コントローラのコマンド処理も統一しています。&lt;/li&gt;
+&lt;li&gt;ミュート中の出力とそうでない出力が混在するグループでも、Apple
+ショートカットのミュートを繰り返した際にグループ全体のミュートが維持されるよう修正しました。&lt;/li&gt;
+&lt;li&gt;Raycast 拡張機能で Tutti
+にコマンドを送信できなかった場合に、明確に通知するようにしました。&lt;/li&gt;
+&lt;li&gt;macOS
+のプライバシー権限状態の追跡と、アクセス復旧の案内を改善しました。&lt;/li&gt;
+&lt;li&gt;入力ミックスのテスト信号レベルを修正し、レベルメーターの更新効率を高めました。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;MIDI 컨트롤러 지원:&lt;/strong&gt; 물리 페이더, 노브, 버튼으로
+Tutti를 바로 제어하세요. 기본 제공 12종 컨트롤러 템플릿 또는
+&lt;strong&gt;MIDI Learn&lt;/strong&gt;으로 원하는 동작을 매핑할 수 있습니다. ‘현재
+포커스된 앱’을 지정하면 맨 앞 앱을 자동으로 따라가고, ‘픽업’ 모드는
+페이더가 현재 음량에 맞춰질 때까지 기다려 음량이 갑자기 튀는 것을 막아
+줍니다. CoreMIDI 단방향 수신과 네이티브 화면 피드백을 지원하며
+하드웨어로 상태를 보내지는 않습니다. (Яков Тясто 님께 감사드립니다)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Stream Deck 플러그인:&lt;/strong&gt; 같은 Mac의 Tutti와 로컬
+컨트롤러로 바로 페어링됩니다. 키로 음량, 디스플레이 밝기, 프리셋을
+조작하고 Stream Deck+ 다이얼로 세밀하게 조절할 수 있습니다. 플러그인은
+현재 Elgato Marketplace에서 심사 중이며 출시 후 바로 사용할 수 있습니다.
+(Francis Arcas 님께 감사드립니다)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;무료 앱 라우팅과 새로운 Pro 앱 효과 체인:&lt;/strong&gt; 이제
+앱마다 재생할 출력 기기를 무료로 지정할 수 있습니다. 기존 앱 행의
+이퀄라이저는 Tutti Pro의 앱별 효과 체인으로 확장되어 메뉴 막대에서
+원하는 앱을 펼쳐 이퀄라이저, 좌우 밸런스, Apple 및 타사 Audio Unit을
+직접 추가·관리하고 ‘사운드 처리’ 윈도우에서 편집할 수 있습니다. 조정해
+둔 기존 EQ 설정은 자동으로 이전되며, Pro 미사용 시 꺼진 상태로 설정이
+보존되고 업그레이드 없이 언제든 삭제할 수 있습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="변경-사항"&gt;변경 사항&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;메뉴 막대 효과 컨트롤 통일:&lt;/strong&gt; 앱과 출력 행을 펼쳤을
+때 동일한 효과 컨트롤 레이아웃과 조작 방식을 사용하도록
+통일했습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;설정 검색과 새로 정리된 ‘컨트롤러’ 페이지:&lt;/strong&gt; 설정에서
+&lt;strong&gt;⌘F&lt;/strong&gt;를 눌러 원하는 항목을 빠르게 찾으세요. 재구성된
+‘컨트롤러’ 페이지에 iPhone 리모트, Stream Deck, MIDI, CLI &amp;amp; MCP를
+한곳으로 모았습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="수정-사항"&gt;수정 사항&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;출력에서 Audio Unit을 사용하는 동안 터미널처럼 기본 오디오 경로를
+쓰는 앱을 열거나 닫을 때 재생이 잠깐 끊기던 문제를 수정했습니다. (安竹
+님께 감사드립니다)&lt;/li&gt;
+&lt;li&gt;출력 효과 또는 공유 Audio Unit 호스트 오류 발생 후 복구 동작을
+개선하고 오디오 호스트 종료를 더 안정화했습니다.&lt;/li&gt;
+&lt;li&gt;마지막 출력 효과를 삭제한 뒤에도 재시도 안내가 남던 문제를
+수정했습니다.&lt;/li&gt;
+&lt;li&gt;CLI 및 MCP 진단이 접근 권한을 요청하지 않고도 macOS 개인정보 보호
+권한 상태를 확인할 수 있으며, 외부 컨트롤러의 명령 처리도 하나로
+통일했습니다.&lt;/li&gt;
+&lt;li&gt;음소거된 출력과 활성 출력이 섞인 그룹에서 Apple 단축어 음소거 명령을
+반복해도 그룹 전체의 음소거가 유지되도록 수정했습니다.&lt;/li&gt;
+&lt;li&gt;Raycast 확장 프로그램이 Tutti로 명령을 보내지 못했을 때 이제 명확히
+알려 줍니다.&lt;/li&gt;
+&lt;li&gt;macOS 개인정보 보호 권한 상태 추적과 접근 복구 안내를
+개선했습니다.&lt;/li&gt;
+&lt;li&gt;입력 믹스(Input Mix) 테스트 신호 레벨을 바로잡고 레벨 미터 갱신
+효율을 높였습니다.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Prise en charge des contrôleurs MIDI :&lt;/strong&gt; Pilotez
+Tutti avec vos faders, potentiomètres et boutons grâce à 12 modèles de
+contrôleurs intégrés ou vos propres associations via &lt;strong&gt;MIDI
+Learn&lt;/strong&gt;. La cible &lt;strong&gt;App au premier plan&lt;/strong&gt; suit l’app
+active, et le mode &lt;strong&gt;Rattrapage&lt;/strong&gt; attend que votre fader
+rejoigne le niveau actuel avant de prendre la main. Tutti reçoit les
+signaux MIDI de manière unidirectionnelle via CoreMIDI avec un retour
+natif à l’écran, sans renvoyer d’état au matériel. (merci à Яков
+Тясто)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Plugin Stream Deck :&lt;/strong&gt; Associez-le directement à
+Tutti comme contrôleur local sur le même Mac. Réglez le volume, la
+luminosité de l’écran et les préréglages avec les touches, ou affinez
+les niveaux avec les molettes du Stream Deck+. Le plugin est en cours de
+validation sur Elgato Marketplace et sera disponible dès sa publication.
+(merci à Francis Arcas)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Routage par app gratuit et nouvelle chaîne d’effets Pro
+:&lt;/strong&gt; Choisissez gratuitement la sortie audio de chaque app.
+L’ancien égaliseur intégré à la ligne de l’app rejoint une chaîne
+d’effets dédiée à chaque app dans Tutti Pro : dépliez n’importe quelle
+app dans la barre des menus pour ajouter et gérer un égaliseur, la
+balance gauche/droite ainsi que des Audio Units Apple ou tierces, et les
+modifier dans leur fenêtre &lt;strong&gt;Traitement du son&lt;/strong&gt;. Vos
+réglages d’égalisation personnalisés sont transférés automatiquement ;
+sans Pro, l’égaliseur transféré reste désactivé tout en conservant ses
+réglages, et vous pouvez le supprimer à tout moment sans passer à
+Pro.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="modifications"&gt;Modifications&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Commandes d’effets unifiées dans la barre des menus
+:&lt;/strong&gt; Les lignes des apps et des sorties partagent désormais la
+même disposition et les mêmes interactions une fois dépliées.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Recherche dans les réglages et page Contrôleurs repensée
+:&lt;/strong&gt; Appuyez sur &lt;strong&gt;⌘F&lt;/strong&gt; pour accéder directement à un
+réglage. La nouvelle page &lt;strong&gt;Contrôleurs&lt;/strong&gt; regroupe la
+télécommande iPhone, Stream Deck, MIDI et CLI &amp;amp; MCP au même
+endroit.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="corrections"&gt;Corrections&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Correction d’une brève interruption de lecture à l’ouverture ou à la
+fermeture d’une app utilisant le routage audio par défaut, comme
+Terminal, lorsqu’une Audio Unit était active sur une sortie. (merci à
+安竹)&lt;/li&gt;
+&lt;li&gt;Amélioration de la reprise après une erreur des effets de sortie ou
+de l’hôte Audio Unit partagé, avec un arrêt plus fiable de l’hôte
+audio.&lt;/li&gt;
+&lt;li&gt;Suppression d’une invite de nouvelle tentative qui pouvait rester
+affichée après le retrait du dernier effet de sortie.&lt;/li&gt;
+&lt;li&gt;Les diagnostics CLI &amp;amp; MCP vérifient désormais l’état des
+autorisations de confidentialité macOS sans demander l’accès, et les
+contrôleurs externes partagent le même traitement des commandes.&lt;/li&gt;
+&lt;li&gt;Correction des commandes de mise en sourdine via Raccourcis d’Apple
+pour les groupes mêlant sorties coupées et actives : répéter la commande
+laisse désormais tout le groupe en sourdine.&lt;/li&gt;
+&lt;li&gt;L’extension Raycast vous prévient désormais lorsqu’une commande ne
+peut pas être envoyée à Tutti.&lt;/li&gt;
+&lt;li&gt;Amélioration du suivi des autorisations de confidentialité macOS et
+des conseils pour rétablir l’accès.&lt;/li&gt;
+&lt;li&gt;Correction des niveaux du signal de test du mixage d’entrée et mise
+à jour plus efficace des indicateurs de niveau.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;MIDI-Controller-Unterstützung:&lt;/strong&gt; Steuere Tutti direkt
+mit Fadern, Drehreglern und Tasten – über 12 integrierte
+Controller-Vorlagen oder eigene &lt;strong&gt;MIDI Learn&lt;/strong&gt;-Zuordnungen.
+Das Ziel &lt;strong&gt;App im Vordergrund&lt;/strong&gt; folgt automatisch der
+aktiven App, und der Modus &lt;strong&gt;Abholen&lt;/strong&gt; wartet, bis der
+Fader den aktuellen Pegel erreicht, bevor er übernimmt. Tutti empfängt
+MIDI einseitig über CoreMIDI mit nativem On-Screen-Feedback und sendet
+keinen Status an die Hardware zurück. (Danke an Яков Тясто)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Stream Deck-Plugin:&lt;/strong&gt; Kopple das Plugin direkt als
+lokalen Controller mit Tutti auf demselben Mac. Nutze Tasten für
+Lautstärke, Bildschirmhelligkeit und Presets oder die Drehregler des
+Stream Deck+ für Feinanpassungen. Das Plugin wird derzeit im Elgato
+Marketplace geprüft und ist nach der Veröffentlichung verfügbar. (Danke
+an Francis Arcas)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Kostenloses App-Routing und neue Pro-Effektkette für
+Apps:&lt;/strong&gt; Wähle für jede App kostenlos die Audioausgabe. Der
+frühere Inline-EQ lebt jetzt in einer eigenen App-Effektkette in Tutti
+Pro – klappe eine beliebige App in der Menüleiste auf, um Equalizer,
+Links-/Rechts-Balance sowie Apple- und Drittanbieter-Audio Units
+hinzuzufügen, zu verwalten und im zugehörigen Fenster
+&lt;strong&gt;Klangverarbeitung&lt;/strong&gt; zu bearbeiten. Bereits angepasste
+EQ-Einstellungen werden automatisch übernommen; ohne Pro bleibt der
+übernommene EQ deaktiviert, behält seine Werte und lässt sich jederzeit
+ohne Upgrade entfernen.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="geändert"&gt;Geändert&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Einheitliche Effektsteuerung in der Menüleiste:&lt;/strong&gt;
+Aufgeklappte App- und Ausgabezeilen teilen sich jetzt dasselbe Layout
+und dieselbe Bedienung für Effektregler.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Suche in den Einstellungen und neu geordnete
+Controller-Seite:&lt;/strong&gt; Drücke &lt;strong&gt;⌘F&lt;/strong&gt;, um direkt zu
+einer Einstellung zu springen. Die überarbeitete Seite
+&lt;strong&gt;Controller&lt;/strong&gt; bündelt iPhone-Fernbedienung, Stream Deck,
+MIDI sowie CLI &amp;amp; MCP an einem Ort.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="behoben"&gt;Behoben&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Eine kurze Wiedergabeunterbrechung wurde behoben, die auftreten
+konnte, wenn eine App mit Standard-Audioausgabe wie Terminal geöffnet
+oder geschlossen wurde, während auf einer Ausgabe eine Audio Unit aktiv
+war. (Danke an 安竹)&lt;/li&gt;
+&lt;li&gt;Verbesserte Wiederherstellung nach Fehlern in Ausgabe-Effekten oder
+dem gemeinsamen Audio-Unit-Host sowie zuverlässigeres Beenden des
+Audio-Hosts.&lt;/li&gt;
+&lt;li&gt;Ein veralteter Hinweis zum erneuten Versuch bleibt nach dem
+Entfernen des letzten Ausgabe-Effekts nicht mehr stehen.&lt;/li&gt;
+&lt;li&gt;CLI- &amp;amp; MCP-Diagnosen prüfen den Status der
+macOS-Datenschutzberechtigungen jetzt ohne Zugriffsanfrage, und externe
+Controller nutzen eine einheitliche Befehlsverarbeitung.&lt;/li&gt;
+&lt;li&gt;Korrigierte Stummschalt-Kurzbefehle in Apple Kurzbefehle für
+Ausgabegruppen mit gemischtem Stumm-Status: Ein wiederholter Befehl hält
+nun die gesamte Gruppe stumm.&lt;/li&gt;
+&lt;li&gt;Die Raycast-Erweiterung weist dich jetzt darauf hin, wenn ein Befehl
+nicht an Tutti gesendet werden kann.&lt;/li&gt;
+&lt;li&gt;Verbesserte Erkennung von macOS-Datenschutzberechtigungen und
+klarere Hinweise zur Wiederherstellung des Zugriffs.&lt;/li&gt;
+&lt;li&gt;Pegel der Eingangsmix-Testsignale korrigiert und die Aktualisierung
+der Pegelanzeigen effizienter gemacht.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Supporto controller MIDI:&lt;/strong&gt; Controlla Tutti con
+fader, manopole e pulsanti fisici usando 12 modelli di controller
+integrati o mappature personalizzate con &lt;strong&gt;MIDI Learn&lt;/strong&gt;. La
+destinazione &lt;strong&gt;App in primo piano&lt;/strong&gt; segue l’app attiva e la
+modalità &lt;strong&gt;Aggancio&lt;/strong&gt; attende che il fader raggiunga il
+livello attuale prima di subentrare. Tutti riceve MIDI in modo
+unidirezionale tramite CoreMIDI con feedback nativo su schermo, senza
+inviare stati all’hardware. (grazie a Яков Тясто)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Plugin Stream Deck:&lt;/strong&gt; Abbinalo direttamente a Tutti
+come controller locale sullo stesso Mac. Usa i tasti per volume,
+luminosità dello schermo e preset, oppure regola i livelli con
+precisione tramite le manopole di Stream Deck+. Il plugin è attualmente
+in fase di revisione su Elgato Marketplace e sarà disponibile una volta
+pubblicato. (grazie a Francis Arcas)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Routing per app gratuito e nuova catena di effetti
+Pro:&lt;/strong&gt; Scegli gratuitamente il dispositivo di uscita per ogni
+app. Il vecchio equalizzatore integrato nella riga dell’app entra ora
+nella catena di effetti per app di Tutti Pro: espandi qualsiasi app
+nella barra dei menu per aggiungere e gestire equalizzatore,
+bilanciamento sinistra/destra e Audio Unit Apple o di terze parti,
+modificandoli nella relativa finestra &lt;strong&gt;Elaborazione del
+suono&lt;/strong&gt;. Le impostazioni EQ personalizzate vengono trasferite
+automaticamente; senza Pro l’EQ trasferito resta disattivato con i suoi
+parametri intatti e può essere rimosso in qualsiasi momento senza
+aggiornare.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="modifiche"&gt;Modifiche&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Controlli effetti uniformi nella barra dei menu:&lt;/strong&gt; Le
+righe espanse di app e uscite condividono ora lo stesso layout e le
+stesse interazioni per i controlli degli effetti.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ricerca nelle impostazioni e pagina Controller
+riorganizzata:&lt;/strong&gt; Premi &lt;strong&gt;⌘F&lt;/strong&gt; per andare subito a
+qualsiasi impostazione. La pagina &lt;strong&gt;Controller&lt;/strong&gt; aggiornata
+riunisce Telecomando iPhone, Stream Deck, MIDI e CLI &amp;amp; MCP in un
+unico posto.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="correzioni"&gt;Correzioni&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Risolta una breve pausa nella riproduzione all’apertura o alla
+chiusura di un’app che usa il routing audio predefinito, come Terminale,
+mentre un’Audio Unit era attiva su un’uscita. (grazie a 安竹)&lt;/li&gt;
+&lt;li&gt;Migliorato il ripristino dopo un errore degli effetti di uscita o
+dell’host Audio Unit condiviso, rendendo più affidabile la chiusura
+dell’host audio.&lt;/li&gt;
+&lt;li&gt;Rimosso l’avviso di nuovo tentativo che poteva rimanere visibile
+dopo aver eliminato l’ultimo effetto di uscita.&lt;/li&gt;
+&lt;li&gt;La diagnostica CLI &amp;amp; MCP ora verifica lo stato delle
+autorizzazioni di privacy di macOS senza richiedere l’accesso, e i
+controller esterni condividono una gestione comandi unificata.&lt;/li&gt;
+&lt;li&gt;Risolto il comando di silenziamento di Comandi Rapidi di Apple per i
+gruppi con uscite sia silenziate sia attive: ripetere il comando
+mantiene ora silenziato l’intero gruppo.&lt;/li&gt;
+&lt;li&gt;L’estensione Raycast ora ti avvisa quando non riesce a inviare un
+comando a Tutti.&lt;/li&gt;
+&lt;li&gt;Migliorati il rilevamento delle autorizzazioni di privacy di macOS e
+le indicazioni per ripristinare l’accesso.&lt;/li&gt;
+&lt;li&gt;Corretti i livelli dei segnali di prova del mix di ingresso e reso
+più efficiente l’aggiornamento degli indicatori di livello.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Compatibilidad con controladores MIDI:&lt;/strong&gt; Controla
+Tutti con deslizadores, mandos y botones físicos mediante 12 plantillas
+de controlador integradas o asignaciones personalizadas con &lt;strong&gt;MIDI
+Learn&lt;/strong&gt;. El destino &lt;strong&gt;App en primer plano&lt;/strong&gt; sigue a
+la app activa, y el modo &lt;strong&gt;Captura&lt;/strong&gt; espera a que el
+deslizador alcance el nivel actual antes de tomar el control. Tutti
+recibe MIDI de forma unidireccional por CoreMIDI con aviso nativo en
+pantalla y no envía estado de vuelta al hardware. (gracias a Яков
+Тясто)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Plugin de Stream Deck:&lt;/strong&gt; Vincúlalo directamente con
+Tutti como controlador local en el mismo Mac. Usa las teclas para
+controlar volumen, brillo de pantalla y presets, o ajusta los niveles
+con precisión desde los diales de Stream Deck+. El plugin está
+actualmente en revisión en Elgato Marketplace y estará disponible en
+cuanto se publique. (gracias a Francis Arcas)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Enrutamiento por app gratis y nueva cadena de efectos
+Pro:&lt;/strong&gt; Elige gratis el dispositivo de salida para cada app. El
+antiguo ecualizador integrado en la fila de la app pasa ahora a formar
+parte de la cadena de efectos por app de Tutti Pro: despliega cualquier
+app en la barra de menús para añadir y gestionar ecualizador, balance
+izquierda/derecha y Audio Units de Apple o de terceros, y edítalos en su
+ventana &lt;strong&gt;Procesamiento de sonido&lt;/strong&gt;. Los ajustes de
+ecualización personalizados se migran automáticamente; sin Pro, el
+ecualizador migrado permanece desactivado conservando sus parámetros y
+puedes quitarlo en cualquier momento sin actualizar.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="cambios"&gt;Cambios&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Controles de efectos unificados en la barra de
+menús:&lt;/strong&gt; Las filas desplegadas de apps y salidas ahora comparten
+el mismo diseño e interacción para los controles de efectos.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Búsqueda en los ajustes y página Controladores
+reorganizada:&lt;/strong&gt; Pulsa &lt;strong&gt;⌘F&lt;/strong&gt; para ir directamente a
+cualquier ajuste. La página &lt;strong&gt;Controladores&lt;/strong&gt; renovada
+reúne el control remoto de iPhone, Stream Deck, MIDI y CLI &amp;amp; MCP en
+un solo lugar.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="correcciones"&gt;Correcciones&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Se corrigió una breve pausa en la reproducción al abrir o cerrar una
+app con ruta de audio predeterminada, como Terminal, mientras había una
+Audio Unit activa en una salida. (gracias a 安竹)&lt;/li&gt;
+&lt;li&gt;Se mejoró la recuperación tras un error en los efectos de salida o
+en el anfitrión de Audio Units compartido, y se hizo más fiable el
+cierre del anfitrión de audio.&lt;/li&gt;
+&lt;li&gt;Se eliminó un aviso de reintento obsoleto que podía permanecer tras
+borrar el último efecto de salida.&lt;/li&gt;
+&lt;li&gt;Los diagnósticos de CLI &amp;amp; MCP ahora comprueban el estado de los
+permisos de privacidad de macOS sin pedir acceso, y los controladores
+externos comparten un manejo de comandos unificado.&lt;/li&gt;
+&lt;li&gt;Se corrigieron los comandos de silencio de Atajos de Apple en grupos
+con salidas silenciadas y activas: repetir el comando mantiene ahora
+todo el grupo en silencio.&lt;/li&gt;
+&lt;li&gt;La extensión de Raycast ahora te avisa cuando no puede enviar un
+comando a Tutti.&lt;/li&gt;
+&lt;li&gt;Se mejoraron el seguimiento de los permisos de privacidad de macOS y
+la guía para restaurar el acceso.&lt;/li&gt;
+&lt;li&gt;Se corrigieron los niveles de la señal de prueba de la mezcla de
+entrada y se optimizó la actualización de los medidores de nivel.&lt;/li&gt;
+&lt;/ul&gt;
+</description></item>
+        <item>
             <title>2.1.0</title>
             <pubDate>Wed, 25 Nov 2026 20:08:01 +0800</pubDate>
             <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.1.0</link>
@@ -63,7 +570,7 @@ macOS interaction bugs.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
             <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.1.0/Tutti-2.1.0.zip" length="12920794" type="application/octet-stream" sparkle:edSignature="aZCESuGtzlf5iicyIfMi73UnntesVWC17hZHSm7BH2gZ8ibKcxZbgIHwSfMsGKZd+amA9Q2rygvUM9lulA/XDg==" />
-        <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+            <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;用 AI 助手和命令行控制 Tutti&lt;/strong&gt;：现在可以直接让 Claude
 Code、Codex、Cursor、Gemini CLI
@@ -101,7 +608,8 @@ macOS
 的系统设置标题，离开首次引导权限页时也会自动关闭引导浮窗。（感谢用户数码旭）&lt;/li&gt;
 &lt;li&gt;修复桌面小组件控制及多项 macOS 交互细节问题。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+</description>
+            <description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;用 AI 助手與命令列控制 Tutti&lt;/strong&gt;：現在可以直接讓 Claude
 Code、Codex、Cursor、Gemini CLI
@@ -138,7 +646,8 @@ macOS
 的系統設定標題，離開首次引導權限頁時也會自動關閉引導浮窗。（感謝使用者数码旭）&lt;/li&gt;
 &lt;li&gt;修復桌面小工具控制及多項 macOS 互動細節問題。&lt;/li&gt;
 &lt;/ul&gt;
-</description></item>
+</description>
+        </item>
         <item>
             <title>2.0.1</title>
             <pubDate>Sat, 21 Nov 2026 07:35:49 +0800</pubDate>
@@ -167,260 +676,6 @@ EQ、Audio Unit
 &lt;li&gt;已連接的輸出沒有播放路由時，音效面板曾誤報失敗並顯示「重試」。現在會保留已啟用的
 EQ、Audio Unit
 音效及參數，再次透過該輸出播放時自動恢復。（感謝使用者安竹）&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-        </item>
-        <item>
-            <title>2.0.0</title>
-            <pubDate>Fri, 20 Nov 2026 17:39:50 +0800</pubDate>
-            <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.0.0</link>
-            <sparkle:version>32</sparkle:version>
-            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description>&lt;h2 id="added"&gt;Added&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Select microphones, eligible virtual inputs, and Apps in Input Mix
-with independent source gain and mute. Tutti Mix Input supplies a stereo
-mix; Tutti Split Input routes the combined App group to channels 1–2 and
-the combined microphone/input group to channels 3–4 for compatible
-recorders to assign to separate tracks (group separation, rather than an
-individual track per source). (thanks 可乐不快乐)&lt;/li&gt;
-&lt;li&gt;Tutti Pro can apply an independent six-band EQ to each supported
-local Output.&lt;/li&gt;
-&lt;li&gt;Select an offline headphone correction profile or import a parameter
-file and bind it to an Output.&lt;/li&gt;
-&lt;li&gt;Add Audio Unit effects to a local Output, save favorite plug-ins,
-and adjust each instance in its Plug-in Editor or Generic Controls.
-Output delay and balance can also be added directly from the Output
-row.&lt;/li&gt;
-&lt;li&gt;Reorder EQ, headphone correction, and Audio Unit effects within a
-single Output chain, bypass Audio Units independently, and save the full
-chain order, curves, and processing state in a Preset. Unavailable
-devices or missing plug-ins retain their saved settings, with clear
-feedback when a Preset can only be partially restored.&lt;/li&gt;
-&lt;li&gt;Temporary display disconnection: click a secondary Display’s icon to
-disconnect or reconnect it, automatically attempting to restore its
-previous display settings and associated audio Outputs on reconnection.
-Available on supported Apple Silicon Macs running macOS 15 or later.
-(thanks 安竹)&lt;/li&gt;
-&lt;li&gt;Customize icons for Outputs, Inputs, and Displays across 23 device
-categories. Each role saves its selection independently and can be reset
-to Automatic. (thanks DaKey.宋)&lt;/li&gt;
-&lt;li&gt;Choose one-line, two-line, or popup-adaptive Preset rows. One-line
-rows show category counts; two-line rows group Output, Display, and App
-icons with overflow counts. Click the trailing button to inspect the
-complete Output member list.&lt;/li&gt;
-&lt;li&gt;Add online Outputs to saved Presets or remove existing members, with
-multi-step Undo (Command-Z) during the current app session. Edits save
-immediately without interrupting playback and take effect when the
-Preset is applied. (thanks DaKey.宋)&lt;/li&gt;
-&lt;li&gt;The Permissions page in Settings shows which permissions Tutti has
-and opens the system prompt or the relevant page in System
-Settings.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="changed"&gt;Changed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Switch the system microphone with one click in the Input card.&lt;/li&gt;
-&lt;li&gt;A redesigned navigation bar organizes the Menu Panel into Favorites,
-Audio, Displays, and Presets. Choose which cards appear in Favorites
-while keeping a single shared card order across views. Long panels
-scroll while category navigation stays pinned, and Preset and Display
-mode menus indicate the active selection. (thanks Francis Arcas)&lt;/li&gt;
-&lt;li&gt;Tutti Remote for iOS: redesigned native navigation and Mac
-management, refreshed Now Playing, Devices, App Volume, and Settings
-screens, and a new app icon. Interactive Home Screen and Lock Screen
-widgets let you target a paired Mac to adjust its master volume or a
-specific Output. (thanks Яков Тясто)&lt;/li&gt;
-&lt;li&gt;Device icons now use a unified symbol style across the Hero, device
-lists, icon pickers, and Preset member previews, adapting automatically
-to light and dark appearances.&lt;/li&gt;
-&lt;li&gt;First-run setup explains the required permissions before showing the
-feature demos. A Menu Panel notice opens the release notes after an
-update. You can also open the notes from Settings → About and replay the
-demos on macOS 14.4 or later.&lt;/li&gt;
-&lt;li&gt;Pro prompts in the Menu Panel and editors link directly to checkout
-and offer a way to enter an existing license key. Prompts for locked Pro
-features in Settings open the License page, where activation feedback
-appears next to the action you used.&lt;/li&gt;
-&lt;li&gt;Output EQ, headphone correction, Output Audio Units, and Input Mix
-are included in the existing Tutti Pro tier on macOS 14.4 or later.
-Existing Pro owners receive the 2.0 upgrade at no additional cost; App
-EQ remains free.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="fixed"&gt;Fixed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Improved audio output switching, reconnection, and App audio
-recovery, resolving cases where an App could remain silent after
-recovery.&lt;/li&gt;
-&lt;li&gt;Improved state consistency across brightness adjustments, volume
-fades, and Preset transitions so stale state cannot override your latest
-action.&lt;/li&gt;
-&lt;li&gt;Fixed an issue where disconnecting an Output such as AirPods could
-leave no Output selected if macOS fell back to a retired Tutti audio
-device; Tutti now automatically restores an available Output.&lt;/li&gt;
-&lt;li&gt;Improved keyboard navigation and VoiceOver support for EQ curves,
-effect pickers, and Preset feedback. All Input Mix controls remain
-reachable in shorter editors, and live meter updates no longer interrupt
-VoiceOver speech.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="known-issues"&gt;Known Issues&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Downgrading to Tutti 1.11 and saving any Preset removes the Output
-EQ and effect-chain settings stored by 2.0, even after upgrading again.
-Back up your Tutti preferences before downgrading, and avoid saving
-Presets in 1.11 if you need to keep those settings.&lt;/li&gt;
-&lt;li&gt;An unexpected exit in the shared Audio Unit hosting service can
-interrupt multiple effect instances, requiring each to be retried
-individually. Some effect menus may pause briefly when opened for the
-first time.&lt;/li&gt;
-&lt;li&gt;Exact physical synchronization across outputs, reconnection recovery
-times, broader hardware combinations, and compatibility with all
-third-party plug-ins may vary by setup. When multiple headphones share a
-single DAC, select the matching headphone correction profile
-manually.&lt;/li&gt;
-&lt;li&gt;Output EQ, headphone correction, and Audio Unit processing are
-unavailable while stereo-pairing mode is active.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.0.0/Tutti-2.0.0.zip" length="12038061" type="application/octet-stream" sparkle:edSignature="HlXXa23LHjCYL7ES9T5cHKiPoV8Mw6ftGSXd+U/mZ+DZs1c7FE+zne9kg5K6y7QsI+voDwpKLHmfeeKRreu6CQ==" />
-            <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;输入混音支持勾选麦克风、受支持的虚拟输入与
-App，并独立调节各来源的增益和静音。Tutti Mix Input 输出立体声混合；Tutti
-Split Input 将 App 合计输出至 1–2 通道、麦克风／输入合计输出至 3–4
-通道，供兼容的录音软件分配到不同音轨（按两组来源分离，而非每个来源单独一轨）。（感谢用户可乐不快乐）&lt;/li&gt;
-&lt;li&gt;Tutti Pro
-支持为每个受支持的本地输出设备配置独立的六段均衡器（EQ）。&lt;/li&gt;
-&lt;li&gt;支持离线选择耳机校正曲线或导入参数文件并绑定到输出设备。&lt;/li&gt;
-&lt;li&gt;支持在本地输出设备上添加 Audio Unit
-效果、收藏常用插件，并在插件编辑器或通用参数视图中独立调整每个实例；输出延迟和左右平衡也可直接从输出设备行添加。&lt;/li&gt;
-&lt;li&gt;支持在同一输出效果链中自由调整 EQ、耳机校正与 Audio Unit
-的顺序，独立旁通 Audio
-Unit，并将完整效果链顺序、曲线及处理状态保存到预设。设备离线或插件缺失时保留已存设置，预设仅能部分恢复时会给出明确提示。&lt;/li&gt;
-&lt;li&gt;新增副屏临时停用功能：点击副屏图标即可停用或恢复，重连时会尝试恢复原有的显示设置与关联音频输出。适用于支持该特性的
-Apple Silicon Mac，需 macOS 15 或更新版本。（感谢用户安竹）&lt;/li&gt;
-&lt;li&gt;支持从 23
-类设备图形中为输出设备、输入设备和显示器自定义图标；各角色独立保存，可随时恢复自动匹配。（感谢用户
-DaKey.宋）&lt;/li&gt;
-&lt;li&gt;预设列表支持单行、两行或跟随弹窗大小的布局：单行显示各类别数量；两行分组展示输出设备、显示器和
-App 图标及超出数量，点击右侧按钮可查看完整输出成员列表。&lt;/li&gt;
-&lt;li&gt;支持在已保存的预设中直接添加在线输出设备或移除现有成员，并提供本次运行期间的多步撤销（Command-Z）。修改立即保存且不影响当前播放，应用预设后生效。（感谢用户
-DaKey.宋）&lt;/li&gt;
-&lt;li&gt;设置新增「权限」页，可查看 Tutti
-当前的授权状态，并打开系统授权提示或跳到系统设置中的对应页面。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="变更"&gt;变更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;在输入卡片中单击即可切换系统默认麦克风。&lt;/li&gt;
-&lt;li&gt;全新设计的分类导航栏，将菜单面板分为「常用」「音频」「显示器」和「预设」；可自选常用卡片，各页面共享统一的卡片排序。面板内容较长时可滚动浏览，顶部导航保持固定；预设与显示模式菜单会标出当前生效项。（感谢用户
-Francis Arcas）&lt;/li&gt;
-&lt;li&gt;Tutti Remote（iOS）：重新设计原生导航与 Mac
-管理，焕新「正在播放」「设备」「App 音量」和「设置」页面，并采用全新 App
-图标。新增主屏幕与锁屏交互小组件，可指定已配对的
-Mac，直接调节主音量或指定输出设备的音量。（感谢用户 Яков Тясто）&lt;/li&gt;
-&lt;li&gt;Hero
-控制区、设备列表、图标选择器和预设成员摘要统一采用清晰简洁的符号图标，自动适配浅色与深色外观。&lt;/li&gt;
-&lt;li&gt;首次引导会先说明所需的系统权限，再展示功能。升级后可从菜单面板提示打开更新说明，也可在「设置
-→ 关于」查看。macOS 14.4 或更新版本可从更新说明重看功能介绍。&lt;/li&gt;
-&lt;li&gt;菜单面板和编辑器中的 Pro
-提示可以直接打开付款页，也可以前往输入已有许可证密钥。设置中尚未解锁的
-Pro 功能会引导你打开「许可」页，激活结果显示在对应操作旁边。&lt;/li&gt;
-&lt;li&gt;输出 EQ、耳机校正、输出 Audio Unit 与输入混音全部纳入现有 Tutti
-Pro（需 macOS 14.4 或更新版本）。现有 Pro 用户免费升级 2.0；App
-均衡器继续免费提供。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修复"&gt;修复&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;优化音频设备切换、断线重连及 App
-音频恢复流程，修复部分场景下恢复后仍无声的问题。&lt;/li&gt;
-&lt;li&gt;改善亮度调节、音量渐变与预设切换的状态一致性，避免旧状态覆盖最新操作。&lt;/li&gt;
-&lt;li&gt;修复 AirPods 等输出设备断开后，若 macOS 回退到已停用的遗留 Tutti
-音频设备，可能导致未选中任何输出的问题；现在会自动恢复到可用输出设备。&lt;/li&gt;
-&lt;li&gt;改善 EQ 曲线、效果选择器及预设反馈的键盘导航与 VoiceOver
-体验；较矮的输入混音编辑器仍可访问全部控件，实时电平更新不会打断
-VoiceOver 播报。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="已知问题"&gt;已知问题&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;降级到 Tutti 1.11 后保存任意预设，会移除 2.0 保存的输出 EQ
-和效果链设置，再次升级也无法恢复。降级前请备份 Tutti
-偏好设置；需要保留这些设置时，请勿在 1.11 中保存预设。&lt;/li&gt;
-&lt;li&gt;共享的 Audio Unit
-宿主服务若发生异常，可能同时中断多个效果实例，需分别点击重试；部分效果菜单首次打开时可能有短暂停顿。&lt;/li&gt;
-&lt;li&gt;不同输出间的精确物理同步、重连恢复耗时、更多硬件组合及所有第三方插件的兼容性可能因环境而异。多个耳机共用同一外置
-DAC 时，需手动切换对应的耳机校正曲线。&lt;/li&gt;
-&lt;li&gt;启用立体声配对模式时，暂不支持输出 EQ、耳机校正和 Audio Unit
-处理。&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;輸入混音支援勾選麥克風、支援的虛擬輸入與
-App，並獨立調整各來源的增益和靜音。Tutti Mix Input 輸出立體聲混合；Tutti
-Split Input 將 App 合計輸出至 1–2 聲道、麥克風／輸入合計輸出至 3–4
-聲道，供相容的錄音軟體分配至不同音軌（依兩組來源分離，而非每個來源單獨一軌）。（感謝使用者可樂不快樂）&lt;/li&gt;
-&lt;li&gt;Tutti Pro
-支援為每個支援的本機輸出裝置設定獨立的六段等化器（EQ）。&lt;/li&gt;
-&lt;li&gt;支援離線選擇耳機校正曲線或匯入參數檔並綁定至輸出裝置。&lt;/li&gt;
-&lt;li&gt;支援在本機輸出裝置上加入 Audio Unit
-效果、收藏常用外掛，並在外掛編輯器或通用參數檢視中獨立調整每個實例；輸出延遲和左右平衡也可直接從輸出裝置列加入。&lt;/li&gt;
-&lt;li&gt;支援在同一輸出效果鏈中自由調整 EQ、耳機校正與 Audio Unit
-的順序，獨立旁通 Audio
-Unit，並將完整效果鏈順序、曲線及處理狀態儲存至預設。裝置離線或外掛缺失時保留已存設定，預設僅能部分恢復時會給出明確提示。&lt;/li&gt;
-&lt;li&gt;新增副螢幕暫時停用功能：點擊副螢幕圖示即可停用或恢復，重新連線時會嘗試恢復原有的顯示設定與關聯音訊輸出。適用於支援此特性的
-Apple Silicon Mac，需 macOS 15 或更新版本。（感謝使用者安竹）&lt;/li&gt;
-&lt;li&gt;支援從 23
-類裝置圖形中為輸出裝置、輸入裝置和顯示器自訂圖示；各角色獨立儲存，可隨時恢復自動配對。（感謝使用者
-DaKey.宋）&lt;/li&gt;
-&lt;li&gt;預設列表支援單行、兩行或跟隨彈出面板大小的配置：單行顯示各類別數量；兩行分組顯示輸出裝置、顯示器和
-App 圖示及超出數量，點擊右側按鈕可檢視完整輸出成員清單。&lt;/li&gt;
-&lt;li&gt;支援在已儲存的預設中直接新增已連線的輸出裝置或移除現有成員，並提供本次執行期間的多步復原（Command-Z）。修改立即儲存且不影響目前播放，套用預設後生效。（感謝使用者
-DaKey.宋）&lt;/li&gt;
-&lt;li&gt;設定新增「權限」頁，可查看 Tutti
-目前的授權狀態，並開啟系統授權提示或前往「系統設定」中的對應頁面。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="變更"&gt;變更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;在輸入卡片中按一下即可切換系統預設麥克風。&lt;/li&gt;
-&lt;li&gt;全新設計的分類導覽列，將選單面板分為「常用」「音訊」「顯示器」和「預設」；可自選常用卡片，各頁面共用統一的卡片排序。面板內容較長時可捲動瀏覽，頂部導覽保持固定；預設與顯示模式選單會標出目前套用的選項。（感謝使用者
-Francis Arcas）&lt;/li&gt;
-&lt;li&gt;Tutti Remote（iOS）：重新設計原生導覽與 Mac
-管理，翻新「正在播放」「裝置」「App 音量」和「設定」頁面，並採用全新 App
-圖示。新增主畫面與鎖定畫面互動小工具，可指定已配對的
-Mac，直接調整主音量或指定輸出裝置的音量。（感謝使用者 Яков Тясто）&lt;/li&gt;
-&lt;li&gt;Hero
-控制區、裝置列表、圖示選擇器和預設成員摘要統一採用清晰簡潔的符號圖示，自動適配淺色與深色外觀。&lt;/li&gt;
-&lt;li&gt;首次引導會先說明所需的系統權限，再展示功能。更新後可從選單面板提示開啟更新說明，也可在「設定
-→ 關於」查看。macOS 14.4 或更新版本可從更新說明重看功能介紹。&lt;/li&gt;
-&lt;li&gt;選單面板和編輯器中的 Pro
-提示可以直接開啟付款頁，也可以前往輸入已有許可證的密鑰。設定中尚未解鎖的
-Pro 功能會引導你開啟「授權」頁，啟用結果顯示在對應操作旁邊。&lt;/li&gt;
-&lt;li&gt;輸出 EQ、耳機校正、輸出 Audio Unit 與輸入混音全部納入現有 Tutti
-Pro（需 macOS 14.4 或更新版本）。現有 Pro 使用者免費升級 2.0；App
-等化器繼續免費提供。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修復"&gt;修復&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;改善音訊裝置切換、斷線重連及 App
-音訊恢復流程，修復部分情境下恢復後仍無聲的問題。&lt;/li&gt;
-&lt;li&gt;改善亮度調整、音量漸變與預設切換的狀態一致性，避免舊狀態覆蓋最新操作。&lt;/li&gt;
-&lt;li&gt;修復 AirPods 等輸出裝置斷線後，若 macOS 回退至已停用的殘留 Tutti
-音訊裝置，可能導致未選取任何輸出的問題；現在會自動恢復至可用輸出裝置。&lt;/li&gt;
-&lt;li&gt;改善 EQ 曲線、效果選擇器及預設回饋的鍵盤導覽與 VoiceOver
-體驗；較矮的輸入混音編輯器仍可操作全部控制項，即時電平更新不會打斷
-VoiceOver 語音。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="已知問題"&gt;已知問題&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;降級至 Tutti 1.11 後儲存任何預設，會移除 2.0 儲存的輸出 EQ
-和效果鏈設定，再次升級也無法恢復。降級前請備份 Tutti
-偏好設定；需要保留這些設定時，請勿在 1.11 中儲存預設。&lt;/li&gt;
-&lt;li&gt;共用的 Audio Unit
-宿主服務若發生異常，可能同時中斷多個效果實例，需分別點擊重試；部分效果選單首次開啟時可能有短暫停頓。&lt;/li&gt;
-&lt;li&gt;不同輸出間的精確物理同步、重連恢復耗時、更多硬體組合及所有第三方外掛的相容性可能因環境而異。多個耳機共用同一外接
-DAC 時，需手動切換對應的耳機校正曲線。&lt;/li&gt;
-&lt;li&gt;啟用立體聲配對模式時，暫不支援輸出 EQ、耳機校正和 Audio Unit
-處理。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
         </item>
