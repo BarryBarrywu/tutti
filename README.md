@@ -120,8 +120,7 @@ Tutti Remote is free to download on iPhone; controlling your Mac requires Tutti 
 
 Use the [Agent Setup Instructions](https://raw.githubusercontent.com/BarryBarrywu/tutti/main/llms.txt) to let an assistant install and connect Tutti. For an assistant that's already connected, the [Agent Skill](skills/tutti/SKILL.md) explains how to use it.
 
-<details>
-<summary><strong>Compare Tutti, SoundSource, FineTune, and BetterDisplay</strong></summary>
+## Compare Tutti, SoundSource, FineTune, and BetterDisplay
 
 Choose by the workflow you need. Tutti combines audio and display controls; the alternatives below also offer capabilities outside Tutti's scope.
 
@@ -140,8 +139,6 @@ Choose by the workflow you need. Tutti combines audio and display controls; the 
 “Not listed” means the cited official documentation does not advertise that workflow; it is not a tested claim that the capability is impossible. This is a documentation comparison, not a performance or hardware-compatibility test. Tutti's system and display requirements still apply.
 
 Tutti capabilities reflect version 2.2. The third-party comparisons are from September 19, 2026. [SoundSource features](https://rogueamoeba.com/soundsource/), [installation requirements](https://rogueamoeba.com/support/manuals/soundsource/?page=Permissions), [FineTune features and setup](https://github.com/ronitsingh10/FineTune#readme), and [BetterDisplay features](https://github.com/waydabber/BetterDisplay#readme).
-
-</details>
 
 ## Compatibility & support
 

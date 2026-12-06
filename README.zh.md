@@ -120,8 +120,7 @@ Tutti Remote 的 iPhone App 免费下载，遥控需要 Mac 端 Tutti Pro。
 
 把 [Agent 接入指南（Agent Setup Instructions）](https://raw.githubusercontent.com/BarryBarrywu/tutti/main/llms.txt) 发给 AI 助手，让它协助安装和接入。已接入的助手可以阅读 [Agent Skill](skills/tutti/SKILL.md)，了解如何使用 Tutti。
 
-<details>
-<summary><strong>展开比较 Tutti、SoundSource、FineTune 与 BetterDisplay</strong></summary>
+## 比较 Tutti、SoundSource、FineTune 与 BetterDisplay
 
 按实际工作流选择。Tutti 将音频与显示器控制放在一起，下面的工具也有 Tutti 未覆盖的能力。
 
@@ -140,8 +139,6 @@ Tutti Remote 的 iPhone App 免费下载，遥控需要 Mac 端 Tutti Pro。
 「未列出」表示所引官方文档没有宣传该工作流，不代表经过测试确认无法实现。本表对照产品文档，不比较性能或真机兼容性。Tutti 的系统版本与显示器要求仍适用。
 
 Tutti 能力已按 2.2 更新。第三方对照沿用 2026 年 9 月 19 日核对结果，见 [SoundSource 功能](https://rogueamoeba.com/soundsource/)、[安装要求](https://rogueamoeba.com/support/manuals/soundsource/?page=Permissions)、[FineTune 功能与安装](https://github.com/ronitsingh10/FineTune#readme)和 [BetterDisplay 功能](https://github.com/waydabber/BetterDisplay#readme)。
-
-</details>
 
 ## 兼容性与支持
 
