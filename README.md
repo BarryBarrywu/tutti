@@ -18,7 +18,7 @@
 <p align="center"><sub>No virtual audio driver or system extension</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="Tutti Favorites with Work Desk and Movie Night presets and four selected audio outputs (light), alongside the Displays panel with brightness, resolution and refresh rate controls (dark)">
+  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="Tutti Favorites with Work Desk and Movie Night presets and three selected audio outputs (light), alongside the Displays panel with brightness, resolution and refresh rate controls (dark)">
 </p>
 
 ## What can I do with Tutti?

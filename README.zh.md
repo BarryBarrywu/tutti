@@ -18,7 +18,7 @@
 <p align="center"><sub>无需虚拟音频驱动或系统扩展</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="浅色收藏面板显示工作台、观影预设和四个已选音频输出；深色显示器面板可调节亮度、分辨率和刷新率">
+  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="浅色收藏面板显示工作台、观影预设和三个已选音频输出；深色显示器面板可调节亮度、分辨率和刷新率">
 </p>
 
 ## Tutti 可以做什么？
