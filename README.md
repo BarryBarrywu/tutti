@@ -18,7 +18,7 @@
 <p align="center"><sub>No virtual audio driver or system extension</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="Audio outputs and per-app volume on the left, with Zoom routed to AirPods Max. Work Desk and Movie Night presets and Studio Display brightness, resolution, and refresh rate on the right.">
+  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="The light panel on the left shows speaker and headphone outputs and per-app volume, with Zoom routed to AirPods Max. The dark panel on the right shows Work Desk and Movie Night presets and Studio Display brightness, resolution, and refresh rate.">
 </p>
 
 ## What can I do with Tutti?

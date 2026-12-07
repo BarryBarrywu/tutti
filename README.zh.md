@@ -18,7 +18,7 @@
 <p align="center"><sub>无需虚拟音频驱动或系统扩展</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="左栏展示音箱、耳机和各应用音量，Zoom 输出到 AirPods Max。右栏展示工作台与观影预设，以及 Studio Display 的亮度、分辨率和刷新率。">
+  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="左侧浅色面板展示音箱和耳机输出、各应用音量，以及 Zoom 选用的 AirPods Max。右侧深色面板展示工作台和观影预设，以及 Studio Display 的亮度、分辨率和刷新率。">
 </p>
 
 ## Tutti 可以做什么？
