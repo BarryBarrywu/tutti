@@ -18,7 +18,7 @@
 <p align="center"><sub>无需虚拟音频驱动或系统扩展</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="浅色收藏面板显示工作台、观影预设和三个已选音频输出；深色显示器面板可调节亮度、分辨率和刷新率">
+  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="左栏展示音箱、耳机和各应用音量，Zoom 输出到 AirPods Max。右栏展示工作台与观影预设，以及 Studio Display 的亮度、分辨率和刷新率。">
 </p>
 
 ## Tutti 可以做什么？
@@ -135,6 +135,6 @@ AirPlay 接收设备不能加入 Tutti 的多输出组。蓝牙输出可能需�
 
 需要帮助？查看[使用文档](https://tutti.barrybarrywu.com/zh/docs/)、[提交问题](https://github.com/BarryBarrywu/tutti/issues)，或联系 [support@barrybarrywu.com](mailto:support@barrybarrywu.com)。更新动态见 [Telegram](https://t.me/tuttiapp) 与 [X](https://x.com/BarryBarrywu)。
 
-Tutti 为闭源软件。本仓库用于下载、版本发布、自动更新元数据和问题反馈。软件按 [EULA](https://tutti.barrybarrywu.com/terms) 分发。
+Tutti 为闭源软件。本仓库用于下载、版本发布、自动更新元数据和问题反馈。软件按 [EULA](https://tutti.barrybarrywu.com/terms/) 分发。
 
 显示器亮度引擎基于开源项目 [Crisp](https://github.com/didriksg/Crisp)，感谢 didriksg 与项目贡献者。

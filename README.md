@@ -18,7 +18,7 @@
 <p align="center"><sub>No virtual audio driver or system extension</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="Tutti Favorites with Work Desk and Movie Night presets and three selected audio outputs (light), alongside the Displays panel with brightness, resolution and refresh rate controls (dark)">
+  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="Audio outputs and per-app volume on the left, with Zoom routed to AirPods Max. Work Desk and Movie Night presets and Studio Display brightness, resolution, and refresh rate on the right.">
 </p>
 
 ## What can I do with Tutti?
@@ -135,6 +135,6 @@ Brightness upscaling depends on the display's EDR headroom and connection. It ca
 
 Need help? Read the [documentation](https://tutti.barrybarrywu.com/docs/), [report an issue](https://github.com/BarryBarrywu/tutti/issues), or email [support@barrybarrywu.com](mailto:support@barrybarrywu.com). Follow updates on [Telegram](https://t.me/tuttiapp) or [X](https://x.com/BarryBarrywu).
 
-Tutti is closed-source. This repository hosts downloads, releases, automatic-update metadata, and issue reports. Binaries are distributed under the [EULA](https://tutti.barrybarrywu.com/terms).
+Tutti is closed-source. This repository hosts downloads, releases, automatic-update metadata, and issue reports. Binaries are distributed under the [EULA](https://tutti.barrybarrywu.com/terms/).
 
 The display brightness engine builds on [Crisp](https://github.com/didriksg/Crisp). Thanks to didriksg and its contributors.
