@@ -18,13 +18,13 @@
 <p align="center"><sub>无需虚拟音频驱动或系统扩展</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="左侧浅色面板展示音箱和耳机输出、各应用音量，以及 Zoom 选用的 AirPods Max。右侧深色面板展示工作台和观影预设，以及 Studio Display 的亮度、分辨率和刷新率。">
+  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="左侧浅色面板展示音箱、HomePod 和耳机输出、各应用音量，以及 Music 选用的 AirPods Max。右侧深色面板展示工作台和观影预设，以及 Studio Display 的亮度、分辨率和刷新率。">
 </p>
 
 ## Tutti 可以做什么？
 
-- **让多个设备同时播放。** 在菜单栏勾选耳机和音箱，两边就能听到同一段音频。多设备同播和各设备音量调节在 macOS 13 及以上免费使用。
-- **音箱放音乐，耳机开会。** 在 macOS 14.4 及以上，Tutti 2.2 的免费应用路由可以把会议应用单独送到耳机。给音乐应用加均衡器、调左右平衡或加载 Audio Unit 需要 Pro。
+- **让多个设备同时播放。** 在菜单栏勾选耳机、本地扬声器，以及 AirPlay 与 HomePod（含立体声对、家庭影院与 Apple TV），就能一起播放同一段音频。多设备同播与各设备音量调节均免费（本地输出需 macOS 13 及以上；AirPlay 与 HomePod 需 AirPlay 2 设备、macOS 14.4 及以上并开启系统音频录制权限）。
+- **音箱放音乐，耳机开会。** 在 macOS 14.4 及以上，应用路由可以为每个应用单独选择输出设备，包括本地音箱、耳机以及 AirPlay 与 HomePod。给音乐应用加均衡器、调左右平衡或加载 Audio Unit 需要 Pro。
 - **从工作桌切到家庭影院。** 在 macOS 15 及以上，可以免费调节受支持显示器的亮度。用 Pro 预设保存音频输出、音量和屏幕亮度，晚上切一次预设就能换到音箱并调暗屏幕。分辨率、刷新率和主显示器需手动切换。
 
 ## 安装
@@ -35,11 +35,11 @@
 brew install --cask brewforge/extras/tutti
 ```
 
-点击菜单栏图标，选择要使用的输出；勾选多个设备即可一起播放，再统一或分别调整音量。Tutti 会自动检查更新，[版本说明](https://github.com/BarryBarrywu/tutti/releases)记录每次更新的变化。已有 Pro 用户可免费升级到 2.2。
+点击菜单栏图标，选择要使用的输出；勾选多个设备即可一起播放，再统一或分别调整音量。Tutti 会自动检查更新，[版本说明](https://github.com/BarryBarrywu/tutti/releases)记录每次更新的变化。已有 Pro 用户可免费升级到 2.3。
 
 ## 日常控制，也在同一个面板
 
-- **输出与声音处理：** 多设备同播、逐设备六段 EQ、离线耳机校正曲线，以及可排序的 Audio Unit 效果链。
+- **输出与声音处理：** 支持本地设备以及 AirPlay 与 HomePod（含立体声对、家庭影院与 Apple TV，可与本地音箱同播、独播或通过应用路由单独推送），并提供逐设备六段 EQ、离线耳机校正曲线、延迟微调、左右平衡和可排序的 Audio Unit 效果链。
 - **应用：** 单独调节音量、Turbo 增益和应用路由均免费。Pro 可为每个应用添加均衡器、左右平衡以及 Apple 和第三方 Audio Unit。声音先经过应用效果链，再应用该应用的音量与 Turbo，最后进入目标输出设备的效果链。耳机校正和同步延迟只用于输出设备。
 - **输入与录音：** 一键切换系统麦克风。Pro 的 Input Mix 可将麦克风、支持的虚拟输入和应用混成立体声，供录音软件使用。Split Input 把应用放在 1–2 通道、麦克风与其他输入放在 3–4 通道。
 - **显示器：** 单台或整组亮度、跟随内置屏、分辨率、刷新率、现有 HiDPI 模式、主显示器选择、副屏临时停用，以及符合条件的屏幕亮度增益。
@@ -75,7 +75,7 @@ Tutti 可以通过延后出声较快的一路，补偿设备之间相对固定�
 
 ## 免费与 Pro
 
-**免费，不限使用时间：** 多设备同播、输出设备音量、设备守护、单个 App 音量、Turbo 增益、应用路由、本机显示器亮度与显示模式控制、受支持 Apple Silicon Mac 上的副屏临时停用，以及 CLI & MCP 的只读状态查询、变化监听与诊断。
+**免费，不限使用时间：** 多设备同播（含 AirPlay 与 HomePod 多设备同播与独播）、输出设备音量、设备守护、单个 App 音量、Turbo 增益、应用路由、本机显示器亮度与显示模式控制、受支持 Apple Silicon Mac 上的副屏临时停用，以及 CLI & MCP 的只读状态查询、变化监听与诊断。
 
 **Pro 增加：** 预设、应用效果链（均衡器、左右平衡和 Audio Unit）、输出调音与效果（六段均衡、离线耳机校正、Audio Unit、立体声配对、左右平衡和延迟微调）、Input Mix／Split Input 录音输入混音、符合条件的显示器亮度增益、自定义全局快捷键、Apple 快捷指令操作、桌面小组件、Raycast、iPhone 遥控、MIDI 控制器、Stream Deck 和 CLI & MCP 控制操作。
 
@@ -87,7 +87,7 @@ Tutti Remote 的 iPhone App 免费下载，遥控需要 Mac 端 Tutti Pro。
 
 - **MIDI 控制器**：通过 USB 或蓝牙连接兼容 CoreMIDI 的 MIDI 1.0 键盘或推子台。在「设置 → 控制器」开启 MIDI 后，从内置模板选择控件，或用 MIDI Learn 学习新控件。无需与 Tutti 配对。
 - **Stream Deck 与 Stream Deck+**：在「设置 → 控制器」开启 Stream Deck 控制，再到插件设置输入配对码。只在同一台 Mac 上配对，无需开启 iPhone 遥控。插件仍在商店审核中。
-- **[Tutti Remote for iPhone](https://apps.apple.com/app/tutti-remote/id6788375184)**：通过局域网调整输出、设备和 App 音量、音乐播放与显示器亮度。
+- **[Tutti Remote for iPhone](https://apps.apple.com/app/tutti-remote/id6788375184)**：通过局域网调整输出（iOS 2.1.0 及以上支持 AirPlay 与 HomePod 控制）、设备和 App 音量、音乐播放与显示器亮度。
 - **[Raycast](https://www.raycast.com/Barrybarrywu/tutti)**：设置音量、静音或应用预设。
 - **Shortcuts、Siri 与 Spotlight**：把切换预设、静音或设置音量接入工作流，详见[使用文档](https://tutti.barrybarrywu.com/zh/docs/)。
 - **[CLI & MCP](https://tutti.barrybarrywu.com/zh/docs/#cli-mcp)**：脚本和 AI 助手可用 App 内置的命令行工具或本机 stdio MCP 服务器，不需要配对码。查询状态、监听变化和运行诊断均免费，控制操作需要 Tutti Pro。
@@ -96,29 +96,30 @@ Tutti Remote 的 iPhone App 免费下载，遥控需要 Mac 端 Tutti Pro。
 
 ## 比较 Tutti、SoundSource、FineTune 与 BetterDisplay
 
-如果想用一个预设同时切换音箱和屏幕亮度，可以选 Tutti Pro。需要把 AirPlay 接收设备加入输出组，可看 SoundSource；想用开源工具调节单个应用的音量和路由，可看 FineTune；需要创建虚拟显示器或自定义分辨率，可看 BetterDisplay。
+如果想用一个预设同时切换音箱和屏幕亮度，可以选 Tutti Pro。SoundSource 侧重系统级 Audio Unit 路由与输出分组；想用开源工具调节单个应用的音量和路由，可看 FineTune；需要创建虚拟显示器或自定义分辨率，可看 BetterDisplay。
 
 | 使用需求 | Tutti | SoundSource 6 | FineTune | BetterDisplay 5 |
 |---|---|---|---|---|
-| 多设备同播 | 同播免费；声道拆分、平衡与延迟微调需 Pro | 输出分组，含 AirPlay | 多设备路由 | 未列出 |
+| 多设备同播 | 同播免费（含 AirPlay 与 HomePod）；声道拆分、平衡与延迟微调需 Pro | 输出分组，含 AirPlay | 多设备路由 | 未列出 |
 | 单个应用音量、路由与效果 | 音量、Turbo 和应用路由免费。应用效果链需 Pro，支持均衡器、左右平衡和 Audio Unit | 音量、十段 EQ 与路由 | 音量、十段 EQ 与路由 | 未列出 |
 | 输出声音处理与音效 | 六段 EQ、离线耳机校正、Audio Unit 效果链 | 耳机均衡器、Audio Unit 音效 | AutoEQ 耳机校正 | 未列出 |
 | 录音输入混音 | Input Mix（立体声）与 Split Input（4 通道） | 未列出 | 未列出 | 未列出 |
 | 显示器控制 | 亮度、现有显示模式、亮度增益、副屏临时停用 | 未列出 | 未列出 | 亮度、灵活 HiDPI、虚拟屏幕等 |
 | 声音与显示器亮度联合预设 | 支持 | 未列出 | 未列出 | 未列出 |
 | 配套 iPhone 遥控 App | Tutti Remote | 未列出 | 未列出 | 未列出 |
-| 其他特点 | 通过 MIDI 控制器、Stream Deck 和 CLI & MCP 操作声音与显示器 | AirPlay 分组、系统级 Audio Unit 路由 | 开源 | 自定义分辨率、虚拟屏幕、画中画与 3D LUT |
+| 其他特点 | 通过 MIDI 控制器、Stream Deck 和 CLI & MCP 操作声音与显示器 | 系统级 Audio Unit 路由 | 开源 | 自定义分辨率、虚拟屏幕、画中画与 3D LUT |
 | 安装要求 | 无需虚拟音频驱动或系统扩展 | ARK 插件与音频权限 | App 与音频捕获权限 | 安装 App |
 
 「未列出」表示所引官方文档没有宣传该工作流，不代表经过测试确认无法实现。本表对照产品文档，不比较性能或真机兼容性。Tutti 的系统版本与显示器要求仍适用。
 
-Tutti 能力已按 2.2 更新。第三方对照沿用 2026 年 9 月 19 日核对结果，见 [SoundSource 功能](https://rogueamoeba.com/soundsource/)、[安装要求](https://rogueamoeba.com/support/manuals/soundsource/?page=Permissions)、[FineTune 功能与安装](https://github.com/ronitsingh10/FineTune#readme)和 [BetterDisplay 功能](https://github.com/waydabber/BetterDisplay#readme)。
+Tutti 能力已按 2.3 更新。第三方对照沿用 2026 年 9 月 19 日核对结果，见 [SoundSource 功能](https://rogueamoeba.com/soundsource/)、[安装要求](https://rogueamoeba.com/support/manuals/soundsource/?page=Permissions)、[FineTune 功能与安装](https://github.com/ronitsingh10/FineTune#readme)和 [BetterDisplay 功能](https://github.com/waydabber/BetterDisplay#readme)。
 
 ## 兼容性与支持
 
 | 功能 | 要求 |
 |---|---|
 | 多设备音频输出与设备控制 | macOS 13+ |
+| AirPlay 与 HomePod（多设备同播、独播与应用路由） | macOS 14.4+、AirPlay 2 设备、系统音频录制权限（免费；输出效果、延迟、平衡、预设与 Tutti Remote 需 Pro） |
 | 单个应用音量、Turbo 与应用路由 | macOS 14.4+（免费） |
 | 应用效果链（均衡器、左右平衡、Audio Unit） | macOS 14.4+（Pro） |
 | 输出声音处理（EQ、耳机校正、Audio Unit）与 Input Mix／Split Input | macOS 14.4+（Pro） |
@@ -127,7 +128,7 @@ Tutti 能力已按 2.2 更新。第三方对照沿用 2026 年 9 月 19 日核�
 | MIDI 控制器 | macOS 13+、兼容 CoreMIDI 的 MIDI 1.0 输入、Tutti Pro |
 | Stream Deck 插件 | macOS 13+、Stream Deck 软件 7.1+、Tutti Pro。具体动作仍取决于 macOS 版本与硬件支持 |
 
-AirPlay 接收设备不能加入 Tutti 的多输出组。蓝牙输出可能需要延迟微调；增加延迟不能让较慢的设备提前发声。接管键盘音量键与亮度键需要辅助功能权限。
+AirPlay 与 HomePod 支持 HomePod、立体声对、家庭影院与 Apple TV（需 AirPlay 2 设备、macOS 14.4 及以上并开启系统音频录制权限），可与本地音箱同播、独播，或通过应用路由按应用单独推送。在 Tutti 里勾选支持多设备同播、应用路由以及 Pro 输出效果（EQ、Audio Unit、延迟与左右平衡）；通过 macOS 控制中心切换则走低延迟单设备原生通道，不带输出效果，且 Tutti 会自动让位。主路 AirPlay 同播期间，本地镜像输出的 EQ 与 Audio Unit 会暂停。蓝牙输出可能需要延迟微调；增加延迟不能让较慢的设备提前发声。接管键盘音量键与亮度键需要辅助功能权限。
 
 立体声配对模式不支持输出声音处理。共享 Audio Unit 宿主异常仍可能影响多个插件，第三方插件也可能需要单独授权。录音输入混音已在 M2 Max Mac Studio／macOS 27.0.1 上验证 OBS 33.0.1、IINA 1.5.0 与 Sony ECM-S1。Audition 和腾讯会议尚未验证，QuickTime 重开同一活跃输入可能录到静音。更改通道布局后，可能需要重新选择输入。不能保证跨睡眠连续录音。
 

@@ -18,13 +18,13 @@
 <p align="center"><sub>No virtual audio driver or system extension</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="The light panel on the left shows speaker and headphone outputs and per-app volume, with Zoom routed to AirPods Max. The dark panel on the right shows Work Desk and Movie Night presets and Studio Display brightness, resolution, and refresh rate.">
+  <img src="docs/screenshots/mac-sound-displays.png" width="780" alt="The light panel on the left shows speaker, HomePod, and headphone outputs and per-app volume, with Music routed to AirPods Max. The dark panel on the right shows Work Desk and Movie Night presets and Studio Display brightness, resolution, and refresh rate.">
 </p>
 
 ## What can I do with Tutti?
 
-- **Play the same audio on several devices.** Select headphones and speakers in the menu bar to hear the same track on both. Multi-output playback and individual output volumes are free on macOS 13 or later.
-- **Keep calls in your headphones while music plays on speakers.** On macOS 14.4 or later, free App Route in Tutti 2.2 lets you choose where each app plays. Adding EQ, left/right balance, or Audio Units to an app requires Pro.
+- **Play the same audio on several devices.** Select headphones, local speakers, and AirPlay & HomePod (including stereo pairs, home theater, and Apple TV) in the menu bar to hear the same track together. Multi-output playback and individual output volumes are free (macOS 13+ for local outputs; AirPlay & HomePod requires AirPlay 2 devices, macOS 14.4+, and System Audio Recording permission).
+- **Keep calls in your headphones while music plays on speakers.** On macOS 14.4 or later, App Route lets you choose where each app plays, including local speakers, headphones, and AirPlay & HomePod devices. Adding EQ, left/right balance, or Audio Units to an app requires Pro.
 - **Switch from work to movie night.** Adjust brightness on supported displays for free on macOS 15 or later. With a Pro preset, recall your speakers, their volume, and a dimmer screen together. Resolution, refresh rate, and main-display selection are manual controls.
 
 ## Install
@@ -35,11 +35,11 @@
 brew install --cask brewforge/extras/tutti
 ```
 
-Click the menu bar icon and select the outputs you want to use. Select more than one for multi-output playback, then adjust the group volume or each output separately. Tutti checks for updates automatically; [release notes](https://github.com/BarryBarrywu/tutti/releases) describe what's changed. Existing Pro owners can upgrade to 2.2 at no extra charge.
+Click the menu bar icon and select the outputs you want to use. Select more than one for multi-output playback, then adjust the group volume or each output separately. Tutti checks for updates automatically; [release notes](https://github.com/BarryBarrywu/tutti/releases) describe what's changed. Existing Pro owners can upgrade to 2.3 at no extra charge.
 
 ## One panel for everyday controls
 
-- **Outputs & processing:** multi-output playback, per-output six-band EQ, offline headphone correction, and ordered Audio Unit effect chains.
+- **Outputs & processing:** multi-output playback across local outputs and AirPlay & HomePod (including stereo pairs, home theater, and Apple TV—grouped with local speakers, solo, or via App Route), plus per-output six-band EQ, offline headphone correction, delay, left/right balance, and ordered Audio Unit effect chains.
 - **Apps:** per-app volume, Turbo boost, and App Route are free. Pro adds a per-app chain with EQ, left/right balance, and Apple and third-party Audio Units. The chain runs before the app’s volume and Turbo, then audio passes through the selected output’s effects. Headphone correction and sync delay stay on the output.
 - **Inputs & recording:** switch your system microphone in one click. Pro's Input Mix combines microphones, eligible virtual inputs, and apps into stereo for your recorder. Split Input supplies apps on channels 1–2 and microphones and other inputs on channels 3–4.
 - **Displays:** individual or grouped brightness, Follow Built-in, resolution, refresh rate, existing HiDPI modes, main-display selection, temporary secondary-display disconnection, and brightness upscaling on eligible screens.
@@ -75,7 +75,7 @@ Tutti can compensate for a relatively stable time difference by delaying the fas
 
 ## Free & Pro
 
-**Free, without a time limit:** multi-output playback, output volume, Device Guard, per-app volume, Turbo boost, App Route, local display brightness and display-mode controls, temporary secondary-display disconnection on supported Apple Silicon Macs, and read-only CLI & MCP status, event watching, and diagnostics.
+**Free, without a time limit:** multi-output playback (including AirPlay & HomePod multi-output and solo playback), output volume, Device Guard, per-app volume, Turbo boost, App Route, local display brightness and display-mode controls, temporary secondary-display disconnection on supported Apple Silicon Macs, and read-only CLI & MCP status, event watching, and diagnostics.
 
 **Pro adds:** Presets, app effects (EQ, left/right balance, and Audio Units), output tuning and effects (six-band EQ, offline headphone correction, Audio Units, stereo pairing, balance, and latency tuning), Input Mix & Split Input for recording, Brightness Upscaling on eligible displays, custom global hotkeys, Shortcuts actions, desktop widgets, Raycast, iPhone remote control, MIDI controllers, Stream Deck, and CLI & MCP control actions.
 
@@ -87,7 +87,7 @@ Tutti Remote is free to download on iPhone; controlling your Mac requires Tutti 
 
 - **MIDI controllers** — connect a CoreMIDI-compatible MIDI 1.0 keyboard or fader surface over USB or Bluetooth. Enable MIDI in **Settings → Controllers**, then assign the controls from a built-in template or use MIDI Learn. No pairing with Tutti is needed.
 - **Stream Deck and Stream Deck+** — enable Stream Deck control in **Settings → Controllers** and enter the pairing code in the plug-in's settings. Pairing is local to the same Mac and does not require iPhone Remote. Marketplace review is still in progress.
-- **[Tutti Remote for iPhone](https://apps.apple.com/app/tutti-remote/id6788375184)** — control outputs, device and app volume, music playback, and display brightness over your local network.
+- **[Tutti Remote for iPhone](https://apps.apple.com/app/tutti-remote/id6788375184)** — control outputs (including AirPlay & HomePod in iOS 2.1.0+), device and app volume, music playback, and display brightness over your local network.
 - **[Raycast](https://www.raycast.com/Barrybarrywu/tutti)** — set volume, mute, or apply a preset.
 - **Shortcuts, Siri & Spotlight** — use Tutti actions to switch presets, mute, or set volume in your workflows. See the [setup guide](https://tutti.barrybarrywu.com/docs/).
 - **[CLI & MCP](https://tutti.barrybarrywu.com/docs/#cli-mcp)** — use the bundled CLI or local stdio MCP server from scripts and agents on the same Mac. No pairing code is required. Status, event watching, and diagnostics are free. Control actions require Tutti Pro.
@@ -96,29 +96,30 @@ Use the [Agent Setup Instructions](https://raw.githubusercontent.com/BarryBarryw
 
 ## Compare Tutti, SoundSource, FineTune, and BetterDisplay
 
-Tutti Pro can recall speakers and display brightness in one preset. For output groups that include AirPlay receivers, see SoundSource. FineTune offers open-source per-app volume and routing. For virtual displays or custom resolutions, see BetterDisplay.
+Tutti Pro can recall speakers and display brightness in one preset. SoundSource focuses on system-wide Audio Unit routing and output groups. FineTune offers open-source per-app volume and routing. For virtual displays or custom resolutions, see BetterDisplay.
 
 | Workflow | Tutti | SoundSource 6 | FineTune | BetterDisplay 5 |
 |---|---|---|---|---|
-| Multi-output playback | Free playback. Pro adds stereo split, balance and delay tuning | Output groups, including AirPlay | Multi-device routing | Not listed |
+| Multi-output playback | Free playback, including AirPlay & HomePod. Pro adds stereo split, balance and delay tuning | Output groups, including AirPlay | Multi-device routing | Not listed |
 | Per-app volume, routing & effects | Volume, Turbo and App Route (Free). App effects (Pro) with EQ, left/right balance and Audio Units | Volume + 10-band EQ + routing | Volume + 10-band EQ + routing | Not listed |
 | Output processing & effects | 6-band EQ, offline headphone correction, Audio Unit chains | Headphone EQ, Audio Unit effects | AutoEQ headphone correction | Not listed |
 | Recording input mixing | Input Mix (stereo) & Split Input (4-ch) | Not listed | Not listed | Not listed |
 | Display control | Brightness, existing modes, upscaling, temporary disconnect | Not listed | Not listed | Brightness, flexible HiDPI, virtual screens and more |
 | Combined audio + display-brightness presets | Yes | Not listed | Not listed | Not listed |
 | Companion iPhone remote | Tutti Remote | Not listed | Not listed | Not listed |
-| Other strengths | MIDI controllers, Stream Deck, and CLI & MCP for audio and display workflows | AirPlay groups; system-wide Audio Unit routing | Open-source | Custom resolutions, virtual displays, PIP and 3D LUTs |
+| Other strengths | MIDI controllers, Stream Deck, and CLI & MCP for audio and display workflows | System-wide Audio Unit routing | Open-source | Custom resolutions, virtual displays, PIP and 3D LUTs |
 | Installation | No virtual audio driver or system extension | ARK plugin + audio permissions | App + audio capture permission | App installation |
 
 “Not listed” means the cited official documentation does not advertise that workflow; it is not a tested claim that the capability is impossible. This is a documentation comparison, not a performance or hardware-compatibility test. Tutti's system and display requirements still apply.
 
-Tutti capabilities reflect version 2.2. The third-party comparisons are from September 19, 2026. [SoundSource features](https://rogueamoeba.com/soundsource/), [installation requirements](https://rogueamoeba.com/support/manuals/soundsource/?page=Permissions), [FineTune features and setup](https://github.com/ronitsingh10/FineTune#readme), and [BetterDisplay features](https://github.com/waydabber/BetterDisplay#readme).
+Tutti capabilities reflect version 2.3. The third-party comparisons are from September 19, 2026. [SoundSource features](https://rogueamoeba.com/soundsource/), [installation requirements](https://rogueamoeba.com/support/manuals/soundsource/?page=Permissions), [FineTune features and setup](https://github.com/ronitsingh10/FineTune#readme), and [BetterDisplay features](https://github.com/waydabber/BetterDisplay#readme).
 
 ## Compatibility & support
 
 | Capability | Requires |
 |---|---|
 | Multi-output audio and device controls | macOS 13+ |
+| AirPlay & HomePod (multi-output, solo, and App Route) | macOS 14.4+, AirPlay 2 devices, System Audio Recording permission (Free; output effects, delay, balance, Presets, and Tutti Remote require Pro) |
 | Per-app volume, Turbo and App Route | macOS 14.4+ (Free) |
 | App effects (EQ, left/right balance, Audio Units) | macOS 14.4+ (Pro) |
 | Output processing (EQ, headphone correction, Audio Units) & Input Mix / Split Input | macOS 14.4+ (Pro) |
@@ -127,7 +128,7 @@ Tutti capabilities reflect version 2.2. The third-party comparisons are from Sep
 | MIDI controllers | macOS 13+, CoreMIDI-compatible MIDI 1.0 input, Tutti Pro |
 | Stream Deck plugin | macOS 13+, Stream Deck software 7.1+, Tutti Pro. Specific actions still depend on macOS and hardware support |
 
-AirPlay receivers cannot join Tutti's multi-output groups. Bluetooth outputs may need latency tuning; adding delay cannot make a slow output arrive sooner. Keyboard volume- and brightness-key takeover requires Accessibility permission.
+AirPlay & HomePod supports HomePod, stereo pairs, home theater, and Apple TV (requires AirPlay 2 devices, macOS 14.4+, and System Audio Recording permission)—grouped with local speakers, solo, or routed per app via App Route. Selecting an AirPlay device inside Tutti enables multi-output playback, App Route, and Pro output effects (EQ, Audio Units, delay, and left/right balance); switching through macOS Control Center uses the low-latency single-device native AirPlay path with no output effects, and Tutti steps aside automatically. While primary AirPlay multi-device playback is active, output EQ and Audio Units on mirrored local outputs pause. Bluetooth outputs may need latency tuning; adding delay cannot make a slow output arrive sooner. Keyboard volume- and brightness-key takeover requires Accessibility permission.
 
 Output processing is unavailable in stereo-pairing mode. A shared Audio Unit host failure can still affect multiple plug-ins, and third-party plug-ins may require their own licenses. Input Mix recording has been tested with OBS 33.0.1, IINA 1.5.0 and Sony ECM-S1 on an M2 Max Mac Studio running macOS 27.0.1. Audition and Tencent Meeting remain unqualified, and QuickTime may record silence when reopening the same active input. Reselect the input if needed after changing its channel layout. Continuous recording through sleep is not guaranteed.
 
