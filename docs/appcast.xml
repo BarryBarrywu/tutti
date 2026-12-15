@@ -6,6 +6,734 @@
         <description>Tutti release feed</description>
         <language>en</language>
         <item>
+            <title>2.3.0</title>
+            <pubDate>Tue, 15 Dec 2026 10:46:21 +0800</pubDate>
+            <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.3.0</link>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2 id="added"&gt;Added&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay &amp;amp; HomePod:&lt;/strong&gt; Discover and stream to
+HomePod, HomePod stereo pairs, Apple TV, and home theater groups over
+your local network without a virtual audio driver (requires AirPlay
+2–compatible devices, macOS 14.4 or later, and Local Network + System
+Audio Recording permissions). Play solo or simultaneously with local
+speakers with automatic hardware latency alignment, or send individual
+apps to HomePod or AirPlay speakers with App Route. Swap stereo-pair
+left/right channels without reconnecting, pair standalone Apple TVs with
+a 4-digit PIN, include AirPlay speakers in Presets, and automatically
+resume selected HomePods after launch or sleep/wake (standalone Apple
+TVs require explicit selection so your TV isn’t woken unexpectedly).
+Selecting speakers in Tutti unlocks simultaneous multi-device playback,
+App Route, and Pro output effects; switching from macOS Control Center
+uses Apple’s low-latency single-device native path, and Tutti yields
+automatically. AirPlay playback, simultaneous multi-device playback,
+automatic latency alignment, and stereo-pair L/R swap are free; output
+EQ, Audio Units, manual output delay, balance, iPhone Remote, and
+Presets are part of Tutti Pro. AirPlay outputs in Tutti support the full
+output EQ and Audio Unit chain; while main output plays simultaneously
+to AirPlay and local speakers, output EQ and Audio Units on the local
+mirror are temporarily paused. Real-time streaming adds roughly 250–400
+ms of buffer latency, making it ideal for music, podcasts, and
+background audio.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay &amp;amp; HomePod control in Tutti Remote:&lt;/strong&gt; Pair
+with &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt; on iOS to select or deselect
+HomePod and AirPlay speakers, adjust volume and mute, and cancel a
+pending Apple TV pairing request from your iPhone or iPad (the 4-digit
+Apple TV code is still entered on your Mac).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Saved default microphone and full 4-section Preset
+editing:&lt;/strong&gt; Creating or overwriting a Preset now saves the current
+system default microphone automatically (applying switches the device
+without overwriting input gain or mute; legacy Presets leave your
+microphone unchanged). A dedicated Preset content editor lets you
+inspect and edit all four sections—&lt;strong&gt;Outputs, Input, Displays, and
+Apps&lt;/strong&gt;—with instant saving, shared undo, and no interruption to
+live playback.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Multi-app MIDI mappings:&lt;/strong&gt; Bind a single MIDI fader,
+knob, or button to multiple apps at once with synchronized volume,
+relative stepping, unified mute toggling, clearer &lt;strong&gt;Mute Multiple
+Apps…&lt;/strong&gt; labels, and a summary HUD.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Merry Christmas:&lt;/strong&gt; Added gentle winter snow and
+rotating holiday characters to the menu panel header. Enabled
+automatically from December 15 through January 5, or switch anytime
+between &lt;strong&gt;Auto (Seasonal)&lt;/strong&gt;, &lt;strong&gt;Christmas
+Snow&lt;/strong&gt;, and &lt;strong&gt;Off&lt;/strong&gt; in &lt;strong&gt;Settings › Appearance
+› Interface Effect&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="changed"&gt;Changed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;External playback transport resolution and stacked
+adjustment HUD:&lt;/strong&gt; Playback transport commands (play/pause, next,
+previous) from MIDI, iPhone Remote, Stream Deck, and CLI &amp;amp; MCP are
+now decoupled from Now Playing display arbitration—controlling an active
+music source first and falling back cleanly to system media keys when a
+browser or another app is playing. Adjusting multiple volumes,
+brightness levels, inputs, or apps at once now stacks up to 4 live rows
+in the on-screen HUD.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Unified Mac typography and refined menu panel
+alignment:&lt;/strong&gt; Standardized typography across the Mac app, aligned
+right-side status indicators and action buttons to a consistent grid
+while keeping display actions inside card bounds, and preserved rounded
+card corners and Presets card width during menu folds — thanks to
+Francis.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Snappier Audio Unit picker dismissal:&lt;/strong&gt; Separated
+picker dismissal from Audio Unit insertion so the effect picker closes
+immediately when you add an effect.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="fixed"&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed local output level mismatches and startup echo when playing
+local speakers alongside AirPlay speakers in Tutti; hardened non-EQ
+steady-stream buffering against burst writes and sender catch-up
+underruns with expanded stream diagnostics.&lt;/li&gt;
+&lt;li&gt;Multichannel App Routes now prefer verified native stream capture to
+preserve playback levels without mixdown attenuation.&lt;/li&gt;
+&lt;li&gt;When macOS native AirPlay is active from Control Center, Tutti now
+keeps the active system AirPlay output visible in the list (hiding it
+when idle and omitting inapplicable output-effect badges) while yielding
+Tutti’s AirPlay session cleanly.&lt;/li&gt;
+&lt;li&gt;Fixed a crash in the onboarding Presets demo.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.3.0/Tutti-2.3.0.zip" length="16236928" type="application/octet-stream" sparkle:edSignature="j9gf6yGinLkkU7okMTRkxya1WS1J2oyN/loNqo2sGJZB1AGNH9NseGtIfi6LXaNJxkFMw1oOX/uUY9UR3KalDw==" />
+        <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay 与 HomePod&lt;/strong&gt;：在 macOS 14.4
+或更高版本上，无需虚拟声卡或额外插件，即可直接发现并连接到局域网内的
+HomePod、HomePod 立体声对、Apple TV 与家庭影院（需支持 AirPlay 2
+的设备，并授予「本地网络」与「系统音频录制」权限）。可单独播放或与本地扬声器同步播放并自动对齐硬件延迟，也可通过应用路由将单个应用推送到
+HomePod 或 AirPlay 扬声器；支持立体声对左右声道互换、Apple TV
+四位验证码配对、纳入预设，以及重启或休眠唤醒后自动恢复已选 HomePod（独立
+Apple TV 需手动重选以免误唤醒电视）。在 Tutti
+中勾选可启用多设备同播、应用路由与 Pro 输出效果；若从 macOS
+控制中心切换系统声音，则会走低延迟的单设备原生通道，Tutti
+会自动让位。AirPlay
+播放、多设备同播、自动延迟对齐与立体声对声道互换均免费开放；输出均衡器、Audio
+Unit、输出延迟、左右平衡、iPhone 遥控与预设属于 Tutti Pro。在 Tutti
+中使用 AirPlay 时支持完整的输出均衡器与 Audio Unit；当主输出同时包含
+AirPlay 与本地扬声器时，本地镜像的输出均衡器与 Audio Unit
+会暂时暂停。实时推流存在约 250–400 ms
+缓冲，适合音乐、播客和背景音频。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tutti Remote 支持 AirPlay 与 HomePod 控制&lt;/strong&gt;：搭配 iOS
+端 &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt;，可在 iPhone 或 iPad
+上直接勾选和取消勾选 HomePod 与 AirPlay 扬声器、调节音量与静音，并在
+Apple TV 等待配对时远程取消连接（四位验证码仍在 Mac 上输入）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;预设记住默认麦克风与全四类内容编辑&lt;/strong&gt;：新建或覆盖预设时自动保存当前系统默认麦克风（应用时只切换设备，不改动输入增益或静音状态；旧预设保持不改当前麦克风）。新增独立的预设内容编辑器，可直接查看并修改预设内的&lt;strong&gt;输出、输入、显示器、应用&lt;/strong&gt;四类配置，即时保存并支持统一撤销，不打断当前播放。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MIDI 多应用映射&lt;/strong&gt;：单条 MIDI
+旋钮、推子或按钮映射现可同时控制多个应用，支持音量同步、相对步进与统一静音切换，并为多应用静音按钮提供清晰的「静音多个应用…」标签与汇总提示。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;圣诞节快乐&lt;/strong&gt;：为菜单面板顶部加入轻柔的冬日飘雪与轮换角色彩蛋。12
+月 15 日至次年 1 月 5 日期间自动启用，也可在 &lt;strong&gt;设置 › 外观 ›
+界面特效&lt;/strong&gt;
+中随时切换为「自动（节日）」「圣诞白雪」或「关闭」。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="变更"&gt;变更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;外部播放控制目标解析与叠加调整
+HUD&lt;/strong&gt;：外部控制器（MIDI、iPhone 遥控、Stream Deck、CLI &amp;amp;
+MCP）的播放/暂停与切歌不再受「正在播放」卡片展示仲裁限制——优先控制正在播放的音乐源，当浏览器或其他应用发声或无在播音乐源时通过系统媒体键兜底。同时调节多个音量、亮度、麦克风或应用音量时，屏幕提示
+HUD 最多叠加显示 4 行，状态更一目了然。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;主面板排版与布局网格优化&lt;/strong&gt;：统一 Mac
+端字体层级与视觉比例；对齐菜单栏面板右侧状态指示与操作按钮网格，并确保显示器展开操作严格保持在卡片边界内；折叠菜单与预设卡片时保持圆角完整、卡片宽度稳定。（感谢用户
+Francis）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Audio Unit
+效果选择器响应提速&lt;/strong&gt;：将选择器关闭与效果节点插入解耦，添加 Audio
+Unit 效果时的关闭反馈更顺滑。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修复"&gt;修复&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;修复在 Tutti 中同时播放 AirPlay
+扬声器与本地多设备时的电平一致性偏差与启动瞬时回声问题；优化非 EQ
+路径下的突发写入与发送端追赶缓冲，防止播放欠载卡顿并增强流状态诊断。&lt;/li&gt;
+&lt;li&gt;多声道应用路由优先采用经验证的原生捕获路径，避免混缩电平衰减。&lt;/li&gt;
+&lt;li&gt;从系统控制中心切到 macOS 原生 AirPlay 时，Tutti
+输出列表会保持显示当前活跃的系统 AirPlay
+项（闲置时自动隐藏，且不误显示输出效果角标），并自动让出 Tutti 的
+AirPlay 会话以避免冲突。&lt;/li&gt;
+&lt;li&gt;修复新手引导中「预设」演示环节可能发生崩溃的问题。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay 與 HomePod&lt;/strong&gt;：在 macOS 14.4
+或以上版本上，無需虛擬音效卡或額外外掛，即可直接探索並連線區域網路內的
+HomePod、HomePod 立體聲配對、Apple TV 與家庭劇院（需支援 AirPlay 2
+的裝置，並授予「區域網路」與「系統音訊錄製」權限）。可單獨播放或與本機揚聲器同步播放並自動對齊硬體延遲，也可透過
+App 路由將單一 App 推送至 HomePod 或 AirPlay
+揚聲器；支援立體聲配對左右聲道互換、Apple TV
+四位數驗證碼配對、納入預設，以及重新啟動或休眠喚醒後自動恢復已選
+HomePod（獨立 Apple TV 需手動重選以免誤喚醒電視）。在 Tutti
+中勾選可啟用多裝置同播、App 路由與 Pro 輸出效果；若從 macOS
+控制中心切換系統聲音，則會走低延遲的單裝置原生通道，Tutti
+會自動讓位。AirPlay
+播放、多裝置同播、自動延遲對齊與立體聲配對聲道互換均免費開放；輸出等化器、Audio
+Unit、輸出延遲、左右平衡、iPhone 遙控與預設屬於 Tutti Pro。在 Tutti
+中使用 AirPlay 時支援完整的輸出等化器與 Audio Unit；當主輸出同時包含
+AirPlay 與本機揚聲器時，本機鏡像的輸出等化器與 Audio Unit
+會暫時暫停。即時串流存在約 250–400 ms 緩衝，適合音樂、Podcast
+與背景音訊。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tutti Remote 支援 AirPlay 與 HomePod 控制&lt;/strong&gt;：搭配 iOS
+端 &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt;，可在 iPhone 或 iPad
+上直接勾選與取消勾選 HomePod 與 AirPlay 揚聲器、調整音量與靜音，並在
+Apple TV 等待配對時遠端取消連線（四位數驗證碼仍在 Mac 上輸入）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;預設記住預設麥克風與全四類內容編輯&lt;/strong&gt;：新建或覆寫預設時自動儲存目前系統預設麥克風（套用時僅切換裝置，不改動輸入增益或靜音狀態；舊預設維持不更動目前麥克風）。新增獨立的預設內容編輯器，可直接檢視並修改預設內的&lt;strong&gt;輸出、輸入、顯示器、App&lt;/strong&gt;四類設定，即時儲存並支援統一還原，不中斷目前播放。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MIDI 多應用程式對應&lt;/strong&gt;：單條 MIDI
+旋鈕、推桿或按鈕對應現可同時控制多個
+App，支援音量同步、相對步進與統一靜音切換，並為多 App
+靜音按鈕提供清晰的「靜音多個應用程式…」標籤與彙總提示。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;聖誕節快樂&lt;/strong&gt;：為選單面板頂部加入輕柔的冬日飄雪與輪換角色彩蛋。12
+月 15 日至隔年 1 月 5 日期間自動啟用，也可在 &lt;strong&gt;設定 › 外觀 ›
+介面特效&lt;/strong&gt;
+中隨時切換為「自動（節日）」「聖誕白雪」或「關閉」。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="變更"&gt;變更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;外部播放控制目標解析與疊加調整
+HUD&lt;/strong&gt;：外部控制器（MIDI、iPhone 遙控、Stream Deck、CLI &amp;amp;
+MCP）的播放／暫停與切歌不再受「正在播放」卡片顯示仲裁限制——優先控制正在播放的音樂來源，當瀏覽器或其他
+App
+發聲或無在播音樂來源時透過系統媒體鍵補位。同時調整多項音量、亮度、麥克風或
+App 音量時，螢幕提示 HUD 最多疊加顯示 4 列，狀態更一目了然。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;主面板排版與版面格線最佳化&lt;/strong&gt;：統一 Mac
+端字體層級與視覺比例；對齊選單列面板右側狀態指示與操作按鈕格線，並確保顯示器展開操作維持在卡片邊界內；摺疊選單與預設卡片時保持圓角完整、卡片寬度穩定。（感謝使用者
+Francis）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Audio Unit
+效果選擇器回應提速&lt;/strong&gt;：將選擇器關閉與效果節點插入解耦，加入 Audio
+Unit 效果時的關閉回饋更俐落流暢。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修復"&gt;修復&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;修復在 Tutti 中同時播放 AirPlay
+揚聲器與本機多裝置時的電平一致性偏差與啟動瞬時回音問題；最佳化非 EQ
+路徑下的突發寫入與傳送端追趕緩衝，防止播放欠載卡頓並強化串流狀態診斷。&lt;/li&gt;
+&lt;li&gt;多聲道 App 路由優先採用經驗證的原生擷取路徑，避免混縮電平衰減。&lt;/li&gt;
+&lt;li&gt;從系統控制中心切至 macOS 原生 AirPlay 時，Tutti
+輸出列表會保持顯示目前啟用的系統 AirPlay
+項目（閒置時自動隱藏，且不誤顯示輸出效果角標），並自動讓出 Tutti 的
+AirPlay 工作階段以避免衝突。&lt;/li&gt;
+&lt;li&gt;修復新手導覽中「預設」示範環節可能發生當機的問題。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay と HomePod：&lt;/strong&gt;
+仮想オーディオドライバなしで、ローカルネットワーク上の HomePod、HomePod
+ステレオペア、Apple TV、ホームシアターを検出して再生できます（AirPlay 2
+対応デバイス、macOS 14.4
+以降、「ローカルネットワーク」と「システムオーディオ録音」の権限が必要です）。単独再生はもちろん、ハードウェア遅延を自動補正したローカルスピーカーとの同時再生や、アプリルーティングによるアプリ単位の
+HomePod／AirPlay 送信にも対応。ステレオペアの左右チャンネル入替、Apple
+TV の 4 桁 PIN
+ペアリング、プリセット保存、起動・スリープ復帰時の選択済み HomePod
+自動再接続をサポートします（テレビの意図しない起動を防ぐため、単体 Apple
+TV は手動で再選択します）。Tutti
+内で選ぶとマルチデバイス同時再生・アプリルーティング・Pro
+出力エフェクトが利用でき、macOS
+コントロールセンターから切り替えた場合は低遅延の単体ネイティブ経路が優先され、Tutti
+は自動で譲ります。AirPlay
+再生、同時再生、自動遅延補正、ステレオペア左右入替は無料です。出力イコライザ、Audio
+Unit、出力遅延、左右バランス、iPhone リモート、プリセットは Tutti Pro
+に含まれます。Tutti の AirPlay 出力は出力イコライザと Audio Unit
+に対応しており、メイン出力でローカルスピーカーと同時再生している間はローカルミラー側の出力イコライザと
+Audio Unit が一時停止します。リアルタイム配信には約 250〜400 ms
+のバッファ遅延があるため、音楽やポッドキャスト、BGM
+の再生に適しています。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tutti Remote からの AirPlay と HomePod 操作：&lt;/strong&gt; iOS
+版 &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt; と組み合わせることで、iPhone や
+iPad から HomePod や AirPlay
+スピーカーの選択・解除、音量・ミュート操作、ペアリング待機中の Apple TV
+接続キャンセルが行えます（4 桁コードの入力は引き続き Mac
+側で行います）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;プリセットのデフォルトマイク記憶と全 4
+項目の内容編集：&lt;/strong&gt;
+プリセットの作成・上書き時に現在のシステムデフォルトマイクを自動保存します（適用時はマイク入力ゲインやミュート状態を変更せず、従来のプリセットは現在のマイクを維持します）。専用のプリセット内容エディタを追加し、再生を途切れさせることなく
+&lt;strong&gt;出力・入力・ディスプレイ・アプリ&lt;/strong&gt; の 4
+項目すべてを直接確認・編集でき、即時保存と取り消しに対応しました。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MIDI の複数アプリ同時マッピング：&lt;/strong&gt; 1 つの MIDI
+フェーダー、ノブ、ボタンに複数のアプリをまとめて割り当てられるようになり、音量同期、相対ステップ調整、一括ミュート切替に対応しました。複数アプリ用ミュートボタンには分かりやすい「複数のアプリを消音…」ラベルと集約
+HUD を表示します。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;メリークリスマス：&lt;/strong&gt;
+メニューパネルの上部に、やさしい冬の雪と入れ替わるホリデーキャラクターの小さな演出を追加しました。12
+月 15 日〜1 月 5 日の間は自動で有効になり、&lt;strong&gt;設定 › 外観 ›
+インターフェイスエフェクト&lt;/strong&gt;
+からいつでも「自動（季節限定）」「クリスマススノー」「オフ」を切り替えられます。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="変更"&gt;変更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;外部再生コントロールの対象判定とスタック表示 HUD：&lt;/strong&gt;
+MIDI、iPhone リモート、Stream Deck、CLI &amp;amp; MCP
+からの再生／一時停止・曲送りの対象判定を「再生中」カードの表示判定から分離しました。再生中の音楽アプリを優先し、ブラウザや別アプリが鳴っているときや再生中の音楽アプリがないときはシステムメディアキーへ自然にフォールバックします。音量、明るさ、マイク、アプリ音量を同時に操作した際は、画面
+HUD に最大 4 行まで重ねて表示されます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mac アプリのタイポグラフィ統一とパネル整列の改善：&lt;/strong&gt;
+Mac
+アプリ全体のフォント階層と視認性を統一し、メニューパネル右側のステータス表示とボタンの配置グリッドを整えました。ディスプレイ操作項目がカード枠内に収まるように調整し、折りたたみアニメーション中もカードの角丸とプリセットカードの幅を安定維持します。（Francis
+さんに感謝）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Audio Unit ピッカーの応答性を高速化：&lt;/strong&gt;
+ピッカーを閉じる処理と Audio Unit
+の挿入処理を分離し、エフェクト追加時にピッカーが素早く閉じるようになりました。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修正"&gt;修正&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Tutti で AirPlay
+スピーカーと複数のローカルデバイスを同時再生する際に起きていた音量レベルのずれと開始時の一瞬のエコーを修正しました。EQ
+未使用経路でのバースト書き込みや送信追従時のバッファ処理も強化し、音切れ（アンダーラン）を防ぎつつストリーム診断情報を拡充しました。&lt;/li&gt;
+&lt;li&gt;マルチチャンネルのアプリルーティングで検証済みのネイティブキャプチャを優先し、ミックスダウンによるレベル低下を防ぎます。&lt;/li&gt;
+&lt;li&gt;macOS コントロールセンターからシステム標準の AirPlay
+に切り替えた際、有効なシステム AirPlay
+出力をリストに表示し続け（未使用時は非表示、対象外の出力エフェクトバッジも非表示）、競合を避けるため
+Tutti の AirPlay セッションを安全に譲るようにしました。&lt;/li&gt;
+&lt;li&gt;オンボーディングのプリセットデモでクラッシュする場合がある問題を修正しました。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay 및 HomePod:&lt;/strong&gt; 가상 오디오 드라이버 없이 같은
+로컬 네트워크의 HomePod, HomePod 스테레오 쌍, Apple TV, 홈 시어터를 찾아
+재생할 수 있습니다(AirPlay 2 지원 기기, macOS 14.4 이상, ‘로컬 네트워크’
+및 ‘시스템 오디오 녹음’ 권한 필요). 단독 재생은 물론 자동 하드웨어 지연
+정렬로 로컬 스피커와 동시 재생하거나 앱 라우팅으로 특정 앱만
+HomePod·AirPlay 스피커로 보낼 수 있습니다. 스테레오 쌍 좌우 채널
+맞바꾸기, Apple TV 4자리 PIN 페어링, 프리셋 저장, 앱 실행 및 잠자기 해제
+시 선택한 HomePod 자동 복원을 지원합니다(TV가 의도치 않게 켜지지 않도록
+단독 Apple TV는 직접 다시 선택해야 합니다). Tutti에서 선택하면 다중 기기
+동시 재생, 앱 라우팅, Pro 출력 효과를 함께 쓸 수 있으며, macOS 제어
+센터에서 전환하면 저지연 단일 기기 기본 경로로 동작하고 Tutti는 자동으로
+양보합니다. AirPlay 재생, 다중 기기 동시 재생, 자동 지연 정렬, 스테레오
+쌍 좌우 전환은 무료이며 출력 이퀄라이저, Audio Unit, 출력 지연, 좌우
+밸런스, iPhone 리모트, 프리셋은 Tutti Pro에 포함됩니다. Tutti의 AirPlay
+출력은 출력 이퀄라이저와 Audio Unit을 모두 지원하며, 메인 출력에서
+AirPlay와 로컬 스피커를 함께 재생하는 동안에는 로컬 미러의 출력
+이퀄라이저와 Audio Unit이 일시 중지됩니다. 실시간 스트리밍에는 약
+250–400 ms의 버퍼 지연이 있어 음악, 팟캐스트, 배경 오디오에
+적합합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tutti Remote에서 AirPlay 및 HomePod 제어:&lt;/strong&gt; iOS용
+&lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt;과 함께 사용하면 iPhone이나 iPad에서
+HomePod 및 AirPlay 스피커를 선택·해제하고 음량과 음소거를 조절할 수
+있으며, 페어링 대기 중인 Apple TV 연결도 원격으로 취소할 수
+있습니다(4자리 코드는 계속 Mac에서 입력합니다).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;프리셋 기본 마이크 저장 및 4개 영역 전체 편집:&lt;/strong&gt;
+프리셋을 새로 만들거나 덮어쓸 때 현재 시스템 기본 마이크가 자동으로
+저장됩니다(적용 시 입력 게인이나 음소거 상태는 건드리지 않으며, 기존
+프리셋은 현재 마이크를 유지합니다). 전용 프리셋 내용 편집기에서
+&lt;strong&gt;출력, 입력, 디스플레이, 앱&lt;/strong&gt; 네 가지 구성을 모두 확인하고
+바로 수정할 수 있으며, 재생을 끊지 않고 즉시 저장과 통합 실행 취소를
+지원합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MIDI 다중 앱 매핑:&lt;/strong&gt; 하나의 MIDI 페이더, 노브 또는
+버튼에 여러 앱을 한꺼번에 매핑해 음량 동기화, 상대 단계 조절, 일괄
+음소거 전환을 할 수 있습니다. 다중 앱 음소거 버튼에는 명확한 ‘여러 앱
+음소거…’ 레이블과 요약 HUD를 제공합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;메리 크리스마스:&lt;/strong&gt; 메뉴 패널 상단에 잔잔한 겨울 눈과
+번갈아 등장하는 홀리데이 캐릭터 이스터 에그를 추가했습니다. 12월
+15일부터 다음 해 1월 5일까지 자동으로 켜지며, &lt;strong&gt;설정 › 모양 ›
+인터페이스 효과&lt;/strong&gt;에서 언제든 ‘자동(시즌)’, ‘크리스마스 눈’,
+‘끔’으로 전환할 수 있습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="변경-사항"&gt;변경 사항&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;외부 재생 제어 대상 판별 및 스택형 조절 HUD:&lt;/strong&gt; MIDI,
+iPhone 리모트, Stream Deck, CLI &amp;amp; MCP의 재생/일시 정지 및 트랙 이동
+명령을 ‘지금 재생 중’ 카드 표시 기준과 분리했습니다. 재생 중인 음악
+소스를 우선 제어하고 브라우저 등 다른 앱이 재생 중이거나 재생 중인 음악
+앱이 없을 때는 시스템 미디어 키로 자연스럽게 폴백합니다. 여러 음량,
+밝기, 마이크, 앱 음량을 동시에 조절할 때 화면 HUD가 최대 4행까지 겹쳐
+표시됩니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mac 앱 타이포그래피 통일 및 메뉴 패널 정렬 개선:&lt;/strong&gt;
+Mac 앱 전반의 글꼴 위계를 통일하고, 메뉴 막대 패널 오른쪽의 상태 표시와
+동작 버튼 정렬 그리드를 다듬어 디스플레이 동작이 카드 경계 안에 깔끔하게
+유지되도록 했습니다. 메뉴와 프리셋 카드를 접을 때도 둥근 모서리와 카드
+너비가 안정적으로 유지됩니다. (Francis 님께 감사드립니다)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Audio Unit 선택기 반응 속도 개선:&lt;/strong&gt; 선택기 닫힘과
+Audio Unit 추가 처리를 분리해 효과를 고르는 즉시 선택기가 빠르게
+닫힙니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="수정-사항"&gt;수정 사항&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Tutti에서 AirPlay 스피커와 여러 로컬 기기를 함께 재생할 때 발생하던
+음량 레벨 불일치와 시작 직후 짧은 에코를 수정했습니다. EQ 미사용 경로의
+버스트 쓰기와 송신 따라잡기 버퍼를 개선해 끊김(언더런)을 방지하고 스트림
+진단 정보를 보강했습니다.&lt;/li&gt;
+&lt;li&gt;멀티채널 앱 라우팅에서 검증된 네이티브 스트림 캡처를 우선 사용해
+믹스다운으로 인한 음량 감쇠를 방지합니다.&lt;/li&gt;
+&lt;li&gt;macOS 제어 센터에서 시스템 기본 AirPlay로 전환하면 활성화된 시스템
+AirPlay 항목을 Tutti 출력 목록에 계속 표시하고(비활성 시 숨김, 해당 없는
+출력 효과 배지 제외) 충돌이 없도록 Tutti의 AirPlay 세션을 깔끔하게
+양보합니다.&lt;/li&gt;
+&lt;li&gt;온보딩의 프리셋 데모에서 충돌이 발생할 수 있던 문제를
+수정했습니다.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay et HomePod :&lt;/strong&gt; Détectez et diffusez vers vos
+HomePod, paires stéréo HomePod, Apple TV et ensembles Home Cinéma sur le
+réseau local sans pilote audio virtuel (appareils compatibles AirPlay 2,
+macOS 14.4 ou ultérieur, et autorisations &lt;strong&gt;Réseau local&lt;/strong&gt;
+et &lt;strong&gt;Enregistrement de l’audio système&lt;/strong&gt; requis). Jouez
+uniquement en AirPlay ou simultanément avec des haut-parleurs locaux
+grâce à l’alignement automatique de la latence matérielle, ou envoyez
+une app donnée vers un HomePod ou un haut-parleur AirPlay grâce au
+routage par app. Inversez les canaux gauche/droite d’une paire stéréo
+sans reconnexion, jumelez une Apple TV autonome via code PIN à 4
+chiffres, incluez vos haut-parleurs AirPlay dans les préréglages et
+rétablissez automatiquement les HomePod sélectionnés au lancement ou au
+réveil (les Apple TV autonomes demandent une sélection explicite pour
+éviter d’allumer le téléviseur par erreur). Sélectionner des
+haut-parleurs dans Tutti active la lecture simultanée multi-appareils,
+le routage par app et les effets de sortie Pro ; basculer depuis le
+Centre de contrôle de macOS utilise le canal natif mono-appareil à
+faible latence d’Apple et Tutti cède automatiquement la main. La lecture
+AirPlay, la lecture simultanée multi-appareils, l’alignement automatique
+de la latence et l’inversion G/D des paires stéréo sont gratuits ;
+l’égaliseur de sortie, les Audio Units, le délai manuel, la balance, la
+télécommande iPhone et les préréglages font partie de Tutti Pro. Les
+sorties AirPlay dans Tutti prennent en charge l’égaliseur de sortie et
+les Audio Units ; lorsque la sortie principale combine AirPlay et des
+haut-parleurs locaux, l’égaliseur de sortie et les Audio Units du miroir
+local sont temporairement mis en pause. La diffusion temps réel ajoute
+environ 250–400 ms de tampon, idéale pour la musique, les podcasts et
+l’audio d’ambiance.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contrôle AirPlay et HomePod dans Tutti Remote :&lt;/strong&gt;
+Avec &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt; sur iOS, sélectionnez ou
+désélectionnez vos HomePod et haut-parleurs AirPlay, réglez leur volume
+ou coupez le son depuis votre iPhone ou iPad, et annulez une connexion
+Apple TV en attente (le code à 4 chiffres reste saisi sur le Mac).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Microphone par défaut mémorisé et édition complète des
+préréglages :&lt;/strong&gt; La création ou le remplacement d’un préréglage
+enregistre désormais automatiquement le microphone système par défaut
+(sans modifier le gain ni la sourdine lors de l’application ; les
+anciens préréglages laissent votre microphone inchangé). Un éditeur
+dédié permet de consulter et modifier directement les quatre sections
+d’un préréglage — &lt;strong&gt;Sorties, Entrée, Écrans et Apps&lt;/strong&gt; —
+avec enregistrement instantané, annulation unifiée et sans interrompre
+la lecture.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Associations MIDI multi-apps :&lt;/strong&gt; Associez un même
+fader, potentiomètre ou bouton MIDI à plusieurs apps simultanément avec
+synchronisation du volume, pas relatifs, mise en sourdine groupée,
+libellés &lt;strong&gt;Couper le son de plusieurs apps…&lt;/strong&gt; plus clairs
+et résumé HUD.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Joyeux Noël :&lt;/strong&gt; Ajout d’une douce neige d’hiver et de
+personnages de fête en rotation en haut du panneau de la barre des
+menus. Activé automatiquement du 15 décembre au 5 janvier, ou modifiable
+à tout moment entre &lt;strong&gt;Automatique (saisonnier)&lt;/strong&gt;,
+&lt;strong&gt;Neige de Noël&lt;/strong&gt; et &lt;strong&gt;Désactivé&lt;/strong&gt; dans
+&lt;strong&gt;Réglages › Apparence › Effet d’interface&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="modifications"&gt;Modifications&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Résolution des commandes de lecture externes et HUD empilé
+:&lt;/strong&gt; Les commandes lecture/pause et changement de piste depuis
+MIDI, iPhone Remote, Stream Deck et CLI &amp;amp; MCP sont désormais
+découplées de l’arbitrage d’affichage de la carte &lt;strong&gt;À
+l’écoute&lt;/strong&gt; : la source musicale active reste prioritaire, avec
+repli naturel sur les touches multimédias système lorsqu’un navigateur
+ou une autre app lit de l’audio. Lorsque vous ajustez plusieurs volumes,
+luminosités, entrées ou apps en même temps, le HUD à l’écran empile
+jusqu’à 4 lignes en direct.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Typographie Mac unifiée et alignement affiné du panneau
+:&lt;/strong&gt; Hiérarchie typographique harmonisée sur tout le Mac,
+indicateurs d’état et boutons de droite alignés sur une grille cohérente
+tout en gardant les actions d’affichage dans les limites de la carte,
+avec coins arrondis et largeur de la carte &lt;strong&gt;Préréglages&lt;/strong&gt;
+préservés lors du repliage — merci à Francis.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fermeture plus réactive du sélecteur d’Audio Units
+:&lt;/strong&gt; La fermeture du sélecteur est désormais dissociée de
+l’insertion de l’Audio Unit pour une fermeture immédiate lors de l’ajout
+d’un effet.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="corrections"&gt;Corrections&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Correction des écarts de niveau local et de l’écho bref au démarrage
+lors de la lecture simultanée de haut-parleurs locaux et AirPlay dans
+Tutti ; renforcement du tampon en flux continu hors EQ contre les
+écritures par rafales et les décrochages de rattrapage, avec diagnostics
+enrichis.&lt;/li&gt;
+&lt;li&gt;Le routage d’apps multicanal privilégie désormais la capture native
+vérifiée afin de préserver les niveaux sans atténuation de mixage.&lt;/li&gt;
+&lt;li&gt;Lorsque l’AirPlay natif de macOS est actif depuis le Centre de
+contrôle, Tutti garde désormais la sortie AirPlay système visible dans
+la liste (masquée lorsqu’elle est inactive, sans badges d’effets non
+applicables) tout en cédant proprement sa session AirPlay.&lt;/li&gt;
+&lt;li&gt;Correction d’un plantage dans la démonstration des préréglages de
+l’écran d’accueil.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay &amp;amp; HomePod:&lt;/strong&gt; Entdecke und streame ohne
+virtuellen Audiotreiber an HomePod, HomePod-Stereopaare, Apple TV und
+Heimkino-Gruppen im lokalen Netzwerk (erfordert AirPlay 2-kompatible
+Geräte, macOS 14.4 oder neuer sowie die Berechtigungen &lt;strong&gt;Lokales
+Netzwerk&lt;/strong&gt; und &lt;strong&gt;Systemaudioaufnahme&lt;/strong&gt;). Spiele
+allein oder gleichzeitig mit lokalen Lautsprechern inklusive
+automatischer Hardware-Latenzanpassung, oder leite einzelne Apps per
+App-Routing an HomePod oder AirPlay-Lautsprecher weiter. Tausche
+Links/Rechts bei Stereopaaren ohne erneute Verbindung, kopple
+eigenständige Apple TVs per 4-stelligem PIN, speichere
+AirPlay-Lautsprecher in Presets und stelle ausgewählte HomePods beim
+Start oder Aufwachen automatisch wieder her (eigenständige Apple TVs
+werden zur Vermeidung unbeabsichtigten Einschaltens erst nach
+ausdrücklicher Auswahl verbunden). Die Auswahl in Tutti schaltet
+gleichzeitige Wiedergabe auf mehreren Geräten, App-Routing und
+Pro-Ausgabe-Effekte frei; ein Wechsel über das macOS-Kontrollzentrum
+nutzt Apples nativen Einzelgerät-Kanal mit geringer Latenz, und Tutti
+tritt automatisch zurück. AirPlay-Wiedergabe, gleichzeitige Wiedergabe,
+automatische Latenzanpassung und L/R-Tausch für Stereopaare sind
+kostenlos; Ausgabe-EQ, Audio Units, manuelle Ausgabeverzögerung,
+Balance, iPhone-Fernbedienung und Presets gehören zu Tutti Pro.
+AirPlay-Ausgaben in Tutti unterstützen den vollständigen Ausgabe-EQ und
+Audio Units; während die Hauptausgabe gleichzeitig über AirPlay und
+lokale Lautsprecher läuft, werden Ausgabe-EQ und Audio Units auf dem
+lokalen Spiegel vorübergehend pausiert. Echtzeit-Streaming bringt rund
+250–400 ms Pufferlatenz mit und eignet sich für Musik, Podcasts und
+Hintergrundaudio.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay &amp;amp; HomePod-Steuerung in Tutti Remote:&lt;/strong&gt; In
+Verbindung mit &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt; für iOS lassen sich
+HomePod- und AirPlay-Lautsprecher auf iPhone oder iPad auswählen und
+abwählen, in Lautstärke und Stummschaltung regeln sowie ausstehende
+Apple TV-Verbindungen abbrechen (der vierstellige Code wird weiterhin am
+Mac eingegeben).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Standardmikrofon in Presets und vollständige Bearbeitung
+aller 4 Bereiche:&lt;/strong&gt; Beim Erstellen oder Überschreiben eines
+Presets wird nun automatisch das aktuelle System-Standardmikrofon
+gespeichert (beim Anwenden bleiben Eingangspegel und Stummschaltung
+unverändert; ältere Presets lassen dein Mikrofon unberührt). Ein eigener
+Inhaltseditor erlaubt das Ansehen und Bearbeiten aller vier Bereiche –
+&lt;strong&gt;Ausgaben, Eingabe, Displays und Apps&lt;/strong&gt; – mit sofortigem
+Speichern, gemeinsamem Rückgängig und ohne Unterbrechung der
+Wiedergabe.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MIDI-Zuordnungen für mehrere Apps:&lt;/strong&gt; Verknüpfe einen
+einzelnen MIDI-Fader, Drehregler oder eine Taste gleichzeitig mit
+mehreren Apps – mit synchronisierter Lautstärke, relativen Schritten,
+gemeinsamer Stummschaltung, klareren Beschriftungen wie &lt;strong&gt;Mehrere
+Apps stummschalten…&lt;/strong&gt; und einem kompakten HUD.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Frohe Weihnachten:&lt;/strong&gt; Sanfter Winterschnee und
+wechselnde festliche Figuren zieren jetzt den oberen Bereich des
+Menüpanels. Vom 15. Dezember bis 5. Januar automatisch aktiv – oder
+jederzeit unter &lt;strong&gt;Einstellungen › Erscheinungsbild ›
+Oberflächeneffekt&lt;/strong&gt; zwischen &lt;strong&gt;Automatisch
+(Saisonal)&lt;/strong&gt;, &lt;strong&gt;Weihnachtsschnee&lt;/strong&gt; und
+&lt;strong&gt;Aus&lt;/strong&gt; umschaltbar.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="geändert"&gt;Geändert&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Externe Wiedergabesteuerung und gestapeltes
+Anpassungs-HUD:&lt;/strong&gt; Wiedergabe-/Pause- und Titelwechsel-Befehle von
+MIDI, iPhone-Fernbedienung, Stream Deck sowie CLI &amp;amp; MCP sind jetzt
+von der Anzeige-Arbitrierung der &lt;strong&gt;Aktuelle
+Wiedergabe&lt;/strong&gt;-Karte entkoppelt – aktive Musikquellen haben
+Vorrang, und bei laufenden Browsern oder anderen Apps übernehmen die
+System-Medientasten nahtlos. Werden mehrere Lautstärken, Helligkeiten,
+Eingänge oder Apps gleichzeitig angepasst, stapelt das HUD bis zu 4
+Live-Zeilen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Einheitliche Mac-Typografie und verfeinerte
+Panel-Ausrichtung:&lt;/strong&gt; Einheitliche Schriftgrößen und -hierarchien
+in der gesamten Mac-App, sauber am Raster ausgerichtete Statusanzeigen
+und Schaltflächen rechts im Menüpanel mit Display-Aktionen innerhalb der
+Kartengrenzen sowie saubere abgerundete Ecken und stabile Breite der
+Presets-Karte beim Ein- und Ausklappen – danke an Francis.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Schnelleres Schließen der Audio-Unit-Auswahl:&lt;/strong&gt; Das
+Schließen der Auswahl wurde vom Einfügen der Audio Unit getrennt, sodass
+sich das Auswahlfeld beim Hinzufügen eines Effekts sofort schließt.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="behoben"&gt;Behoben&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Pegelabweichungen und kurzes Start-Echo bei gleichzeitiger
+Wiedergabe lokaler Lautsprecher und AirPlay-Lautsprecher in Tutti wurden
+behoben; die Pufferung im Nicht-EQ-Dauerbetrieb wurde gegen
+Burst-Schreibvorgänge und Aufhol-Aussetzer gehärtet und um erweiterte
+Stream-Diagnosen ergänzt.&lt;/li&gt;
+&lt;li&gt;Mehrkanal-App-Routing bevorzugt nun die verifizierte native
+Stream-Aufnahme, um Pegelverluste durch Downmix zu vermeiden.&lt;/li&gt;
+&lt;li&gt;Wenn macOS-natives AirPlay über das Kontrollzentrum aktiv ist,
+bleibt die aktive System-AirPlay-Ausgabe in Tutti sichtbar (im Leerlauf
+ausgeblendet und ohne unpassende Effekt-Badges), während Tutti seine
+eigene AirPlay-Sitzung sauber freigibt.&lt;/li&gt;
+&lt;li&gt;Ein Absturz in der Presets-Demo des Einführungsassistenten wurde
+behoben.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay e HomePod:&lt;/strong&gt; Rileva e trasmetti verso
+HomePod, coppie stereo HomePod, Apple TV e sistemi Home Theater nella
+rete locale senza driver audio virtuali (richiede dispositivi
+compatibili con AirPlay 2, macOS 14.4 o successivo e le autorizzazioni
+&lt;strong&gt;Rete locale&lt;/strong&gt; e &lt;strong&gt;Registrazione audio di
+sistema&lt;/strong&gt;). Riproduci da solo o in sincronia con gli altoparlanti
+locali grazie all’allineamento automatico della latenza hardware, oppure
+indirizza singole app verso HomePod o altoparlanti AirPlay con il
+routing per app. Inverti i canali sinistro/destro delle coppie stereo
+senza riconnetterti, abbina Apple TV autonome con codice PIN a 4 cifre,
+includi gli altoparlanti AirPlay nei preset e ripristina automaticamente
+gli HomePod selezionati all’avvio o al risveglio (le Apple TV autonome
+richiedono la selezione esplicita per evitare accensioni involontarie
+della TV). Selezionare gli altoparlanti in Tutti abilita la riproduzione
+multi-dispositivo, il routing per app e gli effetti di uscita Pro; il
+passaggio dal Centro di Controllo di macOS utilizza il percorso nativo
+Apple a bassa latenza per singolo dispositivo e Tutti cede
+automaticamente il passo. Riproduzione AirPlay, riproduzione
+multi-dispositivo, allineamento automatico della latenza e inversione
+S/D delle coppie stereo sono gratuiti; equalizzatore di uscita, Audio
+Unit, ritardo manuale, bilanciamento, Telecomando iPhone e preset fanno
+parte di Tutti Pro. Le uscite AirPlay in Tutti supportano l’intera
+catena di equalizzatore e Audio Unit; quando l’uscita principale
+riproduce simultaneamente su AirPlay e altoparlanti locali,
+l’equalizzatore e le Audio Unit sul mirror locale vengono
+temporaneamente messi in pausa. Lo streaming in tempo reale introduce
+circa 250–400 ms di buffer, ideale per musica, podcast e audio di
+sottofondo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Controllo AirPlay e HomePod in Tutti Remote:&lt;/strong&gt;
+Abbinando &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt; su iOS puoi selezionare o
+deselezionare HomePod e altoparlanti AirPlay, regolarne volume e stato
+muto e annullare un abbinamento Apple TV in attesa direttamente da
+iPhone o iPad (il codice a 4 cifre si inserisce comunque sul Mac).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Microfono predefinito nei preset e modifica completa delle 4
+sezioni:&lt;/strong&gt; Creando o sovrascrivendo un preset viene ora salvato
+automaticamente il microfono predefinito di sistema (l’applicazione
+cambia dispositivo senza alterare guadagno o stato muto; i preset
+precedenti non modificano il microfono attuale). Un editor dedicato
+consente di consultare e modificare tutte e quattro le sezioni del
+preset — &lt;strong&gt;Uscite, Ingresso, Schermi e App&lt;/strong&gt; — con
+salvataggio immediato, annullamento unificato e senza interrompere la
+riproduzione.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mappature MIDI multi-app:&lt;/strong&gt; Collega un singolo fader,
+manopola o pulsante MIDI a più app contemporaneamente con
+sincronizzazione del volume, regolazione relativa,
+attivazione/disattivazione audio unificata, etichette più chiare come
+&lt;strong&gt;Silenzia più app…&lt;/strong&gt; e HUD riassuntivo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Buon Natale:&lt;/strong&gt; Aggiunta una leggera nevicata
+invernale con personaggi festivi a rotazione nella parte superiore del
+pannello della barra dei menu. Attivo automaticamente dal 15 dicembre al
+5 gennaio, oppure regolabile in qualsiasi momento tra &lt;strong&gt;Automatico
+(stagionale)&lt;/strong&gt;, &lt;strong&gt;Neve di Natale&lt;/strong&gt; e
+&lt;strong&gt;Disattivato&lt;/strong&gt; in &lt;strong&gt;Impostazioni › Aspetto › Effetto
+interfaccia&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="modifiche"&gt;Modifiche&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Risoluzione dei comandi di riproduzione esterni e HUD
+impilato:&lt;/strong&gt; I comandi riproduci/pausa e cambio traccia da MIDI,
+Telecomando iPhone, Stream Deck e CLI &amp;amp; MCP sono ora indipendenti
+dall’arbitraggio della scheda &lt;strong&gt;In riproduzione&lt;/strong&gt;: danno
+priorità alla sorgente musicale attiva e ripiegano sui tasti
+multimediali di sistema quando sta suonando un browser o un’altra app.
+Regolando più volumi, luminosità, ingressi o app insieme, l’HUD su
+schermo impila fino a 4 righe in tempo reale.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tipografia Mac uniformata e allineamento del pannello
+migliorato:&lt;/strong&gt; Gerarchia tipografica unificata in tutta l’app Mac,
+indicatori di stato e pulsanti sul lato destro allineati su una griglia
+coerente mantenendo le azioni schermo entro i bordi della scheda, con
+angoli arrotondati e larghezza della scheda &lt;strong&gt;Preset&lt;/strong&gt;
+preservati durante la chiusura delle sezioni — grazie a Francis.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Chiusura più rapida del selettore Audio Unit:&lt;/strong&gt; La
+chiusura del selettore è stata separata dall’inserimento dell’Audio
+Unit, così il menu si chiude all’istante quando aggiungi un
+effetto.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="correzioni"&gt;Correzioni&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Risolti gli scostamenti di livello locale e il breve eco iniziale
+durante la riproduzione simultanea di altoparlanti locali e AirPlay in
+Tutti; rafforzato il buffering continuo senza EQ contro scritture a
+raffica e interruzioni di recupero, con diagnostica di flusso
+ampliata.&lt;/li&gt;
+&lt;li&gt;Il routing multicanale per app ora preferisce l’acquisizione nativa
+verificata per preservare i livelli senza attenuazione da downmix.&lt;/li&gt;
+&lt;li&gt;Quando l’AirPlay nativo di macOS è attivo dal Centro di Controllo,
+Tutti mantiene visibile nell’elenco l’uscita AirPlay di sistema attiva
+(nascondendola quando è inattiva e senza badge di effetti non
+applicabili), cedendo in modo pulito la sessione AirPlay di Tutti.&lt;/li&gt;
+&lt;li&gt;Risolto un arresto anomalo nella demo dei preset durante la
+configurazione iniziale.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay y HomePod:&lt;/strong&gt; Descubre y transmite a HomePod,
+pares estéreo HomePod, Apple TV y conjuntos de cine en casa en tu red
+local sin controladores de audio virtuales (requiere dispositivos
+compatibles con AirPlay 2, macOS 14.4 o posterior y permisos de
+&lt;strong&gt;Red local&lt;/strong&gt; y &lt;strong&gt;Grabación de audio del
+sistema&lt;/strong&gt;). Reproduce solo o de forma simultánea con altavoces
+locales con alineación automática de latencia de hardware, o envía apps
+concretas a HomePod o altavoces AirPlay mediante el enrutamiento por
+app. Intercambia los canales izquierdo y derecho de un par estéreo sin
+reconectar, enlaza Apple TV independientes mediante PIN de 4 dígitos,
+guarda altavoces AirPlay en presets y reconecta automáticamente los
+HomePod seleccionados al iniciar o al reactivar el Mac (los Apple TV
+independientes requieren selección manual para evitar encender el
+televisor por error). Al seleccionar altavoces en Tutti dispones de
+reproducción multidispositivo simultánea, enrutamiento por app y efectos
+de salida Pro; al cambiar desde el Centro de control de macOS se usa el
+canal nativo de baja latencia para un solo dispositivo y Tutti cede el
+paso automáticamente. La reproducción AirPlay, la reproducción
+multidispositivo, la alineación automática de latencia y el intercambio
+I/D en pares estéreo son gratuitos; el ecualizador de salida, Audio
+Units, retardo manual, balance, Control remoto de iPhone y presets
+forman parte de Tutti Pro. Las salidas AirPlay en Tutti admiten la
+cadena completa de ecualizador de salida y Audio Units; mientras la
+salida principal reproduce a la vez en AirPlay y altavoces locales, el
+ecualizador de salida y las Audio Units del espejo local quedan en pausa
+temporalmente. La transmisión en tiempo real añade unos 250–400 ms de
+búfer, ideal para música, pódcasts y audio de fondo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Control de AirPlay y HomePod en Tutti Remote:&lt;/strong&gt; Con
+&lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt; en iOS puedes seleccionar o
+deseleccionar HomePod y altavoces AirPlay, ajustar su volumen o
+silenciarlos y cancelar una conexión pendiente con Apple TV desde el
+iPhone o iPad (el código de cuatro dígitos sigue introduciéndose en el
+Mac).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Micrófono predeterminado en presets y edición completa de
+las 4 secciones:&lt;/strong&gt; Al crear o sobrescribir un preset ahora se
+guarda automáticamente el micrófono predeterminado del sistema (al
+aplicarlo no cambia la ganancia ni el silencio de entrada; los presets
+anteriores mantienen sin cambios el micrófono actual). Un editor
+dedicado permite consultar y editar las cuatro secciones del preset
+—&lt;strong&gt;Salidas, Entrada, Pantallas y Apps&lt;/strong&gt;— con guardado
+inmediato, deshacer unificado y sin interrumpir la reproducción.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Asignaciones MIDI para varias apps:&lt;/strong&gt; Vincula un solo
+deslizador, mando o botón MIDI a varias apps a la vez con volumen
+sincronizado, ajuste relativo, silencio conjunto, etiquetas más claras
+como &lt;strong&gt;Silenciar varias apps…&lt;/strong&gt; y un HUD de resumen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Feliz Navidad:&lt;/strong&gt; Añadimos una suave nieve invernal y
+personajes festivos rotativos en la cabecera del panel de la barra de
+menús. Se activa automáticamente del 15 de diciembre al 5 de enero, y
+puedes cambiar entre &lt;strong&gt;Automático (de temporada)&lt;/strong&gt;,
+&lt;strong&gt;Nieve de Navidad&lt;/strong&gt; y &lt;strong&gt;Desactivado&lt;/strong&gt; cuando
+quieras en &lt;strong&gt;Ajustes › Apariencia › Efecto de
+interfaz&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="cambios"&gt;Cambios&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Resolución de controles de reproducción externos y HUD
+apilado:&lt;/strong&gt; Los comandos de reproducir/pausar y cambio de pista
+desde MIDI, Control remoto de iPhone, Stream Deck y CLI &amp;amp; MCP se
+desacoplan ahora del arbitraje visual de &lt;strong&gt;En
+reproducción&lt;/strong&gt;: controlan primero la fuente de música activa y
+recurren a las teclas multimedia del sistema cuando suena un navegador u
+otra app. Al ajustar varios volúmenes, brillos, entradas o apps a la
+vez, el HUD en pantalla apila hasta 4 filas en vivo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tipografía unificada en Mac y mejor alineación del
+panel:&lt;/strong&gt; Se unificó la jerarquía tipográfica en toda la app de
+Mac, se alinearon los indicadores de estado y botones derechos en una
+cuadrícula consistente manteniendo las acciones de pantalla dentro de
+los límites de la tarjeta, y se conservaron las esquinas redondeadas y
+el ancho estable de la tarjeta &lt;strong&gt;Presets&lt;/strong&gt; al plegar
+secciones — gracias a Francis.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cierre más rápido del selector de Audio Units:&lt;/strong&gt; Se
+separó el cierre del selector de la inserción del Audio Unit para que el
+menú se cierre al instante al añadir un efecto.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="correcciones"&gt;Correcciones&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Se corrigieron las diferencias de nivel local y el breve eco al
+iniciar al reproducir altavoces locales junto con altavoces AirPlay en
+Tutti; se reforzó el búfer en flujo continuo sin EQ frente a escrituras
+en ráfaga y cortes al recuperar el ritmo, con diagnósticos
+ampliados.&lt;/li&gt;
+&lt;li&gt;El enrutamiento multicanal por app ahora prioriza la captura nativa
+verificada para conservar el nivel de reproducción sin atenuación por
+mezcla.&lt;/li&gt;
+&lt;li&gt;Cuando el AirPlay nativo de macOS está activo desde el Centro de
+control, Tutti mantiene visible en la lista la salida AirPlay del
+sistema activa (ocultándola cuando está inactiva y sin insignias de
+efectos no aplicables) y cede su sesión AirPlay sin conflictos.&lt;/li&gt;
+&lt;li&gt;Se corrigió un cierre inesperado en la demostración de presets del
+asistente de bienvenida.&lt;/li&gt;
+&lt;/ul&gt;
+</description></item>
+        <item>
             <title>2.2.0</title>
             <pubDate>Mon, 07 Dec 2026 00:32:26 +0800</pubDate>
             <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.2.0</link>
@@ -70,7 +798,7 @@ efficient.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
             <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.2.0/Tutti-2.2.0.zip" length="14254926" type="application/octet-stream" sparkle:edSignature="mm4w1TiPyk48gJATYQ7A6HVlHkppQPSfpK9LRK8I4bYLWDByoIXxJwWb4RsLflzuU9uQSrND0XkvKeMemDKXCA==" />
-        <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+            <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;MIDI 控制器支持&lt;/strong&gt;：用实体推子、旋钮和按钮直接控制
 Tutti。内置 12 款常见控制器模板，也支持通过 &lt;strong&gt;MIDI Learn&lt;/strong&gt;
@@ -114,7 +842,8 @@ Pro 时保持停用并保留原有参数，也可以随时移除。&lt;/li&gt;
 &lt;li&gt;修复输入混音（Input
 Mix）测试信号电平偏移，并提升电平表刷新效率。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+</description>
+            <description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;MIDI 控制器支援&lt;/strong&gt;：用實體推桿、旋鈕和按鈕直接控制
 Tutti。內建 12 款常見控制器範本，也支援透過 &lt;strong&gt;MIDI Learn&lt;/strong&gt;
@@ -159,7 +888,8 @@ Pro 時保持停用並保留原有參數，也能隨時移除。&lt;/li&gt;
 &lt;li&gt;修正輸入混音（Input
 Mix）測試訊號電平偏差，並提升電平表更新效率。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
+</description>
+            <description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;MIDI コントローラ対応：&lt;/strong&gt;
 物理フェーダー、ノブ、ボタンで Tutti を操作できます。内蔵の 12
@@ -208,7 +938,8 @@ EQ 設定は自動で移行され、Pro
 のプライバシー権限状態の追跡と、アクセス復旧の案内を改善しました。&lt;/li&gt;
 &lt;li&gt;入力ミックスのテスト信号レベルを修正し、レベルメーターの更新効率を高めました。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
+</description>
+            <description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;MIDI 컨트롤러 지원:&lt;/strong&gt; 물리 페이더, 노브, 버튼으로
 Tutti를 바로 제어하세요. 기본 제공 12종 컨트롤러 템플릿 또는
@@ -261,7 +992,8 @@ Tutti를 바로 제어하세요. 기본 제공 12종 컨트롤러 템플릿 또�
 &lt;li&gt;입력 믹스(Input Mix) 테스트 신호 레벨을 바로잡고 레벨 미터 갱신
 효율을 높였습니다.&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
+</description>
+            <description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Prise en charge des contrôleurs MIDI :&lt;/strong&gt; Pilotez
 Tutti avec vos faders, potentiomètres et boutons grâce à 12 modèles de
@@ -325,7 +1057,8 @@ des conseils pour rétablir l’accès.&lt;/li&gt;
 &lt;li&gt;Correction des niveaux du signal de test du mixage d’entrée et mise
 à jour plus efficace des indicateurs de niveau.&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
+</description>
+            <description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;MIDI-Controller-Unterstützung:&lt;/strong&gt; Steuere Tutti direkt
 mit Fadern, Drehreglern und Tasten – über 12 integrierte
@@ -387,7 +1120,8 @@ klarere Hinweise zur Wiederherstellung des Zugriffs.&lt;/li&gt;
 &lt;li&gt;Pegel der Eingangsmix-Testsignale korrigiert und die Aktualisierung
 der Pegelanzeigen effizienter gemacht.&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
+</description>
+            <description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Supporto controller MIDI:&lt;/strong&gt; Controlla Tutti con
 fader, manopole e pulsanti fisici usando 12 modelli di controller
@@ -449,7 +1183,8 @@ le indicazioni per ripristinare l’accesso.&lt;/li&gt;
 &lt;li&gt;Corretti i livelli dei segnali di prova del mix di ingresso e reso
 più efficiente l’aggiornamento degli indicatori di livello.&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
+</description>
+            <description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Compatibilidad con controladores MIDI:&lt;/strong&gt; Controla
 Tutti con deslizadores, mandos y botones físicos mediante 12 plantillas
@@ -511,7 +1246,8 @@ la guía para restaurar el acceso.&lt;/li&gt;
 &lt;li&gt;Se corrigieron los niveles de la señal de prueba de la mezcla de
 entrada y se optimizó la actualización de los medidores de nivel.&lt;/li&gt;
 &lt;/ul&gt;
-</description></item>
+</description>
+        </item>
         <item>
             <title>2.1.0</title>
             <pubDate>Wed, 25 Nov 2026 20:08:01 +0800</pubDate>
@@ -645,37 +1381,6 @@ Pro，且調整時不會跳出螢幕提示打擾工作。&lt;/li&gt;
 macOS
 的系統設定標題，離開首次引導權限頁時也會自動關閉引導浮窗。（感謝使用者数码旭）&lt;/li&gt;
 &lt;li&gt;修復桌面小工具控制及多項 macOS 互動細節問題。&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-        </item>
-        <item>
-            <title>2.0.1</title>
-            <pubDate>Sat, 21 Nov 2026 07:35:49 +0800</pubDate>
-            <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.0.1</link>
-            <sparkle:version>33</sparkle:version>
-            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description>&lt;h2 id="fixed"&gt;Fixed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;A connected output could show a “Retry” button after you stopped
-routing audio to it. Its EQ and Audio Unit effects now wait quietly and
-resume with their saved settings when you use the output again. (thanks
-安竹)&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.0.1/Tutti-2.0.1.zip" length="12039481" type="application/octet-stream" sparkle:edSignature="ynlSrTp/7BZNZIkwCf8DoTIoG0uYXXymhpI+JMH8d6c2q9OP+5FbP/gB6197r7exqcQLV8Pjrcn826m/4bQfBg==" />
-            <description xml:lang="zh-Hans">&lt;h2 id="修复"&gt;修复&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;已连接的输出没有播放路由时，音效面板曾误报失败并显示“重试”。现在会保留已启用的
-EQ、Audio Unit
-音效及参数，再次向该输出播放时自动恢复。（感谢用户安竹）&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="zh-Hant">&lt;h2 id="修正"&gt;修正&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;已連接的輸出沒有播放路由時，音效面板曾誤報失敗並顯示「重試」。現在會保留已啟用的
-EQ、Audio Unit
-音效及參數，再次透過該輸出播放時自動恢復。（感謝使用者安竹）&lt;/li&gt;
 &lt;/ul&gt;
 </description>
         </item>
