@@ -86,7 +86,7 @@ Tutti Remote 的 iPhone App 免费下载，遥控需要 Mac 端 Tutti Pro。
 ## 实体控制器与自动化
 
 - **MIDI 控制器**：通过 USB 或蓝牙连接兼容 CoreMIDI 的 MIDI 1.0 键盘或推子台。在「设置 → 控制器」开启 MIDI 后，从内置模板选择控件，或用 MIDI Learn 学习新控件。无需与 Tutti 配对。
-- **Stream Deck 与 Stream Deck+**：在「设置 → 控制器」开启 Stream Deck 控制，再到插件设置输入配对码。只在同一台 Mac 上配对，无需开启 iPhone 遥控。插件仍在商店审核中。
+- **Stream Deck 与 Stream Deck+**：在「设置 → 控制器」开启 Stream Deck 控制，再到插件设置输入配对码。只在同一台 Mac 上配对，无需开启 iPhone 遥控。可直接在 [Elgato Marketplace](https://marketplace.elgato.com/product/tutti-5a8e8285-f21a-40d7-b611-c15042314b84) 安装插件。
 - **[Tutti Remote for iPhone](https://apps.apple.com/app/tutti-remote/id6788375184)**：通过局域网调整输出（iOS 2.1.0 及以上支持 AirPlay 与 HomePod 控制）、设备和 App 音量、音乐播放与显示器亮度。
 - **[Raycast](https://www.raycast.com/Barrybarrywu/tutti)**：设置音量、静音或应用预设。
 - **Shortcuts、Siri 与 Spotlight**：把切换预设、静音或设置音量接入工作流，详见[使用文档](https://tutti.barrybarrywu.com/zh/docs/)。

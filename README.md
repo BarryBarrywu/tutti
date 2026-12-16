@@ -86,7 +86,7 @@ Tutti Remote is free to download on iPhone; controlling your Mac requires Tutti 
 ## Hardware controllers & automation
 
 - **MIDI controllers** — connect a CoreMIDI-compatible MIDI 1.0 keyboard or fader surface over USB or Bluetooth. Enable MIDI in **Settings → Controllers**, then assign the controls from a built-in template or use MIDI Learn. No pairing with Tutti is needed.
-- **Stream Deck and Stream Deck+** — enable Stream Deck control in **Settings → Controllers** and enter the pairing code in the plug-in's settings. Pairing is local to the same Mac and does not require iPhone Remote. Marketplace review is still in progress.
+- **Stream Deck and Stream Deck+** — enable Stream Deck control in **Settings → Controllers** and enter the pairing code in the plug-in's settings. Pairing is local to the same Mac and does not require iPhone Remote. Install the plug-in directly from [Elgato Marketplace](https://marketplace.elgato.com/product/tutti-5a8e8285-f21a-40d7-b611-c15042314b84).
 - **[Tutti Remote for iPhone](https://apps.apple.com/app/tutti-remote/id6788375184)** — control outputs (including AirPlay & HomePod in iOS 2.1.0+), device and app volume, music playback, and display brightness over your local network.
 - **[Raycast](https://www.raycast.com/Barrybarrywu/tutti)** — set volume, mute, or apply a preset.
 - **Shortcuts, Siri & Spotlight** — use Tutti actions to switch presets, mute, or set volume in your workflows. See the [setup guide](https://tutti.barrybarrywu.com/docs/).
