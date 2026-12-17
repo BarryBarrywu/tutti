@@ -6,6 +6,804 @@
         <description>Tutti release feed</description>
         <language>en</language>
         <item>
+            <title>2.3.1</title>
+            <pubDate>Thu, 17 Dec 2026 19:30:52 +0800</pubDate>
+            <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.3.1</link>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>2.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2 id="added"&gt;Added&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Bluetooth HFP/SCO audio degradation detection and one-click
+recovery:&lt;/strong&gt; When an active Bluetooth output drops into
+low-quality mono call mode (HFP/SCO, 16 kHz or lower), Tutti now
+displays a compact orange warning icon on that output row in both the
+menu panel and the native status menu (staying hidden during normal
+stereo A2DP playback). Clicking the warning switches the system default
+input once to your built-in microphone—or another available
+non-Bluetooth input—to restore high-quality stereo output without
+changing your persistent headphone quality setting. If no non-Bluetooth
+input is available, it shows a read-only hint explaining that high
+quality will return automatically once the microphone is no longer in
+use.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Paired VRR mode detection and disconnect recovery for
+external displays:&lt;/strong&gt; On external displays that expose paired
+fixed-refresh and Variable Refresh Rate (VRR) modes with the same
+resolution and nominal refresh rate, Tutti now distinguishes VRR modes
+accurately instead of collapsing or mislabeling them. Display disconnect
+and reconnect recovery uses the same VRR-aware mode matching so the
+exact VRR or fixed mode is restored.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="changed"&gt;Changed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Direct Elgato Marketplace link in Stream Deck
+settings:&lt;/strong&gt; The Stream Deck settings section now opens Tutti’s
+official Elgato Marketplace product page directly instead of a
+Marketplace search page.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Idle AirPlay discovery throttling and on-demand
+wake:&lt;/strong&gt; Background AirPlay Bonjour scanning now pauses
+automatically after 15 seconds of inactivity while preserving the
+last-discovered speaker cache, reducing Wi-Fi latency spikes caused by
+continuous background discovery. Discovery wakes immediately whenever
+you open the menu panel, status menu, or Settings, when Tutti Remote
+connects, when external controls (CLI, Remote, URL, Shortcuts, Presets,
+or hotkeys) query or target an AirPlay speaker, or on network changes
+and wake from sleep, and stays active while any AirPlay route, reconnect
+wait, PIN prompt, or HomePod restore is in progress.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Upgraded structured AirPlay diagnostics (Schema 3):&lt;/strong&gt;
+Exported local diagnostic logs now use Schema 3 with privacy-safe
+AirPlay snapshots and structured events covering disconnects, warnings,
+Bonjour discovery lifecycle transitions, and explicit suspension reasons
+that distinguish network path loss from Bonjour going offline.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lower peak memory during external display
+initialization:&lt;/strong&gt; External display management now drains
+temporary objects immediately inside an autorelease pool during
+initialization, reducing peak memory usage without changing display or
+HDR behavior.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="fixed"&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Adapted to macOS 27.3’s split &lt;strong&gt;System &amp;amp; App Protection
+Override&lt;/strong&gt; authorization: Tutti now detects when access is
+limited to &lt;strong&gt;Selected Apps Only&lt;/strong&gt; and guides you in
+Settings, Onboarding, and the permission guide to remove and re-add
+Tutti with &lt;strong&gt;Override System Protections&lt;/strong&gt;, fixing silent
+volume and brightness media key failures, false “granted” status
+reports, and an issue where newly granted runtime access required
+restarting Tutti before media keys could be sent.&lt;/li&gt;
+&lt;li&gt;Fixed an issue where launching Tutti could overwrite a saved
+output’s current volume with a stale stored value and cause a sudden
+volume drop: volume adjustments made to saved outputs outside Tutti are
+now persisted so the latest level is restored on next launch.&lt;/li&gt;
+&lt;li&gt;Protected active AirPlay and HomePod stereo pair playback sessions
+from transient Bonjour drops: connected streams rely on live transport
+health rather than disconnecting immediately on brief discovery blips,
+and verified HomePod stereo pair grouping is remembered during active
+discovery so a single speaker’s temporary advertisement drop no longer
+splits the pair or interrupts playback (clearing immediately on actual
+unpairing, network loss, or sleep).&lt;/li&gt;
+&lt;li&gt;Fixed a stale error warning that could linger after switching from
+macOS native AirPlay back to a local output (or switching explicitly via
+Tutti’s direct AirPlay routing), and updated switch-failure tooltips in
+the menu panel and status menu to list the specific affected output
+device names.&lt;/li&gt;
+&lt;li&gt;Fixed an issue where changing the interface language in Settings and
+clicking &lt;strong&gt;Restart Now&lt;/strong&gt; could quit Tutti without
+relaunching due to a brief macOS Launch Services single-instance
+deregistration delay: Tutti now waits for the exiting process to finish
+and automatically retries relaunching with short backoff so the app
+restarts reliably in the new language.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="security"&gt;Security&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Tightened automatic update safety so Tutti only accepts signed app
+archive updates and never installs installer packages (disabling
+SUAllowsPackageUpdates), ensures links inside update release notes open
+only when you explicitly click them, and includes the latest updater
+hardening by upgrading &lt;strong&gt;Sparkle&lt;/strong&gt; to
+&lt;strong&gt;2.11.0&lt;/strong&gt;. Also fixes an issue where the update window
+could fail to activate and come to the front when triggered from the
+menu bar (NSStatusItem).&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.3.1/Tutti-2.3.1.zip" length="16449918" type="application/octet-stream" sparkle:edSignature="cTHhQjdoc6d9brg24nwzYzCA7bPk6cQ5SG/Q1KbhBqMwFsRv3wCCUYgSj9rEIXTnrjPnVwtTbU8gddMngH0BBQ==" />
+        <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;蓝牙 HFP/SCO
+音质降级检测与一键恢复&lt;/strong&gt;：当正在使用的蓝牙输出设备跌入低音质单声道通话模式（HFP/SCO，采样率
+16 kHz
+及以下）时，菜单面板和原生状态栏菜单的对应输出行右侧会显示紧凑的橙色警告图标（正常立体声
+A2DP
+播放时不显示）。点击图标即可一次性将系统默认输入切回内置麦克风或其他可用的非蓝牙输入设备以恢复高音质立体声，不会改动原有的耳机音质保护设置；若当前没有可用的非蓝牙输入设备，则显示只读提示，说明结束麦克风占用后会自动恢复高音质。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;外接显示器可变刷新率（VRR）成对模式识别与断连恢复&lt;/strong&gt;：针对同一分辨率和标称刷新率下同时提供固定刷新率与可变刷新率（VRR）成对模式的外接显示器，Tutti
+现可准确区分并列出 VRR
+模式，避免成对模式被合并或误标；外接显示器断开重连或恢复显示模式时，也会沿用同一套
+VRR 感知的模式匹配逻辑，精确恢复原本的 VRR 或固定刷新率模式。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="变更"&gt;变更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Stream Deck 设置页直达官方 Marketplace 页面&lt;/strong&gt;：Stream
+Deck 设置页的插件入口现已直接跳转到 Elgato Marketplace 上的 Tutti
+官方产品页面，不再跳转到搜索结果页。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;闲置 AirPlay 发现节流与按需唤醒&lt;/strong&gt;：无操作 15
+秒后自动暂停后台 AirPlay Bonjour
+发现扫描并保留最近一次已发现的扬声器缓存，降低持续后台扫描带来的 Wi-Fi
+延迟尖峰。打开菜单面板、原生状态栏菜单或设置，连接 Tutti Remote，通过
+CLI、Remote、URL、快捷指令、预设或快捷键查询或控制 AirPlay
+扬声器，以及网络变化或休眠唤醒时都会立即唤醒发现；只要存在活跃或待连接的
+AirPlay 路由、重连等待、PIN 配对或 HomePod
+恢复流程，就不会暂停发现。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;升级 AirPlay 结构化诊断日志（Schema
+3）&lt;/strong&gt;：导出的本地诊断日志升级至 Schema 3，新增脱敏的 AirPlay
+状态快照与结构化事件记录，涵盖断连、告警、Bonjour
+发现生命周期，以及明确区分网络中断与 Bonjour 离线的挂起原因。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;降低外接显示器管理初始化峰值内存占用&lt;/strong&gt;：在初始化外接显示器管理组件时通过自动释放池（autoreleasepool）即时回收临时对象，在不改变显示器与
+HDR 行为的前提下降低初始化阶段的内存峰值。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修复"&gt;修复&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;适配 macOS 27.3「系统与 App 保护覆盖」拆分授权：可准确识别「仅限所选
+App」受限授权状态，并在设置、新手引导与权限指引中引导移除后重新添加并选择「覆盖系统保护」；同时修复媒体键与亮度键静默失效、权限状态被误判为已授权，以及运行期新授予权限后仍需重启
+Tutti 才能发送媒体键的问题。&lt;/li&gt;
+&lt;li&gt;修复启动 Tutti
+后已保存输出设备的当前音量被旧值覆盖、导致音量骤降的问题：在 Tutti
+外部对已选输出所做的音量调整现会及时持久化，下次启动时恢复为最新音量。&lt;/li&gt;
+&lt;li&gt;保护活跃的 AirPlay 与 HomePod 立体声对播放会话免受瞬时 Bonjour
+丢包误断：已建立的直连播放改为以实时传输链路健康状态为准，不再因短暂的发现广播抖动而立刻断开；并在活跃发现周期内记住已验证的
+HomePod
+立体声对分组信息，避免单只扬声器广播瞬断导致立体声对拆分或播放中断（真正解除配对、网络中断或系统休眠时会立即清除或更新）。&lt;/li&gt;
+&lt;li&gt;修复从 macOS 原生 AirPlay 切回本地输出（或显式切换到 Tutti AirPlay
+路由）后残留错误告警提示的问题，并在菜单面板与原生状态栏菜单的切换失败提示中列出具体受影响的输出设备名称。&lt;/li&gt;
+&lt;li&gt;修复在设置中切换界面语言并点击「立即重启」后，因 macOS Launch
+Services
+单实例注销短暂滞后导致应用退出后可能无法自动重新启动的问题：现改为等待旧进程退出后以短退避自动重试拉起，确保切换语言后稳定重启并生效新语言。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="安全"&gt;安全&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;进一步收紧自动更新的安全性，确保 Tutti
+仅接受已签名的应用压缩包更新、禁止运行安装包格式更新（关闭
+SUAllowsPackageUpdates），保证更新说明中的链接仅在用户主动点击时才会打开，并通过将
+&lt;strong&gt;Sparkle&lt;/strong&gt; 自动更新框架升级至 &lt;strong&gt;2.11.0&lt;/strong&gt;
+纳入最新安全加固；同时修复从菜单栏状态项（NSStatusItem）触发检查更新时，更新窗口可能无法自动激活置顶的问题。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;藍牙 HFP/SCO
+音質降級偵測與一鍵恢復&lt;/strong&gt;：當正在使用的藍牙輸出裝置掉入低音質單聲道通話模式（HFP/SCO，取樣率
+16 kHz
+以下）時，選單面板與原生狀態列選單的對應輸出列右側會顯示精巧的橘色警告圖示（正常立體聲
+A2DP
+播放時不顯示）。點擊圖示即可一次性將系統預設輸入切回內建麥克風或其他可用的非藍牙輸入裝置以恢復高音質立體聲，不會更動原有的耳機音質保護設定；若目前沒有可用的非藍牙輸入裝置，則顯示唯讀提示，說明結束麥克風佔用後會自動恢復高音質。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;外接顯示器可變更新頻率（VRR）成對模式識別與斷線恢復&lt;/strong&gt;：針對同一解析度與標稱更新頻率下同時提供固定更新頻率與可變更新頻率（VRR）成對模式的外接顯示器，Tutti
+現可準確區分並列出 VRR
+模式，避免成對模式被合併或誤標；外接顯示器中斷重連或恢復顯示模式時，也會沿用同一套
+VRR 感知的模式比對邏輯，精準還原原本的 VRR 或固定更新頻率模式。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="變更"&gt;變更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Stream Deck 設定頁直達官方 Marketplace 頁面&lt;/strong&gt;：Stream
+Deck 設定頁的外掛連結現已直接開啟 Elgato Marketplace 上的 Tutti
+官方產品頁，不再導向搜尋結果頁。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;閒置 AirPlay 探索節流與按需喚醒&lt;/strong&gt;：無操作 15
+秒後自動暫停背景 AirPlay Bonjour
+探索掃描並保留最近一次已探索的揚聲器快取，減少持續背景掃描造成的 Wi-Fi
+延遲尖峰。開啟選單面板、原生狀態列選單或設定，連線 Tutti Remote，透過
+CLI、Remote、URL、捷徑、預設或快捷鍵查詢或控制 AirPlay
+揚聲器，以及網路變動或休眠喚醒時皆會立即喚醒探索；只要存在啟用中或待連線的
+AirPlay 路由、重連等待、PIN 配對或 HomePod
+恢復流程，就不會暫停探索。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;升級 AirPlay 結構化診斷記錄（Schema
+3）&lt;/strong&gt;：匯出的本機診斷記錄升級至 Schema 3，新增去識別化的 AirPlay
+狀態快照與結構化事件記錄，涵蓋斷線、告警、Bonjour
+探索生命週期，以及明確區分網路中斷與 Bonjour 離線的暫停原因。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;降低外接顯示器管理初始化峰值記憶體佔用&lt;/strong&gt;：初始化外接顯示器管理元件時透過自動釋放池（autoreleasepool）即時回收暫存物件，在不改變顯示器與
+HDR 行為的前提下降低初始化階段的記憶體峰值。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修復"&gt;修復&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;適配 macOS 27.3「覆蓋系統與App防護」拆分授權：可準確識別「僅限所選
+App」受限授權狀態，並在設定、新手導覽與權限指引中引導移除後重新加入並選擇「覆蓋系統防護」；同時修復媒體鍵與亮度鍵靜默失效、權限狀態誤判為已授權，以及執行期間新授予權限後仍需重新啟動
+Tutti 才能送出媒體鍵的問題。&lt;/li&gt;
+&lt;li&gt;修復啟動 Tutti
+後已儲存輸出裝置的目前音量被舊值覆寫、導致音量驟降的問題：在 Tutti
+外部對已選輸出所做的音量調整現會即時持久化，下次啟動時還原為最新音量。&lt;/li&gt;
+&lt;li&gt;保護使用中的 AirPlay 與 HomePod 立體聲配對播放工作階段免受短暫
+Bonjour
+掉包誤斷：已建立的直連播放改以即時傳輸連線健康狀態為準，不再因短暫的探索廣播抖動而立刻中斷；並在啟用探索週期內記住經驗證的
+HomePod
+立體聲配對分組資訊，避免單一揚聲器廣播瞬斷導致立體聲配對拆分或播放中斷（實際解除配對、網路中斷或系統休眠時會立即清除或更新）。&lt;/li&gt;
+&lt;li&gt;修復從 macOS 原生 AirPlay 切回本機輸出（或明確切換至 Tutti AirPlay
+路由）後殘留錯誤告警提示的問題，並在選單面板與原生狀態列選單的切換失敗提示中列出具體受影響的輸出裝置名稱。&lt;/li&gt;
+&lt;li&gt;修復在設定中切換介面語言並點擊「立即重新啟動」後，因 macOS Launch
+Services
+單一執行個體註銷短暫延遲導致應用程式結束後可能無法自動重新啟動的問題：現改為等待舊行程結束後以短退避自動重試啟動，確保切換語言後穩定重新啟動並套用新語言。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="安全"&gt;安全&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;進一步收緊自動更新的安全性，確保 Tutti
+僅接受已簽章的應用程式壓縮檔更新、禁止執行安裝套件格式更新（關閉
+SUAllowsPackageUpdates），確保更新說明中的連結僅在使用者主動點擊時才會開啟，並透過將
+&lt;strong&gt;Sparkle&lt;/strong&gt; 自動更新框架升級至 &lt;strong&gt;2.11.0&lt;/strong&gt;
+納入最新安全加固；同時修復從選單列狀態項目（NSStatusItem）觸發檢查更新時，更新視窗可能無法自動啟用置頂的問題。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Bluetooth HFP/SCO
+音質低下の検知とワンクリック復元：&lt;/strong&gt; 使用中の Bluetooth
+出力が低音質のモノラル通話モード（HFP/SCO、16 kHz
+以下）に切り替わった場合、メニューパネルとネイティブステータスメニューの該当出力行の右側にコンパクトなオレンジ色の警告アイコンを表示します（通常のステレオ
+A2DP
+再生時は表示されません）。アイコンをクリックすると、ヘッドホン音質保護の常時設定を変更することなく、システムデフォルト入力を内蔵マイクまたは利用可能な非
+Bluetooth 入力へ一度だけ切り替えて高音質ステレオに戻します。利用可能な非
+Bluetooth
+入力がない場合は、マイク使用終了後に自動で高音質へ戻る旨の読み取り専用ヒントを表示します。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;外部ディスプレイの可変リフレッシュレート（VRR）ペアモード認識と切断復帰：&lt;/strong&gt;
+同じ解像度と公称リフレッシュレートで固定リフレッシュレートと可変リフレッシュレート（VRR）のペアモードを提供する外部ディスプレイにおいて、VRR
+モードを正確に識別・表示できるようになり、統合や誤表示を防ぎます。ディスプレイの切断・再接続時の復帰処理でも同じ
+VRR 対応のモード照合を使用し、元の VRR
+または固定リフレッシュレートモードを正確に復元します。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="変更"&gt;変更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Stream Deck 設定から Elgato Marketplace
+公式ページへ直接移動：&lt;/strong&gt; Stream Deck 設定のリンク先を、Elgato
+Marketplace の検索ページではなく Tutti
+の公式製品ページへ直接開くように変更しました。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;待機時の AirPlay
+検出スロットリングとオンデマンド再開：&lt;/strong&gt; 操作がない状態が 15
+秒続くと、最後に検出したスピーカーのキャッシュを保持したままバックグラウンドの
+AirPlay Bonjour スキャンを自動一時停止し、常時スキャンによる Wi-Fi
+レイテンシのスパイクを軽減します。メニューパネル・ステータスメニュー・設定を開いたとき、Tutti
+Remote
+接続時、CLI・Remote・URL・ショートカット・プリセット・ホットキーから
+AirPlay
+出力を参照・操作したとき、ネットワーク変化やスリープ復帰時に即座に検出を再開します。AirPlay
+経路・再接続待機・PIN 入力・HomePod
+復元が進行中の場合は一時停止しません。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay 構造化診断ログの強化（Schema 3）：&lt;/strong&gt;
+エクスポートされるローカル診断ログを Schema 3
+へ更新し、プライバシーに配慮した AirPlay
+状態スナップショットと、切断・警告・Bonjour
+検出のライフサイクル、さらにネットワーク切断と Bonjour
+オフラインを明確に区別する一時停止理由の構造化イベントを記録するようになりました。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;外部ディスプレイ管理の初期化時ピークメモリを削減：&lt;/strong&gt;
+外部ディスプレイ管理コンポーネントの初期化処理を自動解放プール（autoreleasepool）で囲み、一時オブジェクトを即座に解放することで、ディスプレイや
+HDR
+の動作を変えることなく初期化時のピークメモリ使用量を抑えました。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修正"&gt;修正&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;macOS 27.3
+の「システムとアプリの保護の上書き」分割認可に対応しました。「選択したアプリのみ」の制限状態を検知し、設定・オンボーディング・権限ガイド上で
+Tutti
+を削除して「システム保護を上書き」で再追加する手順を案内します。あわせて、音量・輝度メディアキーが無音のまま効かなくなる問題、権限が許可済みと誤判定される問題、および実行中に権限を新しく付与した後も
+Tutti
+を再起動しないとメディアキーを送れなかった問題を修正しました。&lt;/li&gt;
+&lt;li&gt;Tutti
+の起動時に、保存済み出力デバイスの現在音量が古い保存値で上書きされて急に下がる問題を修正しました。Tutti
+の外部で行った保存済み出力の音量調整も永続化され、次回起動時に最新の音量が復元されます。&lt;/li&gt;
+&lt;li&gt;再生中の AirPlay および HomePod ステレオペアのセッションを一時的な
+Bonjour
+パケット欠落による誤切断から保護しました。接続済みストリームはリアルタイムの通信状態に基づいて生存を判定するため、一時的な検出途切れで直ちに切断されません。また、検出セッション中は検証済みの
+HomePod
+ステレオペア構成を保持し、片側スピーカーの一時的なアドバタイズ途切れでペアが分離したり再生が止まったりするのを防ぎます（実際のペア解除・ネットワーク切断・スリープ時は即座にクリアまたは更新されます）。&lt;/li&gt;
+&lt;li&gt;macOS 標準の AirPlay からローカル出力へ切り替えた後（または Tutti の
+AirPlay
+経路へ明示的に切り替えた後）に古いエラー警告が残り続ける問題を修正しました。さらに、メニューパネルとステータスメニューの切替失敗ツールチップに影響を受けた具体的な出力デバイス名を表示するようにしました。&lt;/li&gt;
+&lt;li&gt;設定で表示言語を切り替えて「今すぐ再起動」をクリックした際、macOS
+Launch Services
+の単一インスタンス登録解除が一時的に遅れることで、アプリ終了後に自動で再起動しない場合がある問題を修正しました。旧プロセスの終了を待ってから短いバックオフで起動を自動再試行する方式に変更し、言語切替後も安定して再起動して新しい言語が反映されるようにしました。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="セキュリティ"&gt;セキュリティ&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;自動アップデートの安全性を強化し、署名済みのアプリ書庫形式のみを受け入れてインストーラーパッケージ形式の更新を無効化（SUAllowsPackageUpdates
+を無効化）したほか、更新内容内のリンクがユーザーの明示的なクリックなしに自動で開かないよう保護し、&lt;strong&gt;Sparkle&lt;/strong&gt;
+自動アップデートフレームワークを &lt;strong&gt;2.11.0&lt;/strong&gt;
+へ更新して最新のセキュリティ強化を取り込みました。あわせて、メニューバー項目（NSStatusItem）からアップデートを確認した際に更新ウィンドウが前面にアクティブ化されない場合がある問題も修正しています。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;블루투스 HFP/SCO 음질 저하 감지 및 원클릭 복원:&lt;/strong&gt;
+사용 중인 블루투스 출력이 저음질 모노 통화 모드(HFP/SCO, 16 kHz 이하)로
+떨어지면 메뉴 패널과 기본 상태 막대 메뉴의 해당 출력 행 오른쪽에 간결한
+주황색 경고 아이콘을 표시합니다(정상 스테레오 A2DP 재생 시에는 표시되지
+않음). 아이콘을 클릭하면 기존 헤드폰 음질 보호 설정은 건드리지 않은 채
+시스템 기본 입력을 내장 마이크 또는 사용 가능한 비블루투스 입력으로 한
+번만 전환해 고음질 스테레오를 복원합니다. 사용 가능한 비블루투스 입력
+기기가 없으면 마이크 사용이 끝난 뒤 고음질이 자동으로 복원된다는 읽기
+전용 안내를 표시합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;외장 디스플레이 가변 새로 고침 빈도(VRR) 쌍 모드 인식 및
+연결 해제 복구:&lt;/strong&gt; 동일한 해상도와 명목 주사율에서 고정 주사율과
+가변 새로 고침 빈도(VRR) 모드를 쌍으로 제공하는 외장 디스플레이에서 VRR
+모드를 정확히 구분해 표시하므로 쌍 모드가 합쳐지거나 잘못 표기되지
+않습니다. 디스플레이 연결 해제 후 재연결하거나 표시 모드를 복구할 때도
+동일한 VRR 인식 모드 일치 방식을 사용해 원래의 VRR 또는 고정 주사율
+모드를 정확히 복원합니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="변경-사항"&gt;변경 사항&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Stream Deck 설정에서 공식 Elgato Marketplace 페이지로 바로
+이동:&lt;/strong&gt; Stream Deck 설정의 플러그인 링크가 이제 검색 페이지 대신
+Elgato Marketplace의 공식 Tutti 제품 페이지로 바로 이동합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;유휴 시 AirPlay 탐색 스로틀링 및 온디맨드 깨우기:&lt;/strong&gt;
+15초 동안 활동이 없으면 최근 탐색된 스피커 캐시를 유지한 채 백그라운드
+AirPlay Bonjour 스캔을 자동으로 일시 중지해, 상시 백그라운드 스캔으로
+인한 Wi-Fi 지연 급증을 줄입니다. 메뉴 패널·상태 메뉴·설정을 열거나 Tutti
+Remote가 연결될 때, CLI·Remote·URL·단축어·프리셋·단축키로 AirPlay 출력을
+조회하거나 제어할 때, 또는 네트워크 변경·잠자기 해제 시 즉시 탐색을
+재개하며, 활성·대기 중인 AirPlay 경로, 재연결 대기, PIN 입력, HomePod
+복원이 진행 중일 때는 일시 중지하지 않습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay 구조화 진단 로그 업그레이드(Schema 3):&lt;/strong&gt;
+내보내는 로컬 진단 로그가 Schema 3으로 업그레이드되어 개인정보를 제외한
+AirPlay 상태 스냅샷과 연결 끊김, 경고, Bonjour 탐색 수명 주기, 그리고
+네트워크 경로 끊김과 Bonjour 오프라인을 구분하는 일시 중지 사유를
+구조화해 기록합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;외장 디스플레이 관리 초기화 시 최대 메모리 사용량
+절감:&lt;/strong&gt; 외장 디스플레이 관리 초기화 과정에서 자동 해제
+풀(autoreleasepool)로 임시 객체를 즉시 회수해 디스플레이 및 HDR 동작을
+바꾸지 않고도 초기화 단계의 최대 메모리 사용량을 줄였습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="수정-사항"&gt;수정 사항&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;macOS 27.3의 분할된 ‘시스템 및 앱 보호 기능 오버라이드’ 권한에
+대응했습니다. 접근 권한이 ‘선택한 앱만’으로 제한된 상태를 정확히
+감지하고 설정, 온보딩, 권한 안내에서 Tutti를 제거한 뒤 ‘시스템 보호 기능
+오버라이드’로 다시 추가하도록 안내하며, 음량·밝기 미디어 키가 조용히
+동작하지 않던 문제, 권한이 허용됨으로 잘못 표시되던 문제, 실행 중 새로
+권한을 허용한 뒤 Tutti를 재시작해야 미디어 키를 보낼 수 있던 문제를
+수정했습니다.&lt;/li&gt;
+&lt;li&gt;Tutti를 실행할 때 저장된 출력 기기의 현재 음량이 이전 저장값으로
+덮어써져 음량이 갑자기 줄어들던 문제를 수정했습니다. 이제 Tutti 외부에서
+저장된 출력의 음량을 조절해도 변경 사항이 저장되어 다음 실행 시 최신
+음량으로 복원됩니다.&lt;/li&gt;
+&lt;li&gt;재생 중인 AirPlay 및 HomePod 스테레오 쌍 세션을 일시적인 Bonjour
+패킷 손실로 인한 오탐 끊김으로부터 보호했습니다. 연결된 스트림은 실시간
+전송 상태를 기준으로 유지되어 잠깐의 탐색 흔들림만으로 즉시 끊기지
+않으며, 활성 탐색 주기 동안 검증된 HomePod 스테레오 쌍 구성을 기억해
+한쪽 스피커의 일시적인 광고 누락으로 스테레오 쌍이 분리되거나 재생이
+끊기지 않도록 했습니다(실제 페어링 해제, 네트워크 끊김, 잠자기 시에는
+즉시 초기화 또는 갱신).&lt;/li&gt;
+&lt;li&gt;macOS 기본 AirPlay에서 로컬 출력으로 되돌린 뒤(또는 Tutti AirPlay
+경로로 명시적으로 전환한 뒤) 오래된 오류 경고가 남아 있던 문제를
+수정했으며, 메뉴 패널과 상태 메뉴의 전환 실패 툴팁에 영향을 받은
+구체적인 출력 기기 이름이 표시되도록 개선했습니다.&lt;/li&gt;
+&lt;li&gt;설정에서 인터페이스 언어를 변경하고 ‘지금 다시 시작’을 클릭했을 때,
+macOS Launch Services의 단일 인스턴스 해제 지연으로 인해 앱이 종료된 뒤
+자동으로 다시 실행되지 않던 문제를 수정했습니다. 이제 이전 프로세스가
+완전히 종료되기를 기다린 뒤 짧은 백오프로 실행을 자동 재시도하여 언어
+변경 후에도 안정적으로 다시 시작되고 새 언어가 적용됩니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="보안"&gt;보안&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;자동 업데이트 보안을 강화해 Tutti가 서명된 앱 아카이브 업데이트만
+수락하고 설치 패키지 형식 업데이트는 실행하지 않도록
+차단했으며(SUAllowsPackageUpdates 비활성화), 업데이트 설명 안의 링크가
+사용자의 명시적 클릭 없이 열리지 않도록 보호하고
+&lt;strong&gt;Sparkle&lt;/strong&gt; 자동 업데이트 프레임워크를
+&lt;strong&gt;2.11.0&lt;/strong&gt;으로 업그레이드해 최신 보안 강화를 적용했습니다.
+아울러 메뉴 막대 상태 항목(NSStatusItem)에서 업데이트를 확인할 때
+업데이트 창이 앞으로 활성화되지 않던 문제도 수정했습니다.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Détection de dégradation audio Bluetooth HFP/SCO et
+récupération en un clic :&lt;/strong&gt; Lorsqu’une sortie Bluetooth active
+bascule en mode appel mono basse qualité (HFP/SCO, 16 kHz ou moins),
+Tutti affiche désormais une icône d’avertissement orange discrète sur la
+ligne correspondante, aussi bien dans le panneau de la barre des menus
+que dans le menu d’état natif (complètement masquée en lecture stéréo
+A2DP normale). Un clic sur l’avertissement bascule ponctuellement
+l’entrée système par défaut vers le micro intégré — ou une autre entrée
+non Bluetooth disponible — afin de restaurer la stéréo haute qualité
+sans modifier votre réglage permanent de protection de qualité casque.
+Si aucune entrée non Bluetooth n’est disponible, un message en lecture
+seule indique que la haute qualité reviendra automatiquement dès que le
+micro ne sera plus utilisé.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Détection des modes VRR appariés et récupération après
+déconnexion pour écrans externes :&lt;/strong&gt; Sur les écrans externes qui
+exposent des modes appariés à fréquence fixe et à fréquence de
+rafraîchissement variable (VRR) pour la même définition et la même
+fréquence nominale, Tutti distingue désormais correctement les modes VRR
+au lieu de les fusionner ou de les mal libeller. La récupération après
+déconnexion et reconnexion utilise la même correspondance tenant compte
+du VRR afin de rétablir exactement le mode VRR ou fixe d’origine.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="modifications"&gt;Modifications&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Lien direct vers l’Elgato Marketplace dans les réglages
+Stream Deck :&lt;/strong&gt; La section des réglages Stream Deck ouvre
+désormais directement la fiche produit officielle de Tutti sur l’Elgato
+Marketplace au lieu d’une page de recherche.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Limitation de la découverte AirPlay au repos et réveil à la
+demande :&lt;/strong&gt; L’analyse Bonjour AirPlay en arrière-plan se met
+désormais automatiquement en pause après 15 secondes d’inactivité tout
+en conservant le cache des haut-parleurs découverts, réduisant les pics
+de latence Wi-Fi liés à une découverte continue. La découverte se
+réveille immédiatement dès que vous ouvrez le panneau, le menu d’état ou
+les Réglages, lorsque Tutti Remote se connecte, lorsqu’un contrôle
+externe (CLI, Remote, URL, Raccourcis, préréglage ou raccourci clavier)
+interroge ou cible un haut-parleur AirPlay, ou lors d’un changement de
+réseau ou d’une sortie de veille, et reste active tant qu’une route
+AirPlay, une reconnexion, un code PIN ou une restauration HomePod est en
+cours.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Journaux de diagnostic AirPlay structurés (Schema 3)
+:&lt;/strong&gt; Les journaux de diagnostic locaux exportés passent au Schema
+3 avec des instantanés AirPlay respectueux de la vie privée et des
+événements structurés couvrant les déconnexions, avertissements,
+transitions du cycle de vie Bonjour et motifs de suspension distincts
+séparant une perte de réseau d’une indisponibilité Bonjour.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pic mémoire réduit lors de l’initialisation des écrans
+externes :&lt;/strong&gt; L’initialisation de la gestion des écrans externes
+libère désormais immédiatement les objets temporaires dans un pool de
+libération automatique (autoreleasepool), réduisant le pic mémoire au
+démarrage sans modifier le comportement d’affichage ni du HDR.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="corrections"&gt;Corrections&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Adaptation à l’autorisation scindée &lt;strong&gt;Ignorer les protections
+du système et des apps&lt;/strong&gt; de macOS 27.3 : Tutti détecte désormais
+l’état restreint &lt;strong&gt;Apps sélectionnées seulement&lt;/strong&gt; et vous
+guide dans les Réglages, l’écran d’accueil et l’assistant d’autorisation
+pour retirer puis réajouter Tutti avec &lt;strong&gt;Ignorer les protections
+système&lt;/strong&gt;, corrigeant l’échec silencieux des touches multimédias
+et de luminosité, les faux états « autorisé » et un problème imposant de
+relancer Tutti après une nouvelle autorisation en cours d’exécution pour
+envoyer les touches multimédias.&lt;/li&gt;
+&lt;li&gt;Correction d’un problème où le lancement de Tutti pouvait écraser le
+volume actuel d’une sortie enregistrée avec une ancienne valeur et
+provoquer une chute brutale du volume : les ajustements de volume
+effectués en dehors de Tutti sur les sorties enregistrées sont désormais
+persistés afin de restaurer le niveau le plus récent au lancement
+suivant.&lt;/li&gt;
+&lt;li&gt;Protection des sessions de lecture actives AirPlay et paires stéréo
+HomePod contre les pertes temporaires de paquets Bonjour : les flux
+connectés s’appuient désormais sur l’état en direct du transport au lieu
+de couper immédiatement lors d’une micro-coupure de découverte, et le
+regroupement vérifié d’une paire stéréo HomePod est mémorisé pendant la
+découverte active afin qu’une brève disparition d’un haut-parleur ne
+scinde plus la paire ni n’interrompe la lecture (effacé immédiatement en
+cas de déjumelage réel, de perte réseau ou de mise en veille).&lt;/li&gt;
+&lt;li&gt;Correction d’un avertissement d’erreur résiduel pouvant persister
+après le retour de l’AirPlay natif de macOS vers une sortie locale (ou
+un basculement explicite vers le routage AirPlay de Tutti), et affichage
+du nom précis des sorties concernées dans les infobulles d’échec de
+bascule du panneau et du menu d’état.&lt;/li&gt;
+&lt;li&gt;Correction d’un problème où le changement de langue de l’interface
+dans les Réglages suivi d’un clic sur &lt;strong&gt;Redémarrer
+maintenant&lt;/strong&gt; pouvait fermer Tutti sans le relancer
+automatiquement en raison d’un bref délai de désinscription d’instance
+unique dans macOS Launch Services : Tutti attend désormais la fin du
+processus précédent puis réessaie automatiquement la relance avec un
+court délai progressif, garantissant un redémarrage fiable dans la
+nouvelle langue.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="sécurité"&gt;Sécurité&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Renforcement de la sécurité des mises à jour automatiques : Tutti
+n’accepte désormais que les archives d’application signées et interdit
+l’installation de paquets d’installation (SUAllowsPackageUpdates
+désactivé), veille à ce que les liens des notes de version ne s’ouvrent
+que sur un clic explicite et intègre les derniers durcissements de
+sécurité grâce à la mise à niveau de &lt;strong&gt;Sparkle&lt;/strong&gt; vers la
+version &lt;strong&gt;2.11.0&lt;/strong&gt;. Corrige également un problème empêchant
+parfois la fenêtre de mise à jour de passer au premier plan lorsqu’elle
+est ouverte depuis la barre des menus (NSStatusItem).&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Erkennung von Bluetooth-HFP/SCO-Qualitätsabfall und
+Ein-Klick-Wiederherstellung:&lt;/strong&gt; Fällt eine aktive
+Bluetooth-Ausgabe in den Mono-Anrufmodus mit niedriger Qualität
+(HFP/SCO, 16 kHz oder darunter), zeigt Tutti jetzt ein kompaktes
+orangefarbenes Warnsymbol in der entsprechenden Ausgabezeile im
+Menüpanel und im nativen Statusmenü an (bei normaler
+Stereo-A2DP-Wiedergabe bleibt es vollständig ausgeblendet). Ein Klick
+stellt die System-Standardeingabe einmalig auf das integrierte Mikrofon
+– oder ein anderes verfügbares Nicht-Bluetooth-Eingabegerät – um, sodass
+hohe Stereo-Qualität ohne Änderung der dauerhaften
+Kopfhörer-Qualitätseinstellung wiederhergestellt wird. Steht kein
+Nicht-Bluetooth-Eingabegerät zur Verfügung, weist ein schreibgeschützter
+Hinweis darauf hin, dass die hohe Qualität automatisch zurückkehrt,
+sobald das Mikrofon nicht mehr verwendet wird.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Erkennung gepaarter VRR-Modi und Wiederherstellung nach
+Trennung für externe Displays:&lt;/strong&gt; Bei externen Displays, die
+gepaarte Modi mit fester und variabler Bildwiederholrate (VRR) bei
+gleicher Auflösung und nomineller Bildwiederholrate bereitstellen,
+unterscheidet Tutti VRR-Modi jetzt zuverlässig statt sie
+zusammenzufassen oder falsch zu beschriften. Auch die Wiederherstellung
+nach dem Trennen und erneuten Verbinden eines Displays nutzt diese
+VRR-fähige Zuordnung, sodass exakt der ursprüngliche VRR- oder
+Festfrequenzmodus wiederhergestellt wird.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="geändert"&gt;Geändert&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Direktlink zum Elgato Marketplace in den
+Stream-Deck-Einstellungen:&lt;/strong&gt; Die Stream-Deck-Einstellungen öffnen
+jetzt direkt die offizielle Tutti-Produktseite im Elgato Marketplace
+statt einer Suchseite.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Drosselung der AirPlay-Suche im Leerlauf und Aufwecken bei
+Bedarf:&lt;/strong&gt; Die AirPlay-Bonjour-Suche im Hintergrund pausiert nach
+15 Sekunden Inaktivität automatisch und behält den zuletzt gefundenen
+Lautsprecher-Cache bei, um WLAN-Latenzspitzen durch dauerhaftes Scannen
+zu vermeiden. Die Suche wacht sofort wieder auf, sobald Menüpanel,
+Statusmenü oder Einstellungen geöffnet werden, Tutti Remote sich
+verbindet, externe Steuerungen (CLI, Remote, URL, Kurzbefehle, Presets
+oder Tastenkürzel) ein AirPlay-Ziel abfragen oder ansteuern oder sich
+das Netzwerk ändert bzw. der Mac aufwacht; während aktiver oder
+ausstehender AirPlay-Routen, Wiederverbindungsversuche, PIN-Abfragen
+oder HomePod-Wiederherstellungen wird nicht pausiert.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Erweiterte strukturierte AirPlay-Diagnoseprotokolle (Schema
+3):&lt;/strong&gt; Exportierte lokale Diagnoseprotokolle nutzen jetzt Schema 3
+mit datenschutzfreundlichen AirPlay-Momentaufnahmen und strukturierten
+Ereignissen zu Verbindungsabbrüchen, Warnungen, dem Bonjour-Lebenszyklus
+sowie klaren Unterbrechungsgründen, die einen Netzwerkverlust von einem
+Bonjour-Ausfall trennen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Geringerer Spitzenspeicher bei der Initialisierung externer
+Displays:&lt;/strong&gt; Die Initialisierung der Verwaltung externer Displays
+gibt temporäre Objekte jetzt direkt in einem Autorelease-Pool
+(autoreleasepool) frei und senkt so den Spitzenspeicherbedarf, ohne das
+Display- oder HDR-Verhalten zu ändern.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="behoben"&gt;Behoben&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Anpassung an die geteilte Berechtigung &lt;strong&gt;Umgehen von
+Schutzfunktionen für System und Apps&lt;/strong&gt; unter macOS 27.3: Tutti
+erkennt jetzt den eingeschränkten Zustand &lt;strong&gt;Nur ausgewählte
+Apps&lt;/strong&gt; und führt in den Einstellungen, im Einführungsassistenten
+und in der Berechtigungshilfe durch das Entfernen und erneute Hinzufügen
+mit &lt;strong&gt;Schutzfunktionen des Systems umgehen&lt;/strong&gt;. Damit werden
+stumm scheiternde Medien- und Helligkeitstasten, fälschlich als erteilt
+gemeldete Berechtigungen sowie ein Problem behoben, bei dem nach einer
+Freigabe im laufenden Betrieb ein Neustart nötig war, bevor Medientasten
+gesendet werden konnten.&lt;/li&gt;
+&lt;li&gt;Ein Problem wurde behoben, bei dem Tutti beim Start die aktuelle
+Lautstärke einer gespeicherten Ausgabe mit einem älteren Wert
+überschreiben und einen plötzlichen Lautstärkeabfall auslösen konnte:
+Außerhalb von Tutti vorgenommene Lautstärkeänderungen an gespeicherten
+Ausgaben werden nun gespeichert, sodass beim nächsten Start der aktuelle
+Pegel wiederhergestellt wird.&lt;/li&gt;
+&lt;li&gt;Aktive AirPlay- und HomePod-Stereopaar-Wiedergabesitzungen sind
+jetzt gegen kurzzeitige Bonjour-Paketverluste geschützt: Bestehende
+Streams richten sich nach der aktiven Transportverbindung, statt bei
+kurzen Aussetzern sofort abzubrechen, und geprüfte
+HomePod-Stereopaar-Gruppierungen werden während der aktiven Suche
+gemerkt, sodass ein kurzer Ausfall eines einzelnen Lautsprechers das
+Paar weder trennt noch die Wiedergabe unterbricht (bei echtem
+Entkoppeln, Netzwerkverlust oder Ruhezustand wird die Zuordnung sofort
+geleert oder aktualisiert).&lt;/li&gt;
+&lt;li&gt;Eine veraltete Fehlerwarnung nach dem Zurückwechseln von
+macOS-nativem AirPlay auf eine lokale Ausgabe (oder beim gezielten
+Wechsel zu Tuttis AirPlay-Routing) wurde behoben; außerdem nennen die
+Fehlermeldungs-Tooltips im Menüpanel und im Statusmenü nun die konkret
+betroffenen Ausgabegeräte.&lt;/li&gt;
+&lt;li&gt;Ein Problem wurde behoben, bei dem Tutti nach dem Ändern der
+Oberflächensprache in den Einstellungen und einem Klick auf
+&lt;strong&gt;Jetzt neu starten&lt;/strong&gt; wegen einer kurzen Verzögerung bei
+der Einzelinstanz-Abmeldung von macOS Launch Services beendet werden
+konnte, ohne automatisch neu zu starten: Tutti wartet nun das Beenden
+des vorherigen Prozesses ab und wiederholt den Start automatisch mit
+kurzer gestaffelter Verzögerung, sodass die App nach dem Sprachwechsel
+zuverlässig in der neuen Sprache neu startet.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="sicherheit"&gt;Sicherheit&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Die Sicherheit automatischer Updates wurde erhöht: Tutti akzeptiert
+nur noch signierte App-Archive und blockiert Installer-Paket-Updates
+(SUAllowsPackageUpdates deaktiviert), stellt sicher, dass Links in den
+Versionshinweisen erst nach einem ausdrücklichen Klick geöffnet werden,
+und übernimmt die neuesten Sicherheitsverbesserungen durch das Update
+von &lt;strong&gt;Sparkle&lt;/strong&gt; auf &lt;strong&gt;2.11.0&lt;/strong&gt;. Zudem wurde
+ein Problem behoben, bei dem das Update-Fenster beim Prüfen über die
+Menüleiste (NSStatusItem) nicht zuverlässig in den Vordergrund geholt
+wurde.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Rilevamento del degrado audio Bluetooth HFP/SCO e ripristino
+in un clic:&lt;/strong&gt; Quando un’uscita Bluetooth attiva scende nella
+modalità chiamata mono a bassa qualità (HFP/SCO, 16 kHz o inferiore),
+Tutti mostra ora un’icona di avviso arancione compatta sulla riga
+corrispondente, sia nel pannello della barra dei menu sia nel menu di
+stato nativo (rimanendo nascosta durante la normale riproduzione stereo
+A2DP). Facendo clic sull’avviso l’ingresso predefinito di sistema passa
+una sola volta al microfono integrato — o a un altro ingresso non
+Bluetooth disponibile — per ripristinare lo stereo ad alta qualità senza
+modificare l’impostazione permanente di protezione qualità cuffie. Se
+non è disponibile alcun ingresso non Bluetooth, viene mostrato un
+suggerimento di sola lettura che spiega che l’alta qualità tornerà
+automaticamente appena il microfono non sarà più in uso.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rilevamento delle modalità VRR abbinate e ripristino dopo
+disconnessione per schermi esterni:&lt;/strong&gt; Sugli schermi esterni che
+espongono coppie di modalità a frequenza fissa e a frequenza di
+aggiornamento variabile (VRR) con la stessa risoluzione e frequenza
+nominale, Tutti distingue ora correttamente le modalità VRR evitando di
+accorparle o etichettarle in modo errato. Anche il ripristino dopo
+disconnessione e riconnessione dello schermo utilizza la stessa
+corrispondenza sensibile al VRR per ristabilire esattamente la modalità
+VRR o fissa originale.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="modifiche"&gt;Modifiche&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Collegamento diretto all’Elgato Marketplace nelle
+impostazioni Stream Deck:&lt;/strong&gt; La sezione Stream Deck delle
+Impostazioni apre ora direttamente la pagina prodotto ufficiale di Tutti
+su Elgato Marketplace invece della pagina di ricerca.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Riduzione della scansione AirPlay a riposo e risveglio su
+richiesta:&lt;/strong&gt; La scansione Bonjour AirPlay in background va ora
+automaticamente in pausa dopo 15 secondi di inattività mantenendo la
+cache degli altoparlanti rilevati, riducendo i picchi di latenza Wi-Fi
+dovuti alla scansione continua. Il rilevamento si riattiva all’istante
+all’apertura del pannello, del menu di stato o delle Impostazioni, alla
+connessione di Tutti Remote, quando un controllo esterno (CLI, Remote,
+URL, Comandi Rapidi, preset o scorciatoie) interroga o seleziona un
+altoparlante AirPlay oppure al cambio di rete e al risveglio dallo stop,
+senza mai mettersi in pausa mentre sono attivi un routing AirPlay, una
+riconnessione, un codice PIN o il ripristino di HomePod.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Diagnostica AirPlay strutturata aggiornata (Schema
+3):&lt;/strong&gt; I log diagnostici locali esportati utilizzano ora lo Schema
+3 con snapshot AirPlay rispettosi della privacy ed eventi strutturati
+che registrano disconnessioni, avvisi, ciclo di vita della scoperta
+Bonjour e motivi di sospensione che distinguono la perdita di rete
+dall’assenza Bonjour.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Minore picco di memoria all’inizializzazione degli schermi
+esterni:&lt;/strong&gt; L’inizializzazione della gestione degli schermi
+esterni rilascia ora subito gli oggetti temporanei tramite autorelease
+pool (autoreleasepool), riducendo il picco di memoria iniziale senza
+alterare il comportamento degli schermi o dell’HDR.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="correzioni"&gt;Correzioni&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Adattamento all’autorizzazione divisa &lt;strong&gt;Ignora protezioni di
+sistema e app&lt;/strong&gt; di macOS 27.3: Tutti rileva ora lo stato limitato
+&lt;strong&gt;Solo app selezionate&lt;/strong&gt; e guida nelle Impostazioni, nella
+configurazione iniziale e nella guida ai permessi a rimuovere e
+riaggiungere Tutti con &lt;strong&gt;Ignora protezioni di sistema&lt;/strong&gt;,
+risolvendo i malfunzionamenti silenziosi dei tasti multimediali e di
+luminosità, i falsi stati «consentito» e il problema per cui un permesso
+concesso a runtime richiedeva il riavvio di Tutti prima di poter inviare
+i tasti multimediali.&lt;/li&gt;
+&lt;li&gt;Risolto un problema per cui all’avvio Tutti poteva sovrascrivere il
+volume attuale di un’uscita salvata con un valore precedente causando un
+calo improvviso: le regolazioni del volume effettuate fuori da Tutti
+sulle uscite salvate vengono ora memorizzate così da ripristinare il
+livello più recente al lancio successivo.&lt;/li&gt;
+&lt;li&gt;Protette le sessioni di riproduzione attive su AirPlay e coppie
+stereo HomePod da cadute temporanee dei pacchetti Bonjour: i flussi
+connessi si basano ora sullo stato reale del trasporto invece di
+disconnettersi subito a ogni breve interruzione della scoperta, e il
+raggruppamento verificato delle coppie stereo HomePod resta memorizzato
+durante la scoperta attiva affinché un calo momentaneo di un singolo
+altoparlante non divida la coppia né interrompa l’audio (azzerandosi
+subito in caso di disabbinamento effettivo, perdita di rete o
+stop).&lt;/li&gt;
+&lt;li&gt;Risolto un avviso di errore residuo dopo il passaggio dall’AirPlay
+nativo di macOS a un’uscita locale (o verso il routing AirPlay di
+Tutti), e aggiornati i tooltip di errore nel pannello e nel menu di
+stato per elencare i nomi specifici delle uscite coinvolte.&lt;/li&gt;
+&lt;li&gt;Risolto un problema per cui, cambiando la lingua dell’interfaccia
+nelle Impostazioni e facendo clic su &lt;strong&gt;Riavvia ora&lt;/strong&gt;, Tutti
+poteva chiudersi senza riavviarsi automaticamente a causa di un breve
+ritardo nella deregistrazione dell’istanza singola da parte di macOS
+Launch Services: ora Tutti attende la chiusura del processo precedente e
+ritenta automaticamente l’avvio con breve attesa progressiva, garantendo
+un riavvio affidabile nella nuova lingua.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="sicurezza"&gt;Sicurezza&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Rafforzata la sicurezza degli aggiornamenti automatici: Tutti
+accetta ora solo archivi applicativi firmati e disabilita gli
+aggiornamenti tramite pacchetti di installazione (SUAllowsPackageUpdates
+disattivato), garantisce che i link nelle note di rilascio si aprano
+solo con un clic esplicito e integra le più recenti protezioni
+aggiornando &lt;strong&gt;Sparkle&lt;/strong&gt; alla versione
+&lt;strong&gt;2.11.0&lt;/strong&gt;. Risolto inoltre un problema per cui la finestra
+di aggiornamento poteva non portarsi in primo piano quando veniva aperta
+dalla barra dei menu (NSStatusItem).&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Detección de degradación de audio Bluetooth HFP/SCO y
+recuperación en un clic:&lt;/strong&gt; Cuando una salida Bluetooth activa cae
+al modo llamada mono de baja calidad (HFP/SCO, 16 kHz o inferior), Tutti
+muestra ahora un discreto icono de aviso naranja en esa fila tanto en el
+panel de la barra de menús como en el menú de estado nativo (oculto por
+completo durante la reproducción estéreo A2DP normal). Al hacer clic en
+el aviso, la entrada predeterminada del sistema cambia una sola vez al
+micrófono integrado —o a otra entrada que no sea Bluetooth disponible—
+para restaurar el estéreo de alta calidad sin modificar tu ajuste
+permanente de protección de calidad de auriculares. Si no hay ninguna
+entrada que no sea Bluetooth disponible, se muestra una pista de solo
+lectura indicando que la alta calidad volverá automáticamente en cuanto
+deje de usarse el micrófono.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Detección de modos VRR emparejados y recuperación tras
+desconexión para pantallas externas:&lt;/strong&gt; En pantallas externas que
+ofrecen pares de modos de frecuencia fija y frecuencia de actualización
+variable (VRR) con la misma resolución y frecuencia nominal, Tutti
+distingue ahora con precisión los modos VRR en lugar de agruparlos o
+etiquetarlos mal. La recuperación tras desconectar y reconectar una
+pantalla utiliza la misma coincidencia con soporte VRR para restaurar
+exactamente el modo VRR o fijo original.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="cambios"&gt;Cambios&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Enlace directo a Elgato Marketplace en los ajustes de Stream
+Deck:&lt;/strong&gt; La sección de Stream Deck en Ajustes abre ahora
+directamente la página oficial de Tutti en Elgato Marketplace en lugar
+de una página de búsqueda.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reducción del descubrimiento AirPlay en reposo y
+reactivación bajo demanda:&lt;/strong&gt; El escaneo Bonjour de AirPlay en
+segundo plano se pausa automáticamente tras 15 segundos de inactividad
+conservando la caché de altavoces descubiertos, lo que reduce los picos
+de latencia Wi-Fi provocados por el escaneo continuo. El descubrimiento
+se reactiva al instante al abrir el panel, el menú de estado o Ajustes,
+al conectarse Tutti Remote, cuando un control externo (CLI, Remote, URL,
+Atajos, presets o atajos de teclado) consulta o selecciona un altavoz
+AirPlay, o ante cambios de red y al despertar del reposo; nunca se pausa
+mientras haya una ruta AirPlay activa o pendiente, una reconexión, un
+código PIN o una restauración de HomePod en curso.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Diagnósticos estructurados de AirPlay mejorados (Schema
+3):&lt;/strong&gt; Los registros de diagnóstico locales exportados pasan a
+Schema 3 con instantáneas de AirPlay respetuosas con la privacidad y
+eventos estructurados que recogen desconexiones, avisos, ciclo de vida
+del descubrimiento Bonjour y motivos de suspensión que diferencian la
+pérdida de red de una ausencia en Bonjour.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Menor pico de memoria al inicializar pantallas
+externas:&lt;/strong&gt; La inicialización de la gestión de pantallas externas
+libera ahora de inmediato los objetos temporales mediante un autorelease
+pool (autoreleasepool), reduciendo el pico de memoria inicial sin
+cambiar el comportamiento de las pantallas ni del HDR.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="correcciones"&gt;Correcciones&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Adaptación a la autorización dividida &lt;strong&gt;Anulación de las
+protecciones del sistema y las apps&lt;/strong&gt; de macOS 27.3: Tutti
+detecta ahora el estado limitado &lt;strong&gt;Solo apps
+seleccionadas&lt;/strong&gt; y te guía en Ajustes, en el asistente inicial y
+en la guía de permisos para eliminar y volver a añadir Tutti con
+&lt;strong&gt;Anular protecciones del sistema&lt;/strong&gt;, corrigiendo los fallos
+silenciosos de las teclas multimedia y de brillo, los falsos estados
+«permitido» y un problema por el que un permiso concedido en ejecución
+exigía reiniciar Tutti antes de poder enviar teclas multimedia.&lt;/li&gt;
+&lt;li&gt;Se corrigió un problema por el que al abrir Tutti se podía
+sobrescribir el volumen actual de una salida guardada con un valor
+antiguo y provocar una caída brusca: los ajustes de volumen realizados
+fuera de Tutti en las salidas guardadas ahora se guardan para restaurar
+el último nivel en el siguiente inicio.&lt;/li&gt;
+&lt;li&gt;Se protegieron las sesiones activas de AirPlay y pares estéreo
+HomePod frente a pérdidas temporales de paquetes Bonjour: las
+transmisiones conectadas se apoyan en el estado real del transporte en
+lugar de cortarse al instante ante breves fallos de descubrimiento, y la
+agrupación verificada de los pares estéreo HomePod se recuerda durante
+el descubrimiento activo para que la caída momentánea de un altavoz no
+separe el par ni interrumpa la reproducción (borrándose de inmediato
+ante un desenlace real, pérdida de red o reposo).&lt;/li&gt;
+&lt;li&gt;Se corrigió un aviso de error residual que podía permanecer tras
+volver desde el AirPlay nativo de macOS a una salida local (o cambiar
+explícitamente al enrutamiento AirPlay de Tutti), y ahora las
+descripciones emergentes de error de cambio en el panel y en el menú de
+estado enumeran los nombres concretos de las salidas afectadas.&lt;/li&gt;
+&lt;li&gt;Se corrigió un problema por el que, al cambiar el idioma de la
+interfaz en Ajustes y hacer clic en &lt;strong&gt;Reiniciar ahora&lt;/strong&gt;,
+Tutti podía cerrarse sin volver a iniciarse automáticamente debido a un
+breve retraso en la baja de instancia única de macOS Launch Services:
+ahora Tutti espera a que finalice el proceso anterior y reintenta el
+inicio automáticamente con una breve espera progresiva, garantizando un
+reinicio fiable con el nuevo idioma.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="seguridad"&gt;Seguridad&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Se reforzó la seguridad de las actualizaciones automáticas para que
+Tutti solo acepte archivos de aplicación firmados y nunca ejecute
+actualizaciones mediante paquetes instaladores (SUAllowsPackageUpdates
+desactivado), garantice que los enlaces de las notas de versión solo se
+abran tras un clic explícito e incorpore las últimas mejoras de
+seguridad al actualizar &lt;strong&gt;Sparkle&lt;/strong&gt; a la versión
+&lt;strong&gt;2.11.0&lt;/strong&gt;. También se corrige un problema por el que la
+ventana de actualización podía no activarse en primer plano al abrirla
+desde la barra de menús (NSStatusItem).&lt;/li&gt;
+&lt;/ul&gt;
+</description></item>
+        <item>
             <title>2.3.0</title>
             <pubDate>Tue, 15 Dec 2026 10:46:21 +0800</pubDate>
             <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.3.0</link>
@@ -97,7 +895,7 @@ Tutti’s AirPlay session cleanly.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
             <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.3.0/Tutti-2.3.0.zip" length="16236928" type="application/octet-stream" sparkle:edSignature="j9gf6yGinLkkU7okMTRkxya1WS1J2oyN/loNqo2sGJZB1AGNH9NseGtIfi6LXaNJxkFMw1oOX/uUY9UR3KalDw==" />
-        <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+            <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;AirPlay 与 HomePod&lt;/strong&gt;：在 macOS 14.4
 或更高版本上，无需虚拟声卡或额外插件，即可直接发现并连接到局域网内的
@@ -152,7 +950,8 @@ Unit 效果时的关闭反馈更顺滑。&lt;/li&gt;
 AirPlay 会话以避免冲突。&lt;/li&gt;
 &lt;li&gt;修复新手引导中「预设」演示环节可能发生崩溃的问题。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+</description>
+            <description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;AirPlay 與 HomePod&lt;/strong&gt;：在 macOS 14.4
 或以上版本上，無需虛擬音效卡或額外外掛，即可直接探索並連線區域網路內的
@@ -212,7 +1011,8 @@ Unit 效果時的關閉回饋更俐落流暢。&lt;/li&gt;
 AirPlay 工作階段以避免衝突。&lt;/li&gt;
 &lt;li&gt;修復新手導覽中「預設」示範環節可能發生當機的問題。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
+</description>
+            <description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;AirPlay と HomePod：&lt;/strong&gt;
 仮想オーディオドライバなしで、ローカルネットワーク上の HomePod、HomePod
@@ -281,7 +1081,8 @@ Mac
 Tutti の AirPlay セッションを安全に譲るようにしました。&lt;/li&gt;
 &lt;li&gt;オンボーディングのプリセットデモでクラッシュする場合がある問題を修正しました。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
+</description>
+            <description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;AirPlay 및 HomePod:&lt;/strong&gt; 가상 오디오 드라이버 없이 같은
 로컬 네트워크의 HomePod, HomePod 스테레오 쌍, Apple TV, 홈 시어터를 찾아
@@ -357,7 +1158,8 @@ AirPlay 항목을 Tutti 출력 목록에 계속 표시하고(비활성 시 숨�
 &lt;li&gt;온보딩의 프리셋 데모에서 충돌이 발생할 수 있던 문제를
 수정했습니다.&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
+</description>
+            <description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;AirPlay et HomePod :&lt;/strong&gt; Détectez et diffusez vers vos
 HomePod, paires stéréo HomePod, Apple TV et ensembles Home Cinéma sur le
@@ -451,7 +1253,8 @@ applicables) tout en cédant proprement sa session AirPlay.&lt;/li&gt;
 &lt;li&gt;Correction d’un plantage dans la démonstration des préréglages de
 l’écran d’accueil.&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
+</description>
+            <description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;AirPlay &amp;amp; HomePod:&lt;/strong&gt; Entdecke und streame ohne
 virtuellen Audiotreiber an HomePod, HomePod-Stereopaare, Apple TV und
@@ -545,7 +1348,8 @@ eigene AirPlay-Sitzung sauber freigibt.&lt;/li&gt;
 &lt;li&gt;Ein Absturz in der Presets-Demo des Einführungsassistenten wurde
 behoben.&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
+</description>
+            <description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;AirPlay e HomePod:&lt;/strong&gt; Rileva e trasmetti verso
 HomePod, coppie stereo HomePod, Apple TV e sistemi Home Theater nella
@@ -639,7 +1443,8 @@ applicabili), cedendo in modo pulito la sessione AirPlay di Tutti.&lt;/li&gt;
 &lt;li&gt;Risolto un arresto anomalo nella demo dei preset durante la
 configurazione iniziale.&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
+</description>
+            <description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;AirPlay y HomePod:&lt;/strong&gt; Descubre y transmite a HomePod,
 pares estéreo HomePod, Apple TV y conjuntos de cine en casa en tu red
@@ -732,7 +1537,8 @@ efectos no aplicables) y cede su sesión AirPlay sin conflictos.&lt;/li&gt;
 &lt;li&gt;Se corrigió un cierre inesperado en la demostración de presets del
 asistente de bienvenida.&lt;/li&gt;
 &lt;/ul&gt;
-</description></item>
+</description>
+        </item>
         <item>
             <title>2.2.0</title>
             <pubDate>Mon, 07 Dec 2026 00:32:26 +0800</pubDate>
@@ -1245,142 +2051,6 @@ comando a Tutti.&lt;/li&gt;
 la guía para restaurar el acceso.&lt;/li&gt;
 &lt;li&gt;Se corrigieron los niveles de la señal de prueba de la mezcla de
 entrada y se optimizó la actualización de los medidores de nivel.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-        </item>
-        <item>
-            <title>2.1.0</title>
-            <pubDate>Wed, 25 Nov 2026 20:08:01 +0800</pubDate>
-            <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.1.0</link>
-            <sparkle:version>34</sparkle:version>
-            <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description>&lt;h2 id="added"&gt;Added&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Control Tutti with AI assistants and the command
-line:&lt;/strong&gt; Ask Claude Code, Codex, Cursor, or Gemini CLI — or your
-own terminal scripts — to check your setup and adjust volume, display
-brightness, Presets, speakers, microphones, per-app audio, and music
-playback.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;One-minute setup in Settings → Controllers:&lt;/strong&gt; Turn on
-&lt;strong&gt;Allow Local Control&lt;/strong&gt; (off by default) to copy an offline
-setup prompt straight into your AI assistant, install or remove the
-&lt;code&gt;tutti&lt;/code&gt; command at &lt;code&gt;~/.local/bin/tutti&lt;/code&gt; without an
-admin password, or copy ready-made MCP and Agent Skill snippets from
-&lt;strong&gt;Manual setup&lt;/strong&gt;. Everything stays strictly on your Mac —
-never exposed to your local network. Checking status and connection
-health is free; changing volume, brightness, devices, and Presets is
-included with Tutti Pro and runs quietly without on-screen popups.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Display Brightness and Microphone desktop widgets:&lt;/strong&gt;
-Adjust display brightness (macOS 15+) and check, mute, or adjust your
-microphone right from the desktop or Notification Center.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Display brightness and microphone mute&lt;/strong&gt; — Adjust
-display brightness or mute your microphone using Apple Shortcuts or
-&lt;code&gt;tutti://&lt;/code&gt; links. The updated Tutti extension on the Raycast Store also lets you set, raise, or lower display brightness and toggle microphone mute.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;More controls in the menu bar right-click menu:&lt;/strong&gt;
-Adjust group volume, switch your system microphone, pick Presets by
-group, and check for updates directly from Tutti’s menu bar icon.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="changed"&gt;Changed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Turning speakers on or off in the menu bar right-click menu now
-keeps the menu open with live updates, making it quicker to switch
-several outputs in a row.&lt;/li&gt;
-&lt;li&gt;Updated desktop volume and Preset widgets with step-by-step volume
-buttons and clearer active-preset highlighting across widget sizes.&lt;/li&gt;
-&lt;li&gt;Streamlined the update controls and release notes link in
-&lt;strong&gt;Settings → About&lt;/strong&gt;, with a clearer hint for copying the
-version number.&lt;/li&gt;
-&lt;li&gt;Added a QuickTime recording permission tip inside Input Mix so it is
-easier to fix silent recordings.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="fixed"&gt;Fixed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Fixed onboarding and &lt;strong&gt;Settings → Permissions&lt;/strong&gt; getting
-out of sync with live media-key access, aligned the permission label
-with the current macOS System Settings name, and ensured the floating
-permission guide closes when leaving onboarding setup. (thanks
-数码旭)&lt;/li&gt;
-&lt;li&gt;Fixed reliability issues with desktop widget controls and several
-macOS interaction bugs.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.1.0/Tutti-2.1.0.zip" length="12920794" type="application/octet-stream" sparkle:edSignature="aZCESuGtzlf5iicyIfMi73UnntesVWC17hZHSm7BH2gZ8ibKcxZbgIHwSfMsGKZd+amA9Q2rygvUM9lulA/XDg==" />
-            <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;用 AI 助手和命令行控制 Tutti&lt;/strong&gt;：现在可以直接让 Claude
-Code、Codex、Cursor、Gemini CLI
-或终端脚本查看当前桌面状态，并调节音量、屏幕亮度、切换预设、切音箱和麦克风、控制单个
-App 声音与音乐播放。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;「设置 →
-控制器」一键完成配置&lt;/strong&gt;：打开默认关闭的「允许本机控制」后，点一下即可复制离线配置提示词发给
-AI 助手自动接好，也可免密码把 &lt;code&gt;tutti&lt;/code&gt; 命令安装到
-&lt;code&gt;~/.local/bin/tutti&lt;/code&gt;，或在「手动配置」菜单中复制现成的 MCP 与
-Agent Skill 配置。所有连接只留在你这台 Mac
-本机，绝不暴露到局域网；查看状态和检查连接免费，控制操作属于 Tutti
-Pro，且调节时不会弹出屏幕提示打扰工作。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;显示器亮度与麦克风桌面小组件&lt;/strong&gt;：在桌面或通知中心直接调节屏幕亮度（macOS
-15+），或随时查看当前麦克风、一键静音和调节输入音量。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;显示器亮度与麦克风静音&lt;/strong&gt;：现在可以通过 Apple
-快捷指令或 &lt;code&gt;tutti://&lt;/code&gt;
-链接调节显示器亮度、将麦克风静音。新版 Tutti 扩展已在 Raycast Store 上架，可设定、提高或降低屏幕亮度，也可切换麦克风静音。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;更顺手的菜单栏右键菜单&lt;/strong&gt;：右键点击 Tutti
-菜单栏图标，现在可以直接调节总音量、切换系统麦克风、按分组切换预设，以及检查更新。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="变更"&gt;变更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;在菜单栏右键菜单里勾选或取消音箱时，菜单会保持展开并实时更新状态，连续切换多台设备更省事。&lt;/li&gt;
-&lt;li&gt;优化桌面音量与预设小组件：新增音量步进按钮，并在不同尺寸下更清楚地高亮当前生效的预设。&lt;/li&gt;
-&lt;li&gt;简化「设置 →
-关于」里的检查更新与更新说明入口，鼠标停在版本号上时提示更清晰。&lt;/li&gt;
-&lt;li&gt;在输入混音（Input Mix）里补充了 QuickTime
-录音权限提示，方便快速排查录到静音的问题。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修复"&gt;修复&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;修复首次引导与「设置 →
-权限」中键盘音量键、亮度键权限状态可能与实际媒体键授权不一致的问题，权限名称现已对齐各版本
-macOS
-的系统设置标题，离开首次引导权限页时也会自动关闭引导浮窗。（感谢用户数码旭）&lt;/li&gt;
-&lt;li&gt;修复桌面小组件控制及多项 macOS 交互细节问题。&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;用 AI 助手與命令列控制 Tutti&lt;/strong&gt;：現在可以直接讓 Claude
-Code、Codex、Cursor、Gemini CLI
-或終端機指令碼查看目前桌面狀態，並調整音量、螢幕亮度、切換預設、切換喇叭與麥克風、控制單一
-App 聲音與音樂播放。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;「設定 →
-控制器」一鍵完成設定&lt;/strong&gt;：開啟預設關閉的「允許本機控制」後，點一下即可複製離線提示詞發給
-AI 助手自動接好，也可免密碼將 &lt;code&gt;tutti&lt;/code&gt; 指令安裝到
-&lt;code&gt;~/.local/bin/tutti&lt;/code&gt;，或在「手動設定」選單中複製現成的 MCP 與
-Agent Skill 設定。所有連線只留在這台 Mac
-本機，絕不暴露至區域網路；查看狀態與檢查連線免費，控制操作屬於 Tutti
-Pro，且調整時不會跳出螢幕提示打擾工作。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;顯示器亮度與麥克風桌面小工具&lt;/strong&gt;：在桌面或通知中心直接調整螢幕亮度（macOS
-15+），或隨時查看目前麥克風、一鍵靜音與調整輸入音量。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;顯示器亮度與麥克風靜音&lt;/strong&gt;：現在可以透過 Apple 捷徑或
-&lt;code&gt;tutti://&lt;/code&gt; 連結調整顯示器亮度、將麥克風靜音。新版 Tutti 擴充功能已在 Raycast Store 上架，可設定、提高或降低螢幕亮度，也可切換麥克風靜音。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;更順手的選單列右鍵選單&lt;/strong&gt;：右鍵點擊 Tutti
-選單列圖示，現在可以直接調整總音量、切換系統麥克風、依分組切換預設，以及檢查更新。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="變更"&gt;變更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;在選單列右鍵選單中勾選或取消喇叭時，選單會保持展開並即時更新狀態，連續切換多台裝置更省事。&lt;/li&gt;
-&lt;li&gt;最佳化桌面音量與預設小工具：新增音量步進按鈕，並在不同尺寸下更清楚標示目前生效的預設。&lt;/li&gt;
-&lt;li&gt;簡化「設定 →
-關於」裡的檢查更新與更新說明入口，滑鼠停在版本號上時提示更清晰。&lt;/li&gt;
-&lt;li&gt;在輸入混音（Input Mix）裡補充了 QuickTime
-錄音權限提示，方便快速排查錄到靜音的問題。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修復"&gt;修復&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;修復首次引導與「設定 →
-權限」中鍵盤音量鍵、亮度鍵權限狀態可能與實際媒體鍵授權不一致的問題，權限名稱現已對齊各版本
-macOS
-的系統設定標題，離開首次引導權限頁時也會自動關閉引導浮窗。（感謝使用者数码旭）&lt;/li&gt;
-&lt;li&gt;修復桌面小工具控制及多項 macOS 互動細節問題。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
         </item>
