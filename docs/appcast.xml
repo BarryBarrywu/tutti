@@ -6,6 +6,568 @@
         <description>Tutti release feed</description>
         <language>en</language>
         <item>
+            <title>2.3.2</title>
+            <pubDate>Sun, 20 Dec 2026 20:24:21 +0800</pubDate>
+            <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.3.2</link>
+            <sparkle:version>48</sparkle:version>
+            <sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2 id="added"&gt;Added&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Control volume and brightness keys with no extra permissions
+on macOS 27.3+:&lt;/strong&gt; Skip granting &lt;strong&gt;System &amp;amp; App
+Protection Override&lt;/strong&gt; (or &lt;strong&gt;Accessibility&lt;/strong&gt;)
+permission—no extra permission prompts and no persistent blue menu bar
+indicator. Just press your keyboard keys right out of the box to adjust
+multi-speaker volume and display brightness. macOS 27.3 and later
+default to &lt;strong&gt;No Permission Required (Recommended)&lt;/strong&gt;, while
+earlier versions default to &lt;strong&gt;Full Compatibility&lt;/strong&gt;. You can
+switch anytime under &lt;strong&gt;Settings › Shortcuts › Takeover
+Mode&lt;/strong&gt;, or click &lt;strong&gt;Use Full Compatibility&lt;/strong&gt; if
+another key-remapping tool conflicts.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Turn Volume Keys and Brightness Keys on or off
+separately:&lt;/strong&gt; Toggle &lt;strong&gt;Volume Keys&lt;/strong&gt; and
+&lt;strong&gt;Brightness Keys&lt;/strong&gt; independently in &lt;strong&gt;Settings ›
+Shortcuts&lt;/strong&gt;—for example, hand brightness keys back to
+BetterDisplay or MonitorControl while keeping Tutti in charge of volume
+keys, or vice versa (&lt;strong&gt;Brightness Keys&lt;/strong&gt; requires macOS 15
+or later with &lt;strong&gt;Display Control&lt;/strong&gt; enabled).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No stuck keys on lock, disconnect, or crash:&lt;/strong&gt; When
+you lock your Mac, put it to sleep, record a shortcut, or your Bluetooth
+keyboard suddenly disconnects, Tutti stops key repeats immediately and
+hands your keys back to macOS. Even if Tutti closes unexpectedly, your
+keyboard returns to normal on its own and picks back up seamlessly after
+you unlock.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="changed"&gt;Changed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Simpler first-time setup on macOS 27.3+:&lt;/strong&gt; Onboarding
+now asks for just &lt;strong&gt;System Audio Recording&lt;/strong&gt; so you can
+start listening right away. &lt;strong&gt;System &amp;amp; App Protection
+Override&lt;/strong&gt; moves to &lt;strong&gt;On-demand permissions&lt;/strong&gt; in
+&lt;strong&gt;Settings › Permissions&lt;/strong&gt; so you only turn it on when you
+actually need it, paired with clear step-by-step instructions whose
+button labels match your system language.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cleaner paused-effects indicator:&lt;/strong&gt; When local audio
+effects are temporarily paused for AirPlay or Theater Mode, the menu
+panel no longer adds an extra line of text. Instead, it shows a compact
+inline &lt;strong&gt;Paused ⓘ&lt;/strong&gt; badge—hover or click to see why, and
+scroll or press Esc to dismiss.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Easier per-app control on AirPlay speakers:&lt;/strong&gt; When
+you route an app directly to an AirPlay speaker, its app icon and an
+independent volume slider (with scroll-wheel support) now appear on that
+row even when the speaker isn’t selected as your main output. Speakers
+carrying app audio are also protected from being accidentally
+hidden.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Faster audio effects when switching speaker setups:&lt;/strong&gt;
+Switching between your selected multi-device outputs brings
+&lt;strong&gt;Equalizer&lt;/strong&gt;, &lt;strong&gt;Headphone Correction&lt;/strong&gt;, and
+AU effects back more snappily with less brief waiting.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="fixed"&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed occasional timeouts and failed connections when waking a
+HomePod or connecting to AirPlay speakers, making reconnections more
+reliable.&lt;/li&gt;
+&lt;li&gt;Fixed occasional flicker or bounce-back when switching output
+devices from the menu bar, making switches cleaner and snappier.&lt;/li&gt;
+&lt;li&gt;Improved paused-effects messages so you can tell at a glance whether
+effects are intentionally paused (AirPlay or Theater Mode) or ran into
+an error, and hid the &lt;strong&gt;Retry&lt;/strong&gt; button when clicking it
+wouldn’t help (including when &lt;strong&gt;System Audio Recording&lt;/strong&gt;
+permission isn’t granted).&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.3.2/Tutti-2.3.2.zip" length="16698066" type="application/octet-stream" sparkle:edSignature="P1+K9ylTkXbTZkL7RF56n0rXUy5hYz9a0ExZG9IN2qRbltg0WC1Vye/hMIF43Gv5dDsC9vOJf3DJxOH20HUSAQ==" />
+        <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;macOS 27.3+
+免权限直接用键盘调音量与亮度&lt;/strong&gt;：不用再折腾&lt;strong&gt;系统与 App
+保护覆盖&lt;/strong&gt;（或&lt;strong&gt;辅助功能&lt;/strong&gt;）权限、不弹繁琐授权，菜单栏也不会一直挂着蓝色使用提示，开箱就能用键盘调多音箱音量和显示器亮度。macOS
+27.3
+及以上默认开启&lt;strong&gt;免权限（推荐）&lt;/strong&gt;，更早版本默认&lt;strong&gt;完整兼容&lt;/strong&gt;，随时可在&lt;strong&gt;设置
+›
+快捷键&lt;/strong&gt;的&lt;strong&gt;接管方式&lt;/strong&gt;里自由切换；如遇外部改键工具冲突，也可一键&lt;strong&gt;切换到完整兼容&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;音量键和亮度键可分别开关&lt;/strong&gt;：在&lt;strong&gt;设置 ›
+快捷键&lt;/strong&gt;里可以单独开关&lt;strong&gt;音量键&lt;/strong&gt;和&lt;strong&gt;亮度键&lt;/strong&gt;——比如把亮度键交还给
+BetterDisplay、MonitorControl 等显示器工具，同时继续用 Tutti
+调音量（反之亦然；&lt;strong&gt;亮度键&lt;/strong&gt;需 macOS 15
+及以上并开启&lt;strong&gt;显示器控制&lt;/strong&gt;）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;锁屏、断键或意外退出也不卡按键&lt;/strong&gt;：锁屏、休眠、录制快捷键或蓝牙键盘突然断开时，自动停止连发并把按键归还系统；即使
+Tutti 意外关闭，键盘也会自动恢复正常，解锁后无感续接。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="变更"&gt;变更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;macOS 27.3+
+初次上手更省心&lt;/strong&gt;：首次引导只需授予&lt;strong&gt;系统音频录制&lt;/strong&gt;一项权限就能直接开始用；&lt;strong&gt;系统与
+App 保护覆盖&lt;/strong&gt;移至&lt;strong&gt;设置 ›
+权限&lt;/strong&gt;的&lt;strong&gt;按需权限&lt;/strong&gt;中，真正用到时再按需开启，并提供清晰的步骤指引，按钮名称自动匹配你的系统语言。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;音效暂停提示更清爽&lt;/strong&gt;：因使用 AirPlay
+或影院模式暂时停用本地音效时，面板不再多占一行文字，改为紧凑的行内&lt;strong&gt;已暂停
+ⓘ&lt;/strong&gt; 标签；悬停或点击即可查看原因，滚动或按 Esc 自动收起。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay 音箱上的应用声音更好管&lt;/strong&gt;：把某个 App
+单独路由到 AirPlay
+音箱后，即使该音箱未选为主输出，也能直接看到对应应用图标，并用滑块或滚轮独立调音量；正在承载应用声音的音箱也不会在右键菜单中被误隐藏。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;切换多音箱组合时，音效恢复更快&lt;/strong&gt;：在已选好的多设备之间切换播放时，&lt;strong&gt;均衡器&lt;/strong&gt;、&lt;strong&gt;耳机校正&lt;/strong&gt;和
+AU 效果响应更干脆，减少切换后的短暂等待。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修复"&gt;修复&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;修复 HomePod 休眠唤醒或连接 AirPlay
+音箱时偶尔超时、连不上的问题，重新连接更稳定。&lt;/li&gt;
+&lt;li&gt;修复在菜单栏切换输出设备时偶尔晃动或重复切回的问题，切换更干脆。&lt;/li&gt;
+&lt;li&gt;优化音效暂停时的提示文字，一眼就能分清是因 AirPlay
+或影院模式主动暂停还是遇到故障，不再显示点了也没用的&lt;strong&gt;重试&lt;/strong&gt;按钮（包括未授予&lt;strong&gt;系统音频录制&lt;/strong&gt;权限时）。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;macOS 27.3+
+免權限直接用鍵盤調音量與亮度&lt;/strong&gt;：不用再設定&lt;strong&gt;覆蓋系統與App防護&lt;/strong&gt;（或&lt;strong&gt;輔助使用&lt;/strong&gt;）權限、不跳出繁瑣授權，選單列也不會一直掛著藍色使用提示，開箱就能用鍵盤調整多喇叭音量與顯示器亮度。macOS
+27.3
+以上預設開啟&lt;strong&gt;免權限（建議）&lt;/strong&gt;，較早版本預設為&lt;strong&gt;完整相容&lt;/strong&gt;，隨時可在&lt;strong&gt;設定
+›
+快捷鍵&lt;/strong&gt;的&lt;strong&gt;接管方式&lt;/strong&gt;自由切換；若遇到外部改鍵工具衝突，也能一鍵&lt;strong&gt;切換至完整相容&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;音量鍵與亮度鍵可分開開關&lt;/strong&gt;：在&lt;strong&gt;設定 ›
+快捷鍵&lt;/strong&gt;裡可單獨開關&lt;strong&gt;音量鍵&lt;/strong&gt;與&lt;strong&gt;亮度鍵&lt;/strong&gt;——例如把亮度鍵交還給
+BetterDisplay、MonitorControl 等顯示器工具，同時繼續用 Tutti
+調整音量（反之亦然；&lt;strong&gt;亮度鍵&lt;/strong&gt;需 macOS 15
+以上並開啟&lt;strong&gt;顯示器控制&lt;/strong&gt;）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;鎖定螢幕、鍵盤斷線或意外關閉也不卡鍵&lt;/strong&gt;：鎖定螢幕、睡眠、錄製快捷鍵或藍牙鍵盤突然斷線時，會自動停止連發並將按鍵歸還系統；即使
+Tutti 意外關閉，鍵盤也會自動恢復正常，解鎖後無縫銜接。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="變更"&gt;變更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;macOS 27.3+
+初次上手更輕鬆&lt;/strong&gt;：首次引導只需授予&lt;strong&gt;系統音訊錄製&lt;/strong&gt;一項權限即可開始使用；&lt;strong&gt;覆蓋系統與App防護&lt;/strong&gt;移至&lt;strong&gt;設定
+›
+權限&lt;/strong&gt;的&lt;strong&gt;按需取用的權限&lt;/strong&gt;中，真正用到時再開啟，並提供清楚的步驟指引，按鈕名稱會自動符合你的系統語言。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;音效暫停提示更俐落&lt;/strong&gt;：因使用 AirPlay
+或劇院模式暫時停用本機音效時，面板不再多佔一行文字，改為精簡的行內&lt;strong&gt;已暫停
+ⓘ&lt;/strong&gt; 標籤；滑鼠移上去或點擊即可查看原因，捲動或按 Esc
+自動收合。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay 喇叭上的 App 聲音更好管理&lt;/strong&gt;：把特定 App
+單獨路由到 AirPlay 喇叭後，即使該喇叭未選為主輸出，也能直接看到對應的
+App 圖示，並用滑桿或滾輪獨立調整音量；正在播放 App
+聲音的喇叭也不會在右鍵選單中被誤隱藏。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;切換多喇叭組合時，音效恢復更快&lt;/strong&gt;：在已選好的多裝置之間切換播放時，&lt;strong&gt;等化器&lt;/strong&gt;、&lt;strong&gt;耳機校正&lt;/strong&gt;與
+AU 效果反應更俐落，減少切換後的短暫等待。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修復"&gt;修復&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;修復 HomePod 從睡眠喚醒或連線 AirPlay
+喇叭時偶爾逾時、連不上的問題，重新連線更穩定。&lt;/li&gt;
+&lt;li&gt;修復在選單列切換輸出裝置時偶爾閃動或重複切回的問題，切換更乾脆。&lt;/li&gt;
+&lt;li&gt;改善音效暫停時的提示文字，一眼就能分辨是因 AirPlay
+或劇院模式主動暫停，還是遇到故障，且不再顯示點了也沒用的&lt;strong&gt;重試&lt;/strong&gt;按鈕（包含未授予&lt;strong&gt;系統音訊錄製&lt;/strong&gt;權限時）。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;macOS 27.3
+以降では追加権限なしで音量・輝度キーをそのまま操作&lt;/strong&gt;：&lt;strong&gt;システムとアプリの保護の上書き&lt;/strong&gt;（または&lt;strong&gt;アクセシビリティ&lt;/strong&gt;）の許可や煩わしいダイアログは不要になり、メニューバーに青い使用中インジケーターが出続けることもありません。使い始めてすぐ、キーボードで複数スピーカーの音量やディスプレイの明るさを調整できます。macOS
+27.3
+以降では&lt;strong&gt;権限不要（推奨）&lt;/strong&gt;、それ以前のバージョンでは&lt;strong&gt;完全互換&lt;/strong&gt;がデフォルトで選ばれ、&lt;strong&gt;設定
+›
+ショートカット&lt;/strong&gt;の&lt;strong&gt;制御方式&lt;/strong&gt;からいつでも切り替え可能です。他のキーリマップツールと競合した場合も、ワンクリックで&lt;strong&gt;完全互換に切り替え&lt;/strong&gt;られます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;音量キーと輝度キーを個別にオン／オフ&lt;/strong&gt;：&lt;strong&gt;設定
+›
+ショートカット&lt;/strong&gt;で&lt;strong&gt;音量キー&lt;/strong&gt;と&lt;strong&gt;輝度キー&lt;/strong&gt;を別々に切り替えられます。たとえば輝度キーは
+BetterDisplay や MonitorControl
+などのディスプレイツールに任せつつ、音量キーだけ Tutti
+で操作する（またはその逆）ことも可能です（&lt;strong&gt;輝度キー&lt;/strong&gt;には
+macOS 15
+以降と&lt;strong&gt;ディスプレイ操作&lt;/strong&gt;の有効化が必要です）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;画面ロック・キーボード切断・予期しない終了でもキーが固まらない&lt;/strong&gt;：画面ロック、スリープ、ショートカットの記録、または
+Bluetooth キーボードの急な切断時に、キー連打を即座に止めて操作を macOS
+に返します。万が一 Tutti
+が予期せず終了してもキーボードは自動で元に戻り、ロック解除後もシームレスに再開します。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="変更"&gt;変更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;macOS 27.3
+以降の初回セットアップをシンプルに&lt;/strong&gt;：初回ガイドで必要なのは&lt;strong&gt;システムオーディオ録音&lt;/strong&gt;の許可だけになり、すぐに使い始められます。&lt;strong&gt;システムとアプリの保護の上書き&lt;/strong&gt;は&lt;strong&gt;設定
+›
+アクセス権&lt;/strong&gt;の&lt;strong&gt;必要に応じて使う権限&lt;/strong&gt;に移り、実際に使うときだけ設定できるようになりました。分かりやすい手順ガイドも備え、ボタン名はご使用のシステム言語に合わせて表示されます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;エフェクト一時停止の表示をすっきり整理&lt;/strong&gt;：AirPlay
+やシアターモードでローカルのオーディオエフェクトが一時停止しているとき、パネルに余分な行を増やさず、コンパクトなインラインの&lt;strong&gt;一時停止中
+ⓘ&lt;/strong&gt;
+バッジを表示します。カーソルを合わせるかクリックすると理由を確認でき、スクロールまたは
+Esc キーで自動的に閉じます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay スピーカーに送った App
+の音をより管理しやすく&lt;/strong&gt;：特定の App を AirPlay
+スピーカーにルーティングすると、そのスピーカーがメイン出力に選ばれていなくても、App
+アイコンと独立した音量スライダー（スクロールホイール対応）が表示されてそのまま音量調整できます。App
+の音声を再生中のスピーカーが誤って非表示になることも防ぎます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;マルチスピーカー切り替え時のエフェクト復帰を高速化&lt;/strong&gt;：選択済みの複数デバイス間で再生を切り替える際、&lt;strong&gt;イコライザ&lt;/strong&gt;、&lt;strong&gt;ヘッドフォン補正&lt;/strong&gt;、AU
+エフェクトがより素早く立ち上がり、切り替え後のわずかな待ち時間を減らします。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修正"&gt;修正&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;HomePod のスリープ復帰時や AirPlay
+スピーカーへの接続時に、まれにタイムアウトしたり接続できなかったりする問題を修正し、再接続をより安定させました。&lt;/li&gt;
+&lt;li&gt;メニューバーから出力デバイスを切り替える際、まれに選択がふらついたり元に戻ったりする問題を修正し、よりスムーズに切り替えられるようにしました。&lt;/li&gt;
+&lt;li&gt;エフェクト一時停止時の案内メッセージを分かりやすく整理し、AirPlay
+やシアターモードによる意図的な停止なのかエラーなのかが一目で分かるようにしました。また、押しても解消できない場面（&lt;strong&gt;システムオーディオ録音&lt;/strong&gt;の許可がない場合を含む）では&lt;strong&gt;再試行&lt;/strong&gt;ボタンを表示しないようにしました。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;macOS 27.3 이상에서 별도 권한 없이 키보드 음량·밝기 키 바로
+사용&lt;/strong&gt;: &lt;strong&gt;시스템 및 앱 보호 기능 오버라이드&lt;/strong&gt;(또는
+&lt;strong&gt;손쉬운 사용&lt;/strong&gt;) 권한을 따로 설정할 필요도, 번거로운 권한
+팝업이나 메뉴 막대의 파란색 표시등도 사라집니다. 설치 직후 바로 키보드로
+여러 스피커의 음량과 디스플레이 밝기를 조절할 수 있습니다. macOS 27.3
+이상에서는 &lt;strong&gt;권한 불필요(권장)&lt;/strong&gt;, 이전 버전에서는
+&lt;strong&gt;완전 호환&lt;/strong&gt;이 기본값이며 &lt;strong&gt;설정 › 단축키&lt;/strong&gt;의
+&lt;strong&gt;제어 방식&lt;/strong&gt;에서 언제든 바꿀 수 있습니다. 다른 키 매핑
+도구와 충돌할 경우에도 원클릭으로 &lt;strong&gt;완전 호환으로 전환&lt;/strong&gt;할
+수 있습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;음량 키와 밝기 키 개별 켜기/끄기&lt;/strong&gt;: &lt;strong&gt;설정 ›
+단축키&lt;/strong&gt;에서 &lt;strong&gt;음량 키&lt;/strong&gt;와 &lt;strong&gt;밝기
+키&lt;/strong&gt;를 따로 켜거나 끌 수 있습니다. 예를 들어 밝기 키는
+BetterDisplay나 MonitorControl 같은 디스플레이 앱에 맡기고, 음량 키만
+Tutti로 계속 제어할 수 있습니다(반대도 가능하며, &lt;strong&gt;밝기
+키&lt;/strong&gt;는 macOS 15 이상 및 &lt;strong&gt;디스플레이 제어&lt;/strong&gt; 활성화가
+필요합니다).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;화면 잠금, 키보드 연결 끊김, 예기치 않은 종료에도 키 걸림
+없음&lt;/strong&gt;: 화면을 잠그거나 잠자기 상태로 전환할 때, 단축키를 기록할
+때, 또는 Bluetooth 키보드 연결이 갑자기 끊어질 때 연속 입력을 즉시
+멈추고 키 제어권을 시스템에 돌려줍니다. Tutti가 예기치 않게 종료되어도
+키보드가 자동으로 정상 복구되며, 잠금을 해제하면 끊김 없이 다시
+이어집니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="변경-사항"&gt;변경 사항&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;macOS 27.3 이상에서 더 간편해진 첫 설정&lt;/strong&gt;: 처음
+시작할 때 &lt;strong&gt;시스템 오디오 녹음&lt;/strong&gt; 권한 하나만 허용하면 바로
+사용할 수 있습니다. &lt;strong&gt;시스템 및 앱 보호 기능 오버라이드&lt;/strong&gt;는
+&lt;strong&gt;설정 › 권한&lt;/strong&gt;의 &lt;strong&gt;필요할 때 요청하는
+권한&lt;/strong&gt;으로 옮겨져 꼭 필요할 때만 켜면 되며, 시스템 언어에 맞춘
+버튼 이름과 함께 명확한 단계별 안내를 제공합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;더 깔끔해진 오디오 효과 일시 정지 표시&lt;/strong&gt;: AirPlay나
+극장 모드로 인해 로컬 오디오 효과가 잠시 멈췄을 때 패널에 안내 문구가 한
+줄 더 차지하지 않고, 간결한 인라인 &lt;strong&gt;일시 정지됨 ⓘ&lt;/strong&gt; 배지로
+표시됩니다. 마우스를 올리거나 클릭하면 이유를 확인할 수 있고,
+스크롤하거나 Esc를 누르면 자동으로 닫힙니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay 스피커로 보낸 앱 소리도 간편하게 조절&lt;/strong&gt;: 특정
+앱을 AirPlay 스피커로 따로 라우팅하면 해당 스피커가 기본 출력으로
+선택되지 않았더라도 앱 아이콘과 개별 음량 슬라이더(스크롤 휠 지원)가
+바로 표시되어 음량을 조절할 수 있습니다. 앱 소리가 재생 중인 스피커가
+실수로 숨겨지는 일도 방지됩니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;멀티 스피커 조합 전환 시 효과 복구 속도 개선&lt;/strong&gt;:
+선택해 둔 여러 장치 사이를 오가며 재생할 때 &lt;strong&gt;이퀄라이저&lt;/strong&gt;,
+&lt;strong&gt;헤드폰 보정&lt;/strong&gt;, AU 효과가 더 빠르게 반응해 전환 직후의
+짧은 기다림을 줄였습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="수정-사항"&gt;수정 사항&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;HomePod이 잠자기에서 깨어나거나 AirPlay 스피커에 연결할 때 간혹
+시간이 초과되거나 연결되지 않던 문제를 수정해 재연결 안정성을
+높였습니다.&lt;/li&gt;
+&lt;li&gt;메뉴 막대에서 출력 장치를 바꿀 때 선택이 간혹 흔들리거나 원래대로
+되돌아가던 문제를 수정해 전환이 더 매끄러워졌습니다.&lt;/li&gt;
+&lt;li&gt;오디오 효과가 일시 정지되었을 때 안내 문구를 다듬어 AirPlay나 극장
+모드로 인한 정상적인 일시 정지인지 오류인지 한눈에 구분할 수 있게
+했으며, 눌러도 해결되지 않는 상황(&lt;strong&gt;시스템 오디오 녹음&lt;/strong&gt;
+권한이 거부된 경우 포함)에서는 &lt;strong&gt;다시 시도&lt;/strong&gt; 버튼을
+숨겼습니다.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Utilisez les touches de volume et de luminosité sans
+autorisation supplémentaire sur macOS 27.3+ :&lt;/strong&gt; plus besoin
+d’activer &lt;strong&gt;Ignorer les protections du système et des
+apps&lt;/strong&gt; (ou &lt;strong&gt;Accessibilité&lt;/strong&gt;), fini les demandes
+d’autorisation répétées et le voyant bleu permanent dans la barre des
+menus. Réglez dès le premier lancement le volume de vos enceintes et la
+luminosité de vos écrans au clavier. macOS 27.3 et versions ultérieures
+utilisent par défaut &lt;strong&gt;Sans autorisation (recommandé)&lt;/strong&gt;,
+tandis que les versions précédentes restent sur &lt;strong&gt;Compatibilité
+complète&lt;/strong&gt;. Vous pouvez changer à tout moment dans
+&lt;strong&gt;Réglages › Raccourcis › Mode de contrôle&lt;/strong&gt;, ou passer en
+un clic sur &lt;strong&gt;Compatibilité complète&lt;/strong&gt; en cas de conflit
+avec un outil de remappage de touches.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activez ou désactivez séparément les touches de volume et de
+luminosité :&lt;/strong&gt; réglez &lt;strong&gt;Touches de volume&lt;/strong&gt; et
+&lt;strong&gt;Touches de luminosité&lt;/strong&gt; de façon indépendante dans
+&lt;strong&gt;Réglages › Raccourcis&lt;/strong&gt; — par exemple pour laisser la
+luminosité à BetterDisplay ou MonitorControl tout en gardant Tutti pour
+le volume, ou l’inverse (&lt;strong&gt;Touches de luminosité&lt;/strong&gt;
+nécessite macOS 15 ou ultérieur avec &lt;strong&gt;Contrôle des
+écrans&lt;/strong&gt; activé).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Aucune touche bloquée lors du verrouillage, d’une
+déconnexion ou d’un arrêt imprévu :&lt;/strong&gt; lorsque vous verrouillez
+votre Mac, le mettez en veille, enregistrez un raccourci ou que votre
+clavier Bluetooth se déconnecte brusquement, Tutti arrête immédiatement
+la répétition des touches et les rend à macOS. Même si Tutti se ferme de
+manière inattendue, votre clavier revient automatiquement à la normale
+et reprend sans accroc dès le déverrouillage.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="modifications"&gt;Modifications&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Prise en main simplifiée sur macOS 27.3+ :&lt;/strong&gt; la
+configuration initiale ne demande plus que &lt;strong&gt;Enregistrement audio
+du système&lt;/strong&gt; pour démarrer tout de suite. &lt;strong&gt;Ignorer les
+protections du système et des apps&lt;/strong&gt; rejoint
+&lt;strong&gt;Autorisations à la demande&lt;/strong&gt; dans &lt;strong&gt;Réglages ›
+Autorisations&lt;/strong&gt; afin de n’être activée qu’au moment utile, avec
+un guide étape par étape dont les noms de boutons correspondent à la
+langue de votre système.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Indicateur d’effets en pause plus discret :&lt;/strong&gt; lorsque
+les effets audio locaux sont mis en pause pour AirPlay ou le mode
+Cinéma, le panneau n’ajoute plus de ligne de texte supplémentaire et
+affiche à la place un badge compact &lt;strong&gt;En pause ⓘ&lt;/strong&gt;.
+Survolez-le ou cliquez dessus pour en voir la raison ; faites défiler ou
+appuyez sur Échap pour le refermer.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contrôle facilité du volume des apps sur les enceintes
+AirPlay :&lt;/strong&gt; lorsqu’une app est routée directement vers une
+enceinte AirPlay, son icône et un curseur de volume dédié (compatible
+avec la molette) apparaissent désormais sur cette ligne même si
+l’enceinte n’est pas sélectionnée comme sortie principale. Les enceintes
+qui diffusent le son d’une app ne peuvent plus être masquées par
+erreur.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Retour plus rapide des effets lors du changement d’enceintes
+:&lt;/strong&gt; en basculant entre vos appareils sélectionnés,
+&lt;strong&gt;Égaliseur&lt;/strong&gt;, &lt;strong&gt;Correction du casque&lt;/strong&gt; et les
+effets AU répondent plus vivement, avec moins d’attente après la
+bascule.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="corrections"&gt;Corrections&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Correction de délais expirés et d’échecs occasionnels de connexion
+au réveil d’un HomePod ou lors de la connexion à des enceintes AirPlay,
+pour des reconnexions plus fiables.&lt;/li&gt;
+&lt;li&gt;Correction de légers vacillements ou retours en arrière ponctuels
+lors du changement de périphérique de sortie depuis la barre des menus,
+pour des bascules plus nettes.&lt;/li&gt;
+&lt;li&gt;Clarification des messages affichés lorsque les effets audio sont en
+pause, afin de distinguer immédiatement une pause voulue (AirPlay ou
+mode Cinéma) d’un problème, sans afficher un bouton
+&lt;strong&gt;Réessayer&lt;/strong&gt; inutile (y compris lorsque
+&lt;strong&gt;Enregistrement audio du système&lt;/strong&gt; n’est pas
+autorisé).&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Lautstärke- und Helligkeitstasten ab macOS 27.3 ohne
+zusätzliche Berechtigung nutzen:&lt;/strong&gt; Kein Einrichten von
+&lt;strong&gt;Umgehen von Schutzfunktionen für System und Apps&lt;/strong&gt; (oder
+&lt;strong&gt;Bedienungshilfen&lt;/strong&gt;), keine lästigen Berechtigungsabfragen
+und keine dauerhafte blaue Anzeige in der Menüleiste – steuere direkt
+nach dem Start die Lautstärke mehrerer Lautsprecher und die
+Bildschirmhelligkeit über deine Tastatur. Ab macOS 27.3 ist &lt;strong&gt;Ohne
+Berechtigung (Empfohlen)&lt;/strong&gt; standardmäßig aktiv, auf älteren
+Versionen &lt;strong&gt;Volle Kompatibilität&lt;/strong&gt;. Du kannst jederzeit
+unter &lt;strong&gt;Einstellungen › Kurzbefehle › Steuerungsmodus&lt;/strong&gt;
+wechseln oder bei Konflikten mit anderen Tasten-Tools mit einem Klick
+auf &lt;strong&gt;Volle Kompatibilität nutzen&lt;/strong&gt; umschalten.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lautstärke- und Helligkeitstasten getrennt ein- oder
+ausschalten:&lt;/strong&gt; In &lt;strong&gt;Einstellungen › Kurzbefehle&lt;/strong&gt;
+lassen sich &lt;strong&gt;Lautstärketasten&lt;/strong&gt; und
+&lt;strong&gt;Helligkeitstasten&lt;/strong&gt; unabhängig voneinander steuern – zum
+Beispiel kannst du die Helligkeitstasten wieder an BetterDisplay oder
+MonitorControl abgeben, während Tutti weiterhin die Lautstärketasten
+übernimmt (oder umgekehrt; für &lt;strong&gt;Helligkeitstasten&lt;/strong&gt; sind
+macOS 15 oder neuer sowie aktivierte &lt;strong&gt;Displaysteuerung&lt;/strong&gt;
+erforderlich).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Keine hängenden Tasten bei Sperrbildschirm,
+Verbindungsabbruch oder Absturz:&lt;/strong&gt; Beim Sperren, Ruhezustand,
+Aufzeichnen von Kurzbefehlen oder wenn deine Bluetooth-Tastatur
+plötzlich die Verbindung verliert, beendet Tutti die Tastenwiederholung
+sofort und gibt die Tasten an macOS zurück. Selbst wenn Tutti unerwartet
+beendet wird, funktioniert deine Tastatur automatisch wieder normal und
+knüpft nach dem Entsperren nahtlos an.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="geändert"&gt;Geändert&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Einfacherer Einstieg ab macOS 27.3:&lt;/strong&gt; Bei der
+Ersteinrichtung wird nur noch &lt;strong&gt;Systemaudioaufnahme&lt;/strong&gt;
+abgefragt, sodass du sofort loslegen kannst. &lt;strong&gt;Umgehen von
+Schutzfunktionen für System und Apps&lt;/strong&gt; wandert in
+&lt;strong&gt;Einstellungen › Berechtigungen&lt;/strong&gt; unter
+&lt;strong&gt;Berechtigungen bei Bedarf&lt;/strong&gt; und wird erst bei
+tatsächlichem Bedarf aktiviert – inklusive klarer
+Schritt-für-Schritt-Anleitung mit Schaltflächennamen in deiner
+Systemsprache.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Aufgeräumter Hinweis bei pausierten Audioeffekten:&lt;/strong&gt;
+Wenn lokale Audioeffekte wegen AirPlay oder des Kinomodus pausiert sind,
+beansprucht das Panel keine zusätzliche Textzeile mehr, sondern zeigt
+ein kompaktes &lt;strong&gt;Pausiert ⓘ&lt;/strong&gt;-Abzeichen direkt in der Zeile.
+Zum Lesen des Grundes einfach den Zeiger darauf halten oder klicken;
+beim Scrollen oder mit Esc schließt sich die Anzeige automatisch.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;App-Audio auf AirPlay-Lautsprechern einfacher
+steuern:&lt;/strong&gt; Sobald eine App direkt auf einen AirPlay-Lautsprecher
+geleitet wird, erscheinen App-Symbol und ein eigener Lautstärkeregler
+(auch per Scrollrad bedienbar) direkt in dieser Zeile – selbst wenn der
+Lautsprecher nicht als Hauptausgabe gewählt ist. Lautsprecher mit
+aktivem App-Audio lassen sich zudem nicht versehentlich im Kontextmenü
+ausblenden.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Schnellere Effekt-Wiederherstellung beim Wechseln von
+Lautsprecher-Kombinationen:&lt;/strong&gt; Beim Umschalten zwischen deinen
+ausgewählten Geräten reagieren &lt;strong&gt;Equalizer&lt;/strong&gt;,
+&lt;strong&gt;Kopfhörerkorrektur&lt;/strong&gt; und AU-Effekte spürbar direkter, mit
+weniger kurzer Wartezeit nach dem Wechsel.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="behoben"&gt;Behoben&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Gelegentliche Zeitüberschreitungen und Verbindungsfehler beim
+Aufwecken eines HomePod oder beim Verbinden mit AirPlay-Lautsprechern
+behoben – Wiederverbindungen laufen nun zuverlässiger.&lt;/li&gt;
+&lt;li&gt;Gelegentliches Flackern oder Zurückspringen beim Wechseln von
+Ausgabegeräten in der Menüleiste behoben, sodass jeder Wechsel sauber
+greift.&lt;/li&gt;
+&lt;li&gt;Hinweise bei pausierten Audioeffekten klarer formuliert, damit du
+auf einen Blick erkennst, ob Effekte absichtlich (wegen AirPlay oder
+Kinomodus) pausiert sind oder ein Problem vorliegt – ohne eine
+wirkungslose Schaltfläche &lt;strong&gt;Erneut versuchen&lt;/strong&gt; anzuzeigen
+(auch wenn &lt;strong&gt;Systemaudioaufnahme&lt;/strong&gt; nicht erteilt
+wurde).&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Usa i tasti volume e luminosità senza autorizzazioni extra
+su macOS 27.3+:&lt;/strong&gt; non serve più concedere &lt;strong&gt;Ignora
+protezioni di sistema e app&lt;/strong&gt; (o &lt;strong&gt;Accessibilità&lt;/strong&gt;),
+niente richieste di permessi superflue né indicatore blu fisso nella
+barra dei menu. Regola subito da tastiera il volume di più altoparlanti
+e la luminosità dello schermo. Su macOS 27.3 e versioni successive è
+attiva di default &lt;strong&gt;Senza autorizzazione (consigliato)&lt;/strong&gt;,
+mentre sulle versioni precedenti rimane &lt;strong&gt;Compatibilità
+completa&lt;/strong&gt;. Puoi cambiare in qualsiasi momento da
+&lt;strong&gt;Impostazioni › Scorciatoie › Modalità di controllo&lt;/strong&gt;,
+oppure cliccare &lt;strong&gt;Usa compatibilità completa&lt;/strong&gt; in caso di
+conflitti con altri strumenti di rimappatura dei tasti.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Attiva o disattiva separatamente Tasti volume e Tasti
+luminosità:&lt;/strong&gt; in &lt;strong&gt;Impostazioni › Scorciatoie&lt;/strong&gt; puoi
+gestire &lt;strong&gt;Tasti volume&lt;/strong&gt; e &lt;strong&gt;Tasti
+luminosità&lt;/strong&gt; in modo indipendente — ad esempio lasciando i tasti
+luminosità a BetterDisplay o MonitorControl mentre Tutti continua a
+gestire il volume, o viceversa (&lt;strong&gt;Tasti luminosità&lt;/strong&gt;
+richiede macOS 15 o successivo con &lt;strong&gt;Controllo schermi&lt;/strong&gt;
+attivo).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nessun tasto bloccato su blocco schermo, disconnessione o
+chiusura imprevista:&lt;/strong&gt; quando blocchi il Mac, lo metti in stop,
+registri una scorciatoia o la tastiera Bluetooth si disconnette
+all’improvviso, Tutti interrompe subito la ripetizione dei tasti e li
+restituisce a macOS. Anche se Tutti si chiude in modo imprevisto, la
+tastiera torna automaticamente alla normalità e riprende senza
+interruzioni allo sblocco.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="modifiche"&gt;Modifiche&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Prima configurazione più semplice su macOS 27.3+:&lt;/strong&gt;
+la guida iniziale richiede solo &lt;strong&gt;Registrazione audio di
+sistema&lt;/strong&gt;, così puoi iniziare subito. &lt;strong&gt;Ignora protezioni
+di sistema e app&lt;/strong&gt; passa in &lt;strong&gt;Impostazioni ›
+Autorizzazioni&lt;/strong&gt; sotto &lt;strong&gt;Permessi su richiesta&lt;/strong&gt;, da
+attivare solo quando serve davvero, con una guida passo passo chiara e
+nomi dei pulsanti nella lingua del tuo sistema.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Indicatore più pulito quando gli effetti sono in
+pausa:&lt;/strong&gt; quando gli effetti audio locali vengono messi in pausa
+per AirPlay o per la modalità Cinema, il pannello non aggiunge più una
+riga di testo ma mostra un compatto badge inline &lt;strong&gt;In pausa
+ⓘ&lt;/strong&gt;. Passaci sopra il puntatore o cliccalo per leggerne il
+motivo; scorri o premi Esc per chiuderlo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Gestione più comoda dell’audio delle app sugli altoparlanti
+AirPlay:&lt;/strong&gt; quando indirizzi un’app verso un altoparlante AirPlay,
+ora vedi subito l’icona dell’app e un cursore del volume dedicato
+(regolabile anche con la rotellina) persino se l’altoparlante non è
+selezionato come uscita principale. Gli altoparlanti che stanno
+riproducendo l’audio di un’app non rischiano più di essere nascosti per
+errore.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Effetti più rapidi quando cambi combinazione di
+altoparlanti:&lt;/strong&gt; passando tra i dispositivi selezionati,
+&lt;strong&gt;Equalizzatore&lt;/strong&gt;, &lt;strong&gt;Correzione delle cuffie&lt;/strong&gt;
+ed effetti AU riprendono in modo più scattante, riducendo la breve
+attesa dopo il cambio.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="correzioni"&gt;Correzioni&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Risolti occasionali timeout e mancati collegamenti al risveglio di
+HomePod o durante la connessione ad altoparlanti AirPlay, rendendo la
+riconnessione più stabile.&lt;/li&gt;
+&lt;li&gt;Risolti occasionali sfarfallii o ritorni indietro al cambio del
+dispositivo di uscita dalla barra dei menu, per passaggi più
+puliti.&lt;/li&gt;
+&lt;li&gt;Migliorati i messaggi quando gli effetti audio sono in pausa, così
+da capire subito se si tratta di una pausa voluta (AirPlay o modalità
+Cinema) o di un errore, nascondendo il pulsante &lt;strong&gt;Riprova&lt;/strong&gt;
+quando cliccarlo non servirebbe (anche quando manca il permesso
+&lt;strong&gt;Registrazione audio di sistema&lt;/strong&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Usa las teclas de volumen y brillo sin permisos adicionales
+en macOS 27.3+:&lt;/strong&gt; ya no hace falta activar &lt;strong&gt;Anulación de
+las protecciones del sistema y las apps&lt;/strong&gt; (ni
+&lt;strong&gt;Accesibilidad&lt;/strong&gt;), sin avisos de permisos molestos ni un
+indicador azul fijo en la barra de menús. Controla desde el primer
+momento el volumen de varios altavoces y el brillo de tus pantallas con
+el teclado. En macOS 27.3 y versiones posteriores se activa por defecto
+&lt;strong&gt;Sin permisos (recomendado)&lt;/strong&gt;, mientras que en versiones
+anteriores se usa &lt;strong&gt;Compatibilidad completa&lt;/strong&gt;. Puedes
+cambiar cuando quieras en &lt;strong&gt;Ajustes › Atajos › Modo de
+control&lt;/strong&gt;, o hacer clic en &lt;strong&gt;Usar compatibilidad
+completa&lt;/strong&gt; si entra en conflicto con otra herramienta de
+reasignación de teclas.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activa o desactiva por separado las teclas de volumen y de
+brillo:&lt;/strong&gt; en &lt;strong&gt;Ajustes › Atajos&lt;/strong&gt; puedes encender o
+apagar &lt;strong&gt;Teclas de volumen&lt;/strong&gt; y &lt;strong&gt;Teclas de
+brillo&lt;/strong&gt; de forma independiente — por ejemplo, devolver las
+teclas de brillo a BetterDisplay o MonitorControl mientras sigues
+controlando el volumen con Tutti, o al revés (&lt;strong&gt;Teclas de
+brillo&lt;/strong&gt; requiere macOS 15 o posterior con &lt;strong&gt;Control de
+pantallas&lt;/strong&gt; activado).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sin teclas atascadas al bloquear, desconectar o cerrar
+inesperadamente:&lt;/strong&gt; al bloquear el Mac, ponerlo en reposo, grabar
+un atajo o si el teclado Bluetooth se desconecta de repente, Tutti
+detiene al instante la repetición de teclas y las devuelve a macOS.
+Incluso si Tutti se cierra de forma inesperada, el teclado vuelve a la
+normalidad por sí solo y retoma el control sin cortes al
+desbloquear.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="cambios"&gt;Cambios&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Primer arranque más sencillo en macOS 27.3+:&lt;/strong&gt; la
+configuración inicial ahora solo pide &lt;strong&gt;Grabación del audio del
+sistema&lt;/strong&gt; para que puedas empezar enseguida. &lt;strong&gt;Anulación de
+las protecciones del sistema y las apps&lt;/strong&gt; pasa a &lt;strong&gt;Permisos
+bajo demanda&lt;/strong&gt; en &lt;strong&gt;Ajustes › Permisos&lt;/strong&gt; para
+activarlo solo cuando realmente lo necesites, acompañado de una guía
+paso a paso clara con nombres de botones en el idioma de tu
+sistema.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Aviso de efectos en pausa más limpio:&lt;/strong&gt; cuando los
+efectos de audio locales se pausan temporalmente por AirPlay o el modo
+Cine, el panel ya no ocupa una línea extra de texto y muestra en su
+lugar una etiqueta compacta &lt;strong&gt;En pausa ⓘ&lt;/strong&gt;. Pasa el cursor
+por encima o haz clic para ver el motivo; desplázate o pulsa Esc para
+cerrarla.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Control más cómodo del audio de apps en altavoces
+AirPlay:&lt;/strong&gt; al dirigir una app directamente a un altavoz AirPlay,
+ahora verás su icono y un deslizador de volumen independiente
+(compatible con la rueda del ratón) incluso si el altavoz no está
+seleccionado como salida principal. Los altavoces que reproducen audio
+de una app tampoco podrán ocultarse por error.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Recuperación más rápida de los efectos al cambiar de
+altavoces:&lt;/strong&gt; al alternar entre tus dispositivos seleccionados,
+&lt;strong&gt;Ecualizador&lt;/strong&gt;, &lt;strong&gt;Corrección de auriculares&lt;/strong&gt;
+y los efectos AU responden con más agilidad, reduciendo la breve espera
+tras el cambio.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="correcciones"&gt;Correcciones&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Se corrigieron los tiempos de espera agotados y fallos ocasionales
+al despertar un HomePod o conectar altavoces AirPlay, haciendo que las
+reconexiones sean más estables.&lt;/li&gt;
+&lt;li&gt;Se corrigieron parpadeos o retrocesos ocasionales al cambiar el
+dispositivo de salida desde la barra de menús, para que el cambio sea
+más directo.&lt;/li&gt;
+&lt;li&gt;Se mejoraron los textos cuando los efectos de audio están en pausa
+para distinguir de un vistazo si se pausaron a propósito (AirPlay o modo
+Cine) o por un fallo, ocultando el botón &lt;strong&gt;Reintentar&lt;/strong&gt;
+cuando pulsarlo no ayuda (incluido cuando falta el permiso de
+&lt;strong&gt;Grabación del audio del sistema&lt;/strong&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+</description></item>
+        <item>
             <title>2.3.1</title>
             <pubDate>Thu, 17 Dec 2026 19:30:52 +0800</pubDate>
             <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.3.1</link>
@@ -107,7 +669,7 @@ menu bar (NSStatusItem).&lt;/li&gt;
 &lt;/ul&gt;
 </description>
             <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.3.1/Tutti-2.3.1.zip" length="16449918" type="application/octet-stream" sparkle:edSignature="cTHhQjdoc6d9brg24nwzYzCA7bPk6cQ5SG/Q1KbhBqMwFsRv3wCCUYgSj9rEIXTnrjPnVwtTbU8gddMngH0BBQ==" />
-        <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+            <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;蓝牙 HFP/SCO
 音质降级检测与一键恢复&lt;/strong&gt;：当正在使用的蓝牙输出设备跌入低音质单声道通话模式（HFP/SCO，采样率
@@ -166,7 +728,8 @@ SUAllowsPackageUpdates），保证更新说明中的链接仅在用户主动点�
 &lt;strong&gt;Sparkle&lt;/strong&gt; 自动更新框架升级至 &lt;strong&gt;2.11.0&lt;/strong&gt;
 纳入最新安全加固；同时修复从菜单栏状态项（NSStatusItem）触发检查更新时，更新窗口可能无法自动激活置顶的问题。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+</description>
+            <description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;藍牙 HFP/SCO
 音質降級偵測與一鍵恢復&lt;/strong&gt;：當正在使用的藍牙輸出裝置掉入低音質單聲道通話模式（HFP/SCO，取樣率
@@ -226,7 +789,8 @@ SUAllowsPackageUpdates），確保更新說明中的連結僅在使用者主動�
 &lt;strong&gt;Sparkle&lt;/strong&gt; 自動更新框架升級至 &lt;strong&gt;2.11.0&lt;/strong&gt;
 納入最新安全加固；同時修復從選單列狀態項目（NSStatusItem）觸發檢查更新時，更新視窗可能無法自動啟用置頂的問題。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
+</description>
+            <description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Bluetooth HFP/SCO
 音質低下の検知とワンクリック復元：&lt;/strong&gt; 使用中の Bluetooth
@@ -301,7 +865,8 @@ Launch Services
 自動アップデートフレームワークを &lt;strong&gt;2.11.0&lt;/strong&gt;
 へ更新して最新のセキュリティ強化を取り込みました。あわせて、メニューバー項目（NSStatusItem）からアップデートを確認した際に更新ウィンドウが前面にアクティブ化されない場合がある問題も修正しています。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
+</description>
+            <description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;블루투스 HFP/SCO 음질 저하 감지 및 원클릭 복원:&lt;/strong&gt;
 사용 중인 블루투스 출력이 저음질 모노 통화 모드(HFP/SCO, 16 kHz 이하)로
@@ -384,7 +949,8 @@ macOS Launch Services의 단일 인스턴스 해제 지연으로 인해 앱이 �
 아울러 메뉴 막대 상태 항목(NSStatusItem)에서 업데이트를 확인할 때
 업데이트 창이 앞으로 활성화되지 않던 문제도 수정했습니다.&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
+</description>
+            <description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Détection de dégradation audio Bluetooth HFP/SCO et
 récupération en un clic :&lt;/strong&gt; Lorsqu’une sortie Bluetooth active
@@ -489,7 +1055,8 @@ version &lt;strong&gt;2.11.0&lt;/strong&gt;. Corrige également un problème emp
 parfois la fenêtre de mise à jour de passer au premier plan lorsqu’elle
 est ouverte depuis la barre des menus (NSStatusItem).&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
+</description>
+            <description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Erkennung von Bluetooth-HFP/SCO-Qualitätsabfall und
 Ein-Klick-Wiederherstellung:&lt;/strong&gt; Fällt eine aktive
@@ -597,7 +1164,8 @@ ein Problem behoben, bei dem das Update-Fenster beim Prüfen über die
 Menüleiste (NSStatusItem) nicht zuverlässig in den Vordergrund geholt
 wurde.&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
+</description>
+            <description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Rilevamento del degrado audio Bluetooth HFP/SCO e ripristino
 in un clic:&lt;/strong&gt; Quando un’uscita Bluetooth attiva scende nella
@@ -700,7 +1268,8 @@ aggiornando &lt;strong&gt;Sparkle&lt;/strong&gt; alla versione
 di aggiornamento poteva non portarsi in primo piano quando veniva aperta
 dalla barra dei menu (NSStatusItem).&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
+</description>
+            <description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Detección de degradación de audio Bluetooth HFP/SCO y
 recuperación en un clic:&lt;/strong&gt; Cuando una salida Bluetooth activa cae
@@ -802,7 +1371,8 @@ seguridad al actualizar &lt;strong&gt;Sparkle&lt;/strong&gt; a la versión
 ventana de actualización podía no activarse en primer plano al abrirla
 desde la barra de menús (NSStatusItem).&lt;/li&gt;
 &lt;/ul&gt;
-</description></item>
+</description>
+        </item>
         <item>
             <title>2.3.0</title>
             <pubDate>Tue, 15 Dec 2026 10:46:21 +0800</pubDate>
@@ -1536,521 +2106,6 @@ sistema activa (ocultándola cuando está inactiva y sin insignias de
 efectos no aplicables) y cede su sesión AirPlay sin conflictos.&lt;/li&gt;
 &lt;li&gt;Se corrigió un cierre inesperado en la demostración de presets del
 asistente de bienvenida.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-        </item>
-        <item>
-            <title>2.2.0</title>
-            <pubDate>Mon, 07 Dec 2026 00:32:26 +0800</pubDate>
-            <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.2.0</link>
-            <sparkle:version>42</sparkle:version>
-            <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description>&lt;h2 id="added"&gt;Added&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;MIDI controller support:&lt;/strong&gt; Control Tutti with
-physical faders, knobs, and buttons using 12 built-in controller
-templates or custom &lt;strong&gt;MIDI Learn&lt;/strong&gt; mappings. Target the
-&lt;strong&gt;Focus App&lt;/strong&gt; to follow whichever app is in front, and use
-&lt;strong&gt;Pickup&lt;/strong&gt; mode so faders wait to catch up to the current
-level before taking over. Tutti receives MIDI one-way via CoreMIDI with
-native on-screen feedback and does not send state back to hardware.
-(thanks Яков Тясто)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Stream Deck plugin:&lt;/strong&gt; Pair directly with Tutti as a
-local controller on the same Mac. Use keys for volume, display
-brightness, and Presets, or fine-tune levels with Stream Deck+ dials.
-The plugin is currently under review on Elgato Marketplace and will be
-available once published. (thanks Francis Arcas)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Free App Route and a new Pro app effects chain:&lt;/strong&gt;
-Pick the output device for each app for free. The old inline App EQ now
-lives inside a per-app Tutti Pro effects chain—expand any app in the
-menu bar to add and manage an equalizer, left/right balance, and Apple
-or third-party Audio Units, and edit them in their Sound Processing
-window. Any existing customized EQ settings migrate automatically;
-without Pro, migrated EQ stays disabled with its settings preserved, and
-you can remove it anytime without upgrading.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="changed"&gt;Changed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Unified menu bar effect controls:&lt;/strong&gt; Expanded app and
-output rows now share the same effect control layout and
-interactions.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Search in Settings and a reorganized Controllers
-page:&lt;/strong&gt; Press &lt;strong&gt;⌘F&lt;/strong&gt; to jump straight to any
-setting. The updated &lt;strong&gt;Controllers&lt;/strong&gt; page brings iPhone
-Remote, Stream Deck, MIDI, and CLI &amp;amp; MCP together in one place.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="fixed"&gt;Fixed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Fixed a brief playback pause when an app using the default audio
-route, such as Terminal, opened or closed while an Audio Unit was active
-on an output. (thanks 安竹)&lt;/li&gt;
-&lt;li&gt;Improved recovery after output effects or the shared Audio Unit host
-encounter an error, and made audio host shutdown more reliable.&lt;/li&gt;
-&lt;li&gt;Removed a stale retry prompt that could linger after deleting the
-last output effect.&lt;/li&gt;
-&lt;li&gt;CLI &amp;amp; MCP diagnostics now check macOS privacy permission status
-without prompting for access, and external controllers now share unified
-command handling.&lt;/li&gt;
-&lt;li&gt;Fixed Apple Shortcuts mute commands for output groups with a mix of
-muted and unmuted outputs, so repeating a mute command keeps the whole
-group muted.&lt;/li&gt;
-&lt;li&gt;The Raycast extension now notifies you when a command cannot be sent
-to Tutti.&lt;/li&gt;
-&lt;li&gt;Improved macOS privacy permission tracking and guidance for
-restoring access.&lt;/li&gt;
-&lt;li&gt;Fixed Input Mix test signal levels and made level meter updates more
-efficient.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.2.0/Tutti-2.2.0.zip" length="14254926" type="application/octet-stream" sparkle:edSignature="mm4w1TiPyk48gJATYQ7A6HVlHkppQPSfpK9LRK8I4bYLWDByoIXxJwWb4RsLflzuU9uQSrND0XkvKeMemDKXCA==" />
-            <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;MIDI 控制器支持&lt;/strong&gt;：用实体推子、旋钮和按钮直接控制
-Tutti。内置 12 款常见控制器模板，也支持通过 &lt;strong&gt;MIDI Learn&lt;/strong&gt;
-自由绑定。选择「当前前台应用」可自动跟随正在使用的
-App；开启「追平后接管」会等推子推到当前音量后再接管，避免音量突然跳变。基于
-CoreMIDI
-单向接收信号，调节时显示原生屏幕提示，不向硬件回传状态。（感谢用户 Яков
-Тясто）&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Stream Deck 插件&lt;/strong&gt;：作为本机控制器直接与同一台 Mac
-上的 Tutti 配对。按键可调节音量、显示器亮度和切换预设，Stream Deck+
-旋钮支持精细微调。插件目前正在 Elgato Marketplace
-审核，上架后可使用。（感谢用户 Francis Arcas）&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;应用路由免费开放，应用效果链归入
-Pro&lt;/strong&gt;：现在可以免费为每个应用指定输出设备。原本在应用行内调节的均衡器，现已升级为
-Tutti Pro
-的应用效果链——在菜单栏展开任意应用即可直接添加和管理均衡器、左右声道平衡，以及
-Apple 和第三方 Audio
-Unit，并可在对应的「声音处理」窗口中编辑。之前调过的均衡器设置会自动迁移；未开通
-Pro 时保持停用并保留原有参数，也可以随时移除。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="变更"&gt;变更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;统一菜单栏效果控件&lt;/strong&gt;：应用行与输出设备行展开后现已采用一致的效果控件布局与交互。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;设置搜索与全新「控制器」页面&lt;/strong&gt;：在设置中按
-&lt;strong&gt;⌘F&lt;/strong&gt; 即可快速定位选项；重组后的「控制器」页面将 iPhone
-遥控、Stream Deck、MIDI 以及 CLI &amp;amp; MCP 集中到一处管理。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修复"&gt;修复&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;修复输出设备启用 Audio Unit
-时，打开或关闭终端等使用默认音频路由的应用会导致播放短暂停顿的问题。（感谢用户安竹）&lt;/li&gt;
-&lt;li&gt;提升输出效果或共享 Audio Unit
-宿主异常后的恢复能力，并让音频宿主的退出关闭更稳定。&lt;/li&gt;
-&lt;li&gt;移除最后一个输出效果后，不再残留重试提示。&lt;/li&gt;
-&lt;li&gt;CLI 与 MCP
-诊断现在可在不弹出系统授权请求的情况下检查隐私权限状态；各外部控制入口现已共享统一的命令处理流程。&lt;/li&gt;
-&lt;li&gt;修复输出组中部分设备已静音、部分未静音时的 Apple
-快捷指令静音行为，重复执行静音命令现会保持整组静音。&lt;/li&gt;
-&lt;li&gt;Raycast 扩展在无法将命令发送到 Tutti 时，现在会明确提示。&lt;/li&gt;
-&lt;li&gt;改进 macOS 隐私权限的状态跟踪与重新授权指引。&lt;/li&gt;
-&lt;li&gt;修复输入混音（Input
-Mix）测试信号电平偏移，并提升电平表刷新效率。&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;MIDI 控制器支援&lt;/strong&gt;：用實體推桿、旋鈕和按鈕直接控制
-Tutti。內建 12 款常見控制器範本，也支援透過 &lt;strong&gt;MIDI Learn&lt;/strong&gt;
-自由對應。選擇「目前前景應用程式」可自動跟隨使用中的
-App；開啟「追平後接管」會等推桿推到目前音量後才接管，避免音量突然跳動。透過
-CoreMIDI
-單向接收訊號，調整時顯示原生螢幕提示，不會將狀態回傳至硬體。（感謝使用者
-Яков Тясто）&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Stream Deck 外掛&lt;/strong&gt;：作為本機控制器，直接與同一部 Mac
-上的 Tutti 配對。按鍵可調整音量、螢幕亮度和切換預設，Stream Deck+
-旋鈕支援精細微調。外掛目前正在 Elgato Marketplace
-審核，上架後即可使用。（感謝使用者 Francis Arcas）&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;應用程式路由免費開放，App 效果鏈納入
-Pro&lt;/strong&gt;：現在可以免費為每個 App 指定輸出裝置。原本在 App
-列中調整的等化器，現已升級為 Tutti Pro 的 App 效果鏈——在選單列展開任意
-App 即可直接新增與管理等化器、左右聲道平衡，以及 Apple 和第三方 Audio
-Unit，並可在對應的「聲音處理」視窗中編輯。先前調整過的等化器設定會自動移轉；未開通
-Pro 時保持停用並保留原有參數，也能隨時移除。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="變更"&gt;變更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;統一選單列效果控制項&lt;/strong&gt;：App
-列與輸出裝置列展開後現已採用一致的效果控制項版面與互動方式。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;設定搜尋與全新「控制器」頁面&lt;/strong&gt;：在設定中按
-&lt;strong&gt;⌘F&lt;/strong&gt; 即可快速找到選項；重新整理的「控制器」頁面將 iPhone
-遙控、Stream Deck、MIDI 與 CLI &amp;amp; MCP 集中到同一處管理。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修復"&gt;修復&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;修正輸出裝置啟用 Audio Unit
-時，開啟或關閉「終端機」等使用預設音訊路由的 App
-會造成播放短暫中斷的問題。（感謝使用者安竹）&lt;/li&gt;
-&lt;li&gt;提升輸出效果或共用 Audio Unit
-主程式異常後的復原能力，並讓音訊主程式的關閉更穩定。&lt;/li&gt;
-&lt;li&gt;移除最後一個輸出效果後，不再殘留重試提示。&lt;/li&gt;
-&lt;li&gt;CLI 與 MCP
-診斷現在可在不跳出系統授權要求的情況下檢查隱私權限狀態；各外部控制入口現已共用統一的指令處理流程。&lt;/li&gt;
-&lt;li&gt;修正輸出組中部分裝置已靜音、部分未靜音時的 Apple
-捷徑靜音行為，重複執行靜音指令現會維持整組靜音。&lt;/li&gt;
-&lt;li&gt;Raycast 擴充功能在無法將指令傳送到 Tutti 時，現在會明確提示。&lt;/li&gt;
-&lt;li&gt;改善 macOS 隱私權限的狀態追蹤與重新授權指引。&lt;/li&gt;
-&lt;li&gt;修正輸入混音（Input
-Mix）測試訊號電平偏差，並提升電平表更新效率。&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;MIDI コントローラ対応：&lt;/strong&gt;
-物理フェーダー、ノブ、ボタンで Tutti を操作できます。内蔵の 12
-種類のコントローラテンプレートに加え、&lt;strong&gt;MIDI Learn&lt;/strong&gt;
-での自由な割り当てにも対応。「最前面のアプリ」を対象にすればアクティブなアプリを自動で追従し、「ピックアップ」モードではフェーダーが現在の音量に追いつくまで反映を待って急な音量変化を防ぎます。CoreMIDI
-による一方向受信とネイティブの画面表示フィードバックに対応し、機器側への状態送信は行いません。（Яков
-Тясто さんに感謝）&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Stream Deck プラグイン：&lt;/strong&gt; 同じ Mac 上の Tutti
-とローカルコントローラとして直接ペアリングできます。キーで音量やディスプレイ輝度の調整・プリセット切替ができ、Stream
-Deck+ のダイヤルで細かな微調整も可能です。現在 Elgato Marketplace
-で審査中で、公開後に利用できます。（Francis Arcas さんに感謝）&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;アプリごとの出力先指定を無料化、Pro
-にアプリ用エフェクトチェーンを追加：&lt;/strong&gt;
-アプリごとに再生先の出力デバイスを無料で選べるようになりました。従来の行内イコライザは
-Tutti Pro
-のアプリ用エフェクトチェーンへ統合され、メニューバーで任意のアプリを展開してイコライザ、左右バランス、Apple
-製・サードパーティ製 Audio Unit
-を追加・管理し、対応する「サウンド処理」ウインドウで編集できます。調整済みの既存
-EQ 設定は自動で移行され、Pro
-未利用時は無効のまま設定を保持します（アップグレードせずに削除も可能）。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="変更"&gt;変更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;メニューバーのエフェクト操作を統一：&lt;/strong&gt;
-アプリ行と出力行を展開した際のエフェクト操作レイアウトと操作感を統一しました。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;設定内検索と刷新した「コントローラ」ページ：&lt;/strong&gt;
-設定画面で &lt;strong&gt;⌘F&lt;/strong&gt;
-を押して目的の項目をすぐ探せます。再構成された「コントローラ」ページに、iPhone
-リモート、Stream Deck、MIDI、CLI &amp;amp; MCP をまとめました。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修正"&gt;修正&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;出力で Audio Unit
-が動作しているときに、ターミナルなどデフォルトのオーディオ経路を使うアプリを開閉すると再生が一瞬途切れる問題を修正しました。（安竹
-さんに感謝）&lt;/li&gt;
-&lt;li&gt;出力エフェクトや共有 Audio Unit
-ホストでエラーが起きた後の復旧を改善し、オーディオホストの終了処理をより安定させました。&lt;/li&gt;
-&lt;li&gt;最後の出力エフェクトを削除した後も再試行の案内が残る問題を修正しました。&lt;/li&gt;
-&lt;li&gt;CLI &amp;amp; MCP の診断が、アクセス許可を求めずに macOS
-のプライバシー権限状態を確認できるようになりました。外部コントローラのコマンド処理も統一しています。&lt;/li&gt;
-&lt;li&gt;ミュート中の出力とそうでない出力が混在するグループでも、Apple
-ショートカットのミュートを繰り返した際にグループ全体のミュートが維持されるよう修正しました。&lt;/li&gt;
-&lt;li&gt;Raycast 拡張機能で Tutti
-にコマンドを送信できなかった場合に、明確に通知するようにしました。&lt;/li&gt;
-&lt;li&gt;macOS
-のプライバシー権限状態の追跡と、アクセス復旧の案内を改善しました。&lt;/li&gt;
-&lt;li&gt;入力ミックスのテスト信号レベルを修正し、レベルメーターの更新効率を高めました。&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;MIDI 컨트롤러 지원:&lt;/strong&gt; 물리 페이더, 노브, 버튼으로
-Tutti를 바로 제어하세요. 기본 제공 12종 컨트롤러 템플릿 또는
-&lt;strong&gt;MIDI Learn&lt;/strong&gt;으로 원하는 동작을 매핑할 수 있습니다. ‘현재
-포커스된 앱’을 지정하면 맨 앞 앱을 자동으로 따라가고, ‘픽업’ 모드는
-페이더가 현재 음량에 맞춰질 때까지 기다려 음량이 갑자기 튀는 것을 막아
-줍니다. CoreMIDI 단방향 수신과 네이티브 화면 피드백을 지원하며
-하드웨어로 상태를 보내지는 않습니다. (Яков Тясто 님께 감사드립니다)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Stream Deck 플러그인:&lt;/strong&gt; 같은 Mac의 Tutti와 로컬
-컨트롤러로 바로 페어링됩니다. 키로 음량, 디스플레이 밝기, 프리셋을
-조작하고 Stream Deck+ 다이얼로 세밀하게 조절할 수 있습니다. 플러그인은
-현재 Elgato Marketplace에서 심사 중이며 출시 후 바로 사용할 수 있습니다.
-(Francis Arcas 님께 감사드립니다)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;무료 앱 라우팅과 새로운 Pro 앱 효과 체인:&lt;/strong&gt; 이제
-앱마다 재생할 출력 기기를 무료로 지정할 수 있습니다. 기존 앱 행의
-이퀄라이저는 Tutti Pro의 앱별 효과 체인으로 확장되어 메뉴 막대에서
-원하는 앱을 펼쳐 이퀄라이저, 좌우 밸런스, Apple 및 타사 Audio Unit을
-직접 추가·관리하고 ‘사운드 처리’ 윈도우에서 편집할 수 있습니다. 조정해
-둔 기존 EQ 설정은 자동으로 이전되며, Pro 미사용 시 꺼진 상태로 설정이
-보존되고 업그레이드 없이 언제든 삭제할 수 있습니다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="변경-사항"&gt;변경 사항&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;메뉴 막대 효과 컨트롤 통일:&lt;/strong&gt; 앱과 출력 행을 펼쳤을
-때 동일한 효과 컨트롤 레이아웃과 조작 방식을 사용하도록
-통일했습니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;설정 검색과 새로 정리된 ‘컨트롤러’ 페이지:&lt;/strong&gt; 설정에서
-&lt;strong&gt;⌘F&lt;/strong&gt;를 눌러 원하는 항목을 빠르게 찾으세요. 재구성된
-‘컨트롤러’ 페이지에 iPhone 리모트, Stream Deck, MIDI, CLI &amp;amp; MCP를
-한곳으로 모았습니다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="수정-사항"&gt;수정 사항&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;출력에서 Audio Unit을 사용하는 동안 터미널처럼 기본 오디오 경로를
-쓰는 앱을 열거나 닫을 때 재생이 잠깐 끊기던 문제를 수정했습니다. (安竹
-님께 감사드립니다)&lt;/li&gt;
-&lt;li&gt;출력 효과 또는 공유 Audio Unit 호스트 오류 발생 후 복구 동작을
-개선하고 오디오 호스트 종료를 더 안정화했습니다.&lt;/li&gt;
-&lt;li&gt;마지막 출력 효과를 삭제한 뒤에도 재시도 안내가 남던 문제를
-수정했습니다.&lt;/li&gt;
-&lt;li&gt;CLI 및 MCP 진단이 접근 권한을 요청하지 않고도 macOS 개인정보 보호
-권한 상태를 확인할 수 있으며, 외부 컨트롤러의 명령 처리도 하나로
-통일했습니다.&lt;/li&gt;
-&lt;li&gt;음소거된 출력과 활성 출력이 섞인 그룹에서 Apple 단축어 음소거 명령을
-반복해도 그룹 전체의 음소거가 유지되도록 수정했습니다.&lt;/li&gt;
-&lt;li&gt;Raycast 확장 프로그램이 Tutti로 명령을 보내지 못했을 때 이제 명확히
-알려 줍니다.&lt;/li&gt;
-&lt;li&gt;macOS 개인정보 보호 권한 상태 추적과 접근 복구 안내를
-개선했습니다.&lt;/li&gt;
-&lt;li&gt;입력 믹스(Input Mix) 테스트 신호 레벨을 바로잡고 레벨 미터 갱신
-효율을 높였습니다.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Prise en charge des contrôleurs MIDI :&lt;/strong&gt; Pilotez
-Tutti avec vos faders, potentiomètres et boutons grâce à 12 modèles de
-contrôleurs intégrés ou vos propres associations via &lt;strong&gt;MIDI
-Learn&lt;/strong&gt;. La cible &lt;strong&gt;App au premier plan&lt;/strong&gt; suit l’app
-active, et le mode &lt;strong&gt;Rattrapage&lt;/strong&gt; attend que votre fader
-rejoigne le niveau actuel avant de prendre la main. Tutti reçoit les
-signaux MIDI de manière unidirectionnelle via CoreMIDI avec un retour
-natif à l’écran, sans renvoyer d’état au matériel. (merci à Яков
-Тясто)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Plugin Stream Deck :&lt;/strong&gt; Associez-le directement à
-Tutti comme contrôleur local sur le même Mac. Réglez le volume, la
-luminosité de l’écran et les préréglages avec les touches, ou affinez
-les niveaux avec les molettes du Stream Deck+. Le plugin est en cours de
-validation sur Elgato Marketplace et sera disponible dès sa publication.
-(merci à Francis Arcas)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Routage par app gratuit et nouvelle chaîne d’effets Pro
-:&lt;/strong&gt; Choisissez gratuitement la sortie audio de chaque app.
-L’ancien égaliseur intégré à la ligne de l’app rejoint une chaîne
-d’effets dédiée à chaque app dans Tutti Pro : dépliez n’importe quelle
-app dans la barre des menus pour ajouter et gérer un égaliseur, la
-balance gauche/droite ainsi que des Audio Units Apple ou tierces, et les
-modifier dans leur fenêtre &lt;strong&gt;Traitement du son&lt;/strong&gt;. Vos
-réglages d’égalisation personnalisés sont transférés automatiquement ;
-sans Pro, l’égaliseur transféré reste désactivé tout en conservant ses
-réglages, et vous pouvez le supprimer à tout moment sans passer à
-Pro.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="modifications"&gt;Modifications&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Commandes d’effets unifiées dans la barre des menus
-:&lt;/strong&gt; Les lignes des apps et des sorties partagent désormais la
-même disposition et les mêmes interactions une fois dépliées.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Recherche dans les réglages et page Contrôleurs repensée
-:&lt;/strong&gt; Appuyez sur &lt;strong&gt;⌘F&lt;/strong&gt; pour accéder directement à un
-réglage. La nouvelle page &lt;strong&gt;Contrôleurs&lt;/strong&gt; regroupe la
-télécommande iPhone, Stream Deck, MIDI et CLI &amp;amp; MCP au même
-endroit.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="corrections"&gt;Corrections&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Correction d’une brève interruption de lecture à l’ouverture ou à la
-fermeture d’une app utilisant le routage audio par défaut, comme
-Terminal, lorsqu’une Audio Unit était active sur une sortie. (merci à
-安竹)&lt;/li&gt;
-&lt;li&gt;Amélioration de la reprise après une erreur des effets de sortie ou
-de l’hôte Audio Unit partagé, avec un arrêt plus fiable de l’hôte
-audio.&lt;/li&gt;
-&lt;li&gt;Suppression d’une invite de nouvelle tentative qui pouvait rester
-affichée après le retrait du dernier effet de sortie.&lt;/li&gt;
-&lt;li&gt;Les diagnostics CLI &amp;amp; MCP vérifient désormais l’état des
-autorisations de confidentialité macOS sans demander l’accès, et les
-contrôleurs externes partagent le même traitement des commandes.&lt;/li&gt;
-&lt;li&gt;Correction des commandes de mise en sourdine via Raccourcis d’Apple
-pour les groupes mêlant sorties coupées et actives : répéter la commande
-laisse désormais tout le groupe en sourdine.&lt;/li&gt;
-&lt;li&gt;L’extension Raycast vous prévient désormais lorsqu’une commande ne
-peut pas être envoyée à Tutti.&lt;/li&gt;
-&lt;li&gt;Amélioration du suivi des autorisations de confidentialité macOS et
-des conseils pour rétablir l’accès.&lt;/li&gt;
-&lt;li&gt;Correction des niveaux du signal de test du mixage d’entrée et mise
-à jour plus efficace des indicateurs de niveau.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;MIDI-Controller-Unterstützung:&lt;/strong&gt; Steuere Tutti direkt
-mit Fadern, Drehreglern und Tasten – über 12 integrierte
-Controller-Vorlagen oder eigene &lt;strong&gt;MIDI Learn&lt;/strong&gt;-Zuordnungen.
-Das Ziel &lt;strong&gt;App im Vordergrund&lt;/strong&gt; folgt automatisch der
-aktiven App, und der Modus &lt;strong&gt;Abholen&lt;/strong&gt; wartet, bis der
-Fader den aktuellen Pegel erreicht, bevor er übernimmt. Tutti empfängt
-MIDI einseitig über CoreMIDI mit nativem On-Screen-Feedback und sendet
-keinen Status an die Hardware zurück. (Danke an Яков Тясто)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Stream Deck-Plugin:&lt;/strong&gt; Kopple das Plugin direkt als
-lokalen Controller mit Tutti auf demselben Mac. Nutze Tasten für
-Lautstärke, Bildschirmhelligkeit und Presets oder die Drehregler des
-Stream Deck+ für Feinanpassungen. Das Plugin wird derzeit im Elgato
-Marketplace geprüft und ist nach der Veröffentlichung verfügbar. (Danke
-an Francis Arcas)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Kostenloses App-Routing und neue Pro-Effektkette für
-Apps:&lt;/strong&gt; Wähle für jede App kostenlos die Audioausgabe. Der
-frühere Inline-EQ lebt jetzt in einer eigenen App-Effektkette in Tutti
-Pro – klappe eine beliebige App in der Menüleiste auf, um Equalizer,
-Links-/Rechts-Balance sowie Apple- und Drittanbieter-Audio Units
-hinzuzufügen, zu verwalten und im zugehörigen Fenster
-&lt;strong&gt;Klangverarbeitung&lt;/strong&gt; zu bearbeiten. Bereits angepasste
-EQ-Einstellungen werden automatisch übernommen; ohne Pro bleibt der
-übernommene EQ deaktiviert, behält seine Werte und lässt sich jederzeit
-ohne Upgrade entfernen.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="geändert"&gt;Geändert&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Einheitliche Effektsteuerung in der Menüleiste:&lt;/strong&gt;
-Aufgeklappte App- und Ausgabezeilen teilen sich jetzt dasselbe Layout
-und dieselbe Bedienung für Effektregler.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Suche in den Einstellungen und neu geordnete
-Controller-Seite:&lt;/strong&gt; Drücke &lt;strong&gt;⌘F&lt;/strong&gt;, um direkt zu
-einer Einstellung zu springen. Die überarbeitete Seite
-&lt;strong&gt;Controller&lt;/strong&gt; bündelt iPhone-Fernbedienung, Stream Deck,
-MIDI sowie CLI &amp;amp; MCP an einem Ort.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="behoben"&gt;Behoben&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Eine kurze Wiedergabeunterbrechung wurde behoben, die auftreten
-konnte, wenn eine App mit Standard-Audioausgabe wie Terminal geöffnet
-oder geschlossen wurde, während auf einer Ausgabe eine Audio Unit aktiv
-war. (Danke an 安竹)&lt;/li&gt;
-&lt;li&gt;Verbesserte Wiederherstellung nach Fehlern in Ausgabe-Effekten oder
-dem gemeinsamen Audio-Unit-Host sowie zuverlässigeres Beenden des
-Audio-Hosts.&lt;/li&gt;
-&lt;li&gt;Ein veralteter Hinweis zum erneuten Versuch bleibt nach dem
-Entfernen des letzten Ausgabe-Effekts nicht mehr stehen.&lt;/li&gt;
-&lt;li&gt;CLI- &amp;amp; MCP-Diagnosen prüfen den Status der
-macOS-Datenschutzberechtigungen jetzt ohne Zugriffsanfrage, und externe
-Controller nutzen eine einheitliche Befehlsverarbeitung.&lt;/li&gt;
-&lt;li&gt;Korrigierte Stummschalt-Kurzbefehle in Apple Kurzbefehle für
-Ausgabegruppen mit gemischtem Stumm-Status: Ein wiederholter Befehl hält
-nun die gesamte Gruppe stumm.&lt;/li&gt;
-&lt;li&gt;Die Raycast-Erweiterung weist dich jetzt darauf hin, wenn ein Befehl
-nicht an Tutti gesendet werden kann.&lt;/li&gt;
-&lt;li&gt;Verbesserte Erkennung von macOS-Datenschutzberechtigungen und
-klarere Hinweise zur Wiederherstellung des Zugriffs.&lt;/li&gt;
-&lt;li&gt;Pegel der Eingangsmix-Testsignale korrigiert und die Aktualisierung
-der Pegelanzeigen effizienter gemacht.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Supporto controller MIDI:&lt;/strong&gt; Controlla Tutti con
-fader, manopole e pulsanti fisici usando 12 modelli di controller
-integrati o mappature personalizzate con &lt;strong&gt;MIDI Learn&lt;/strong&gt;. La
-destinazione &lt;strong&gt;App in primo piano&lt;/strong&gt; segue l’app attiva e la
-modalità &lt;strong&gt;Aggancio&lt;/strong&gt; attende che il fader raggiunga il
-livello attuale prima di subentrare. Tutti riceve MIDI in modo
-unidirezionale tramite CoreMIDI con feedback nativo su schermo, senza
-inviare stati all’hardware. (grazie a Яков Тясто)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Plugin Stream Deck:&lt;/strong&gt; Abbinalo direttamente a Tutti
-come controller locale sullo stesso Mac. Usa i tasti per volume,
-luminosità dello schermo e preset, oppure regola i livelli con
-precisione tramite le manopole di Stream Deck+. Il plugin è attualmente
-in fase di revisione su Elgato Marketplace e sarà disponibile una volta
-pubblicato. (grazie a Francis Arcas)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Routing per app gratuito e nuova catena di effetti
-Pro:&lt;/strong&gt; Scegli gratuitamente il dispositivo di uscita per ogni
-app. Il vecchio equalizzatore integrato nella riga dell’app entra ora
-nella catena di effetti per app di Tutti Pro: espandi qualsiasi app
-nella barra dei menu per aggiungere e gestire equalizzatore,
-bilanciamento sinistra/destra e Audio Unit Apple o di terze parti,
-modificandoli nella relativa finestra &lt;strong&gt;Elaborazione del
-suono&lt;/strong&gt;. Le impostazioni EQ personalizzate vengono trasferite
-automaticamente; senza Pro l’EQ trasferito resta disattivato con i suoi
-parametri intatti e può essere rimosso in qualsiasi momento senza
-aggiornare.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="modifiche"&gt;Modifiche&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Controlli effetti uniformi nella barra dei menu:&lt;/strong&gt; Le
-righe espanse di app e uscite condividono ora lo stesso layout e le
-stesse interazioni per i controlli degli effetti.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Ricerca nelle impostazioni e pagina Controller
-riorganizzata:&lt;/strong&gt; Premi &lt;strong&gt;⌘F&lt;/strong&gt; per andare subito a
-qualsiasi impostazione. La pagina &lt;strong&gt;Controller&lt;/strong&gt; aggiornata
-riunisce Telecomando iPhone, Stream Deck, MIDI e CLI &amp;amp; MCP in un
-unico posto.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="correzioni"&gt;Correzioni&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Risolta una breve pausa nella riproduzione all’apertura o alla
-chiusura di un’app che usa il routing audio predefinito, come Terminale,
-mentre un’Audio Unit era attiva su un’uscita. (grazie a 安竹)&lt;/li&gt;
-&lt;li&gt;Migliorato il ripristino dopo un errore degli effetti di uscita o
-dell’host Audio Unit condiviso, rendendo più affidabile la chiusura
-dell’host audio.&lt;/li&gt;
-&lt;li&gt;Rimosso l’avviso di nuovo tentativo che poteva rimanere visibile
-dopo aver eliminato l’ultimo effetto di uscita.&lt;/li&gt;
-&lt;li&gt;La diagnostica CLI &amp;amp; MCP ora verifica lo stato delle
-autorizzazioni di privacy di macOS senza richiedere l’accesso, e i
-controller esterni condividono una gestione comandi unificata.&lt;/li&gt;
-&lt;li&gt;Risolto il comando di silenziamento di Comandi Rapidi di Apple per i
-gruppi con uscite sia silenziate sia attive: ripetere il comando
-mantiene ora silenziato l’intero gruppo.&lt;/li&gt;
-&lt;li&gt;L’estensione Raycast ora ti avvisa quando non riesce a inviare un
-comando a Tutti.&lt;/li&gt;
-&lt;li&gt;Migliorati il rilevamento delle autorizzazioni di privacy di macOS e
-le indicazioni per ripristinare l’accesso.&lt;/li&gt;
-&lt;li&gt;Corretti i livelli dei segnali di prova del mix di ingresso e reso
-più efficiente l’aggiornamento degli indicatori di livello.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Compatibilidad con controladores MIDI:&lt;/strong&gt; Controla
-Tutti con deslizadores, mandos y botones físicos mediante 12 plantillas
-de controlador integradas o asignaciones personalizadas con &lt;strong&gt;MIDI
-Learn&lt;/strong&gt;. El destino &lt;strong&gt;App en primer plano&lt;/strong&gt; sigue a
-la app activa, y el modo &lt;strong&gt;Captura&lt;/strong&gt; espera a que el
-deslizador alcance el nivel actual antes de tomar el control. Tutti
-recibe MIDI de forma unidireccional por CoreMIDI con aviso nativo en
-pantalla y no envía estado de vuelta al hardware. (gracias a Яков
-Тясто)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Plugin de Stream Deck:&lt;/strong&gt; Vincúlalo directamente con
-Tutti como controlador local en el mismo Mac. Usa las teclas para
-controlar volumen, brillo de pantalla y presets, o ajusta los niveles
-con precisión desde los diales de Stream Deck+. El plugin está
-actualmente en revisión en Elgato Marketplace y estará disponible en
-cuanto se publique. (gracias a Francis Arcas)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Enrutamiento por app gratis y nueva cadena de efectos
-Pro:&lt;/strong&gt; Elige gratis el dispositivo de salida para cada app. El
-antiguo ecualizador integrado en la fila de la app pasa ahora a formar
-parte de la cadena de efectos por app de Tutti Pro: despliega cualquier
-app en la barra de menús para añadir y gestionar ecualizador, balance
-izquierda/derecha y Audio Units de Apple o de terceros, y edítalos en su
-ventana &lt;strong&gt;Procesamiento de sonido&lt;/strong&gt;. Los ajustes de
-ecualización personalizados se migran automáticamente; sin Pro, el
-ecualizador migrado permanece desactivado conservando sus parámetros y
-puedes quitarlo en cualquier momento sin actualizar.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="cambios"&gt;Cambios&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Controles de efectos unificados en la barra de
-menús:&lt;/strong&gt; Las filas desplegadas de apps y salidas ahora comparten
-el mismo diseño e interacción para los controles de efectos.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Búsqueda en los ajustes y página Controladores
-reorganizada:&lt;/strong&gt; Pulsa &lt;strong&gt;⌘F&lt;/strong&gt; para ir directamente a
-cualquier ajuste. La página &lt;strong&gt;Controladores&lt;/strong&gt; renovada
-reúne el control remoto de iPhone, Stream Deck, MIDI y CLI &amp;amp; MCP en
-un solo lugar.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="correcciones"&gt;Correcciones&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Se corrigió una breve pausa en la reproducción al abrir o cerrar una
-app con ruta de audio predeterminada, como Terminal, mientras había una
-Audio Unit activa en una salida. (gracias a 安竹)&lt;/li&gt;
-&lt;li&gt;Se mejoró la recuperación tras un error en los efectos de salida o
-en el anfitrión de Audio Units compartido, y se hizo más fiable el
-cierre del anfitrión de audio.&lt;/li&gt;
-&lt;li&gt;Se eliminó un aviso de reintento obsoleto que podía permanecer tras
-borrar el último efecto de salida.&lt;/li&gt;
-&lt;li&gt;Los diagnósticos de CLI &amp;amp; MCP ahora comprueban el estado de los
-permisos de privacidad de macOS sin pedir acceso, y los controladores
-externos comparten un manejo de comandos unificado.&lt;/li&gt;
-&lt;li&gt;Se corrigieron los comandos de silencio de Atajos de Apple en grupos
-con salidas silenciadas y activas: repetir el comando mantiene ahora
-todo el grupo en silencio.&lt;/li&gt;
-&lt;li&gt;La extensión de Raycast ahora te avisa cuando no puede enviar un
-comando a Tutti.&lt;/li&gt;
-&lt;li&gt;Se mejoraron el seguimiento de los permisos de privacidad de macOS y
-la guía para restaurar el acceso.&lt;/li&gt;
-&lt;li&gt;Se corrigieron los niveles de la señal de prueba de la mezcla de
-entrada y se optimizó la actualización de los medidores de nivel.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
         </item>
