@@ -6,6 +6,852 @@
         <description>Tutti release feed</description>
         <language>en</language>
         <item>
+            <title>2.4.0</title>
+            <pubDate>Sat, 26 Dec 2026 09:15:05 +0800</pubDate>
+            <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.4.0</link>
+            <sparkle:version>50</sparkle:version>
+            <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2 id="added"&gt;Added&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Automatic multi-speaker latency alignment:&lt;/strong&gt; Play
+audio across your Mac speakers, Bluetooth speakers, and AirPlay speakers
+together without echoes or double sound. Under &lt;strong&gt;Settings ›
+Control › Output Processing › Latency Calibration&lt;/strong&gt;, run a quick
+test with your Mac, USB, or iPhone microphone to measure the timing
+offset automatically, apply it in one click, and audition the
+before-and-after difference right away. (thanks 安竹)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scene Automations &amp;amp; Temporary Presets:&lt;/strong&gt;
+Automatically switch to headphones and keep the screen awake during
+meetings, pause and mute the moment headphones unplug, prevent sleep
+during AI or background tasks, or mute and turn off your display at
+bedtime. &lt;strong&gt;Settings › Automations&lt;/strong&gt; includes 12
+ready-to-use scenario templates—with battery templates hidden
+automatically on desktop Macs—that you can customize in seconds. You can
+also start a &lt;strong&gt;Temporary Preset&lt;/strong&gt; anytime from any
+&lt;strong&gt;Presets&lt;/strong&gt; row in the menu panel: it reverts automatically
+when time is up, manual tweaks always win, and the menu bar and panel
+header show a live ring or countdown capsule.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Keep Awake:&lt;/strong&gt; Keep your Mac awake while running AI
+tasks, downloading large files, or giving a presentation—no separate
+keep-awake utility needed. Right-click the menu bar icon and open
+&lt;strong&gt;Keep Awake&lt;/strong&gt; to pick a duration or
+&lt;strong&gt;Indefinite&lt;/strong&gt;, choosing between &lt;strong&gt;Keep Display
+Awake&lt;/strong&gt; and &lt;strong&gt;Keep System Awake&lt;/strong&gt; while letting the
+screen turn off. On MacBooks, built-in protection stops automatically
+below 20% battery so you never drain it by mistake, and you can bind a
+quick global shortcut under &lt;strong&gt;Settings › Shortcuts&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Timed Actions:&lt;/strong&gt; Before falling asleep to music,
+taking a break, or stepping away from your desk, right-click the menu
+bar icon and open &lt;strong&gt;Automations › Timed Actions&lt;/strong&gt; to
+schedule &lt;strong&gt;Pause Playback &amp;amp; Mute&lt;/strong&gt;, &lt;strong&gt;Mute All
+Outputs&lt;/strong&gt;, or &lt;strong&gt;Sleep Display&lt;/strong&gt;. When several timers
+run at once, the status capsule highlights whichever finishes soonest
+and lets you cancel each one individually, while any timer that expires
+during sleep is quietly skipped on wake so it never triggers
+unexpectedly.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Display resolution &amp;amp; Disconnect Display in
+Presets:&lt;/strong&gt; Whether you are gaming, editing video, or plugging
+into a desk monitor, &lt;strong&gt;Presets&lt;/strong&gt; can now remember each
+display’s resolution, refresh rate, and &lt;strong&gt;Disconnect
+Display&lt;/strong&gt; state in one click. You can also save partial Presets
+for just displays, a microphone, or a single app without tying them to
+your speakers, and edit &lt;strong&gt;Preset Contents&lt;/strong&gt; anytime without
+interrupting playback.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Local CLI &amp;amp; MCP:&lt;/strong&gt; Use the &lt;code&gt;tutti&lt;/code&gt;
+command-line tool or AI assistants like Claude and Codex to check and
+control your devices and displays, start or stop &lt;strong&gt;Keep
+Awake&lt;/strong&gt; and &lt;strong&gt;Timed Actions&lt;/strong&gt;, and create or manage
+automation rules and &lt;strong&gt;Temporary Presets&lt;/strong&gt;, paired with an
+updated built-in offline Agent Skill.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fine 1 ms Output Delay adjustments:&lt;/strong&gt; &lt;strong&gt;Output
+Delay&lt;/strong&gt; still steps by ±5 ms by default, and holding
+&lt;strong&gt;Option&lt;/strong&gt; lets you nudge in ±1 ms steps to dial out even
+subtle echoes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Protection for finicky external displays:&lt;/strong&gt; If an
+external monitor tends to black out or disconnect when adjusting
+brightness or volume, add it to &lt;strong&gt;Disable Hardware Control
+(DDC)&lt;/strong&gt; under &lt;strong&gt;Settings › Control › Advanced Display
+Settings&lt;/strong&gt; to switch directly to software dimming—remove it
+anytime to restore hardware control (requires macOS 15 or later).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Faulty third-party audio plug-ins won’t take Tutti
+down:&lt;/strong&gt; If an Audio Unit plug-in causes Tutti to quit
+unexpectedly, Tutti automatically disables it on next launch while
+keeping your presets and settings intact, with a &lt;strong&gt;Retry&lt;/strong&gt;
+button whenever you want to try again. If only the plug-in’s custom
+window has trouble, audio keeps playing unaffected and Tutti switches
+smoothly to &lt;strong&gt;Generic Controls&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="changed"&gt;Changed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;All on-screen HUD toggles in one place:&lt;/strong&gt; Every
+floating notice setting now lives under &lt;strong&gt;Settings › Appearance ›
+HUD&lt;/strong&gt;, with a master &lt;strong&gt;Show HUD&lt;/strong&gt; switch and
+separate toggles for &lt;strong&gt;Volume &amp;amp; Brightness&lt;/strong&gt;,
+&lt;strong&gt;Preset Switch&lt;/strong&gt;, &lt;strong&gt;Automations&lt;/strong&gt;, and
+&lt;strong&gt;MIDI Controller&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Clearer right-click menus and Settings polish:&lt;/strong&gt;
+Added intuitive icons across the menu bar right-click menu—where the
+input icon adapts to your active microphone—and panel menus, along with
+more consistent Settings subpage headers and feature prompts.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cleaner Output Processing card:&lt;/strong&gt; &lt;strong&gt;Latency
+Calibration&lt;/strong&gt; and &lt;strong&gt;Prepare Audio Processing&lt;/strong&gt; now
+share one &lt;strong&gt;Output Processing&lt;/strong&gt; card. &lt;strong&gt;Prepare Audio
+Processing&lt;/strong&gt; switches to an add-as-needed list instead of listing
+every output up front, while keeping previously added offline outputs
+easy to remove.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Custom device names synced in System Sound:&lt;/strong&gt; The
+&lt;strong&gt;Sound Effects Output&lt;/strong&gt; picker under &lt;strong&gt;Settings ›
+Control › System Sound&lt;/strong&gt; now shows the custom aliases you set in
+the menu panel, and the offline-device remove icon in &lt;strong&gt;Audio
+Guard&lt;/strong&gt; matches the rest of Settings.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auto-alignment demo in first-time setup:&lt;/strong&gt; The
+multi-speaker playback walkthrough during onboarding now demonstrates
+automatic delay alignment.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="fixed"&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed sluggishness when some external displays stopped responding to
+hardware dimming; Tutti now stops retrying promptly and falls back to
+software dimming automatically.&lt;/li&gt;
+&lt;li&gt;Fixed an issue where reconnecting certain USB audio devices or
+restarting your Mac could cause &lt;strong&gt;Audio Guard&lt;/strong&gt; to lose
+track of output priority and microphone lock.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.4.0/Tutti-2.4.0.zip" length="18445923" type="application/octet-stream" sparkle:edSignature="BLHWuVy4T1EQZna5J365DQO98ujaMcbW9kZ9I15p0vltzKdZVXXgfOa6/mA13u/zQxr4WzaAcvcW/2gt5IoiCQ==" />
+        <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;自动对齐多音箱声音延迟&lt;/strong&gt;：同时用 Mac
+扬声器、蓝牙音箱或 AirPlay 音箱播放时不再有回声重影。在&lt;strong&gt;设置 ›
+控制 › 输出处理 › 延迟校准&lt;/strong&gt;中，用 Mac、USB 或 iPhone
+麦克风测一次就能自动算出各设备的时间差并一键应用，还能直接试听校准前后的区别。（感谢用户安竹）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;场景自动化与临时切换预设&lt;/strong&gt;：开会时自动切耳机并保持亮屏、拔掉耳机立刻静音防外放、跑
+AI
+或后台任务自动防休眠、睡前定时静音并息屏——现在都能自动完成。在&lt;strong&gt;设置
+› 自动化&lt;/strong&gt;中内置 12 个常见场景模板，台式 Mac
+会自动隐藏电池模板，挑一个改改就能用；你也可以在菜单面板的&lt;strong&gt;预设&lt;/strong&gt;行随时发起&lt;strong&gt;临时切换&lt;/strong&gt;，到点自动恢复，手动调整始终优先，菜单栏与面板顶栏会同步以光环或倒计时胶囊展示当前状态。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;保持唤醒&lt;/strong&gt;：跑 AI
+任务、下载文件或演示汇报时，不用再另装防休眠工具。右键菜单栏图标打开&lt;strong&gt;保持唤醒&lt;/strong&gt;，即可按时长或&lt;strong&gt;不限时&lt;/strong&gt;防止
+Mac
+休眠，支持&lt;strong&gt;保持屏幕常亮&lt;/strong&gt;或允许息屏的&lt;strong&gt;仅保持系统运行&lt;/strong&gt;；MacBook
+默认在电量低于 20% 时自动停止，不怕忘记关掉耗干电池，也可在&lt;strong&gt;设置
+› 快捷键&lt;/strong&gt;绑定一键开关。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;定时执行&lt;/strong&gt;：睡前听歌、午休或离开工位前，右键菜单栏&lt;strong&gt;自动化
+›
+定时执行&lt;/strong&gt;，即可设定倒计时自动&lt;strong&gt;暂停播放并静音&lt;/strong&gt;、&lt;strong&gt;静音所有输出&lt;/strong&gt;或&lt;strong&gt;立即息屏&lt;/strong&gt;。多个任务同时运行时，状态胶囊会自动显示最快到期的倒计时，随时可点开逐项取消；若倒计时在休眠期间已经过期，醒来后会自动失效，不会误触发。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;预设支持屏幕分辨率与停用副屏&lt;/strong&gt;：玩游戏、剪片或外接大屏时，&lt;strong&gt;预设&lt;/strong&gt;现可一并记住每台显示器的分辨率与刷新率，以及是否&lt;strong&gt;停用副屏&lt;/strong&gt;，切换场景一步到位。现在也可以只保存显示器、麦克风或单个应用的设置，不必每次都把音箱绑进去；在面板或设置中随时修改&lt;strong&gt;预设内容&lt;/strong&gt;，即时生效且不打断当前播放。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;本地 CLI 与 MCP&lt;/strong&gt;：通过 &lt;code&gt;tutti&lt;/code&gt; 命令行或
+Claude、Codex 等 AI
+助手，即可查看和调节设备与屏幕状态，开启或停止&lt;strong&gt;保持唤醒&lt;/strong&gt;与&lt;strong&gt;定时执行&lt;/strong&gt;，也能创建和管理自动化规则与&lt;strong&gt;临时切换预设&lt;/strong&gt;，并同步更新了内置离线
+Agent Skill。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;更精细的 1 ms
+延迟微调&lt;/strong&gt;：调节&lt;strong&gt;输出延迟&lt;/strong&gt;时默认仍按 ±5 ms
+步进，按住 &lt;strong&gt;Option&lt;/strong&gt; 键可按 ±1 ms
+精细对齐，对微弱回声更敏感的场景也能调准。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;外接显示器黑屏闪断保护&lt;/strong&gt;：如果某台外接显示器调节亮度或音量时容易黑屏或断连，可在&lt;strong&gt;设置
+› 控制 › 显示器高级设置&lt;/strong&gt;中将其加入&lt;strong&gt;停用硬件控制
+(DDC)&lt;/strong&gt;，直接改用软件调暗，移出列表即可随时恢复（需 macOS 15
+及以上）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;第三方音效插件出错不再拖垮 Tutti&lt;/strong&gt;：如果某个 Audio
+Unit 插件导致意外退出，下次打开 Tutti
+会自动先停用该插件并保留你的预设与参数，随时可点&lt;strong&gt;重试&lt;/strong&gt;；若只是插件界面异常，声音效果不受影响，会自动切到&lt;strong&gt;通用参数&lt;/strong&gt;继续调节。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="变更"&gt;变更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;屏幕提示统一管理&lt;/strong&gt;：所有浮窗提示开关现已收拢至&lt;strong&gt;设置
+› 外观 › HUD&lt;/strong&gt;，通过&lt;strong&gt;显示 HUD&lt;/strong&gt;
+总开关即可按&lt;strong&gt;音量与亮度&lt;/strong&gt;、&lt;strong&gt;预设切换&lt;/strong&gt;、&lt;strong&gt;自动化&lt;/strong&gt;和&lt;strong&gt;MIDI
+控制器&lt;/strong&gt;分别决定要显示哪些提示。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;右键菜单与设置页更清晰&lt;/strong&gt;：为菜单栏右键菜单和面板快捷菜单补齐直观图标，其中输入项图标会随当前使用的麦克风自动变化；设置子页面顶栏与功能提示样式也更统一。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;「输出处理」设置更清爽&lt;/strong&gt;：&lt;strong&gt;延迟校准&lt;/strong&gt;与&lt;strong&gt;提前启用音频处理&lt;/strong&gt;现合并在同一张&lt;strong&gt;输出处理&lt;/strong&gt;卡片中；后者改为按需添加，不再把所有输出设备平铺成一长排开关，离线设备也会保留以便随时移除。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;系统声音同步显示自定义名称&lt;/strong&gt;：&lt;strong&gt;设置 › 控制 ›
+系统声音&lt;/strong&gt;中的&lt;strong&gt;声音效果输出&lt;/strong&gt;现会直接显示你在面板中改过的设备别名，找设备更直观；&lt;strong&gt;音频守护&lt;/strong&gt;的离线设备移除图标也已与设置页统一。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;首次引导新增多音箱对齐演示&lt;/strong&gt;：初次打开 Tutti
+时的多设备同播演示，新增了自动对齐多音箱延迟的效果展示。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修复"&gt;修复&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;修复部分外接显示器在硬件调光无响应时反复重试导致操作卡顿的问题，现在会及时停止重试并自动切回软件调暗。&lt;/li&gt;
+&lt;li&gt;修复部分 USB 音频设备重新插拔或重启 Mac
+后系统识别变化，导致&lt;strong&gt;音频守护&lt;/strong&gt;的输出优先级和麦克风锁定失效的问题。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;自動對齊多喇叭聲音延遲&lt;/strong&gt;：同時用 Mac
+揚聲器、藍牙喇叭或 AirPlay 喇叭播放時不再有回音重影。在&lt;strong&gt;設定 ›
+控制 › 輸出處理 › 延遲校準&lt;/strong&gt;中，用 Mac、USB 或 iPhone
+麥克風測一次就能自動算出各裝置的時間差並一鍵套用，還能直接試聽校準前後的差別。（感謝使用者安竹）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;場景自動化與臨時切換預設&lt;/strong&gt;：開會時自動切耳機並保持亮屏、拔掉耳機立刻靜音防外放、跑
+AI
+或背景任務自動防休眠、睡前定時靜音並關閉螢幕——現在都能自動完成。在&lt;strong&gt;設定
+› 自動化&lt;/strong&gt;中內建 12 個常見情境範本，桌上型 Mac
+會自動隱藏電池範本，挑一個改改就能用；你也可以在選單面板的&lt;strong&gt;預設&lt;/strong&gt;列隨時發起&lt;strong&gt;臨時切換&lt;/strong&gt;，到點自動恢復，手動調整始終優先，選單列與面板頂欄會同步以光環或倒數膠囊呈現目前狀態。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;保持喚醒&lt;/strong&gt;：跑 AI
+任務、下載檔案或簡報示範時，不必再另裝防休眠工具。右鍵選單列圖示開啟&lt;strong&gt;保持喚醒&lt;/strong&gt;，即可依時長或&lt;strong&gt;不限時&lt;/strong&gt;防止
+Mac
+休眠，支援&lt;strong&gt;保持螢幕常亮&lt;/strong&gt;或允許關閉螢幕的&lt;strong&gt;僅保持系統運作&lt;/strong&gt;；MacBook
+預設在電量低於 20% 時自動停止，不怕忘記關閉耗盡電池，也可在&lt;strong&gt;設定
+› 快捷鍵&lt;/strong&gt;綁定一鍵開關。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;定時執行&lt;/strong&gt;：睡前聽歌、午休或離開座位前，右鍵選單列&lt;strong&gt;自動化
+›
+定時執行&lt;/strong&gt;，即可設定倒數自動&lt;strong&gt;暫停播放並靜音&lt;/strong&gt;、&lt;strong&gt;將所有輸出靜音&lt;/strong&gt;或&lt;strong&gt;立即關閉螢幕&lt;/strong&gt;。多個任務同時執行時，狀態膠囊會自動顯示最快到期的倒數，隨時可點開逐項取消；若倒數在休眠期間已經過期，喚醒後會自動失效，不會誤觸發。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;預設支援螢幕解析度與停用副螢幕&lt;/strong&gt;：玩遊戲、剪片或外接大螢幕時，&lt;strong&gt;預設&lt;/strong&gt;現可一併記住每台顯示器的解析度與更新率，以及是否&lt;strong&gt;停用副螢幕&lt;/strong&gt;，切換情境一步到位。現在也可以只儲存顯示器、麥克風或單一
+App
+的設定，不必每次都把喇叭綁進去；在面板或設定中隨時修改&lt;strong&gt;預設內容&lt;/strong&gt;，即時生效且不中斷目前播放。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;本機 CLI 與 MCP&lt;/strong&gt;：透過 &lt;code&gt;tutti&lt;/code&gt; 命令列或
+Claude、Codex 等 AI
+助手，即可查看並調整裝置與螢幕狀態，開啟或停止&lt;strong&gt;保持喚醒&lt;/strong&gt;與&lt;strong&gt;定時執行&lt;/strong&gt;，也能建立與管理自動化規則及&lt;strong&gt;臨時切換預設&lt;/strong&gt;，並同步更新了內建離線
+Agent Skill。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;更精細的 1 ms
+延遲微調&lt;/strong&gt;：調整&lt;strong&gt;輸出延遲&lt;/strong&gt;時預設仍為 ±5 ms
+步進，按住 &lt;strong&gt;Option&lt;/strong&gt; 鍵可按 ±1 ms
+精細對齊，對輕微回音特別敏感的情境也能調準。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;外接顯示器黑畫面與斷線保護&lt;/strong&gt;：若某台外接顯示器調整亮度或音量時容易黑畫面或中斷連線，可在&lt;strong&gt;設定
+› 控制 › 顯示器進階設定&lt;/strong&gt;中將其加入&lt;strong&gt;停用硬體控制
+(DDC)&lt;/strong&gt;，直接改用軟體調暗，移出清單即可隨時恢復（需 macOS 15
+以上）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;第三方音效外掛出錯不再拖垮 Tutti&lt;/strong&gt;：如果某個 Audio
+Unit 外掛導致意外結束，下次開啟 Tutti
+會自動先停用該外掛並保留你的預設與參數，隨時可點&lt;strong&gt;重試&lt;/strong&gt;；若只是外掛視窗異常，聲音效果不受影響，會自動切到&lt;strong&gt;通用參數&lt;/strong&gt;繼續調整。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="變更"&gt;變更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;螢幕提示統一管理&lt;/strong&gt;：所有浮窗提示開關現已收攏至&lt;strong&gt;設定
+› 外觀 › HUD&lt;/strong&gt;，透過&lt;strong&gt;顯示 HUD&lt;/strong&gt;
+總開關即可依&lt;strong&gt;音量與亮度&lt;/strong&gt;、&lt;strong&gt;預設切換&lt;/strong&gt;、&lt;strong&gt;自動化&lt;/strong&gt;和&lt;strong&gt;MIDI
+控制器&lt;/strong&gt;分別決定要顯示哪些提示。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;右鍵選單與設定頁更清晰&lt;/strong&gt;：為選單列右鍵選單與面板快捷選單補齊直覺圖示，其中輸入項目圖示會隨目前使用的麥克風自動變化；設定子頁面頂欄與功能提示樣式也更統一。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;「輸出處理」設定更清爽&lt;/strong&gt;：&lt;strong&gt;延遲校準&lt;/strong&gt;與&lt;strong&gt;提前啟用音訊處理&lt;/strong&gt;現整合在同一張&lt;strong&gt;輸出處理&lt;/strong&gt;卡片中；後者改為按需加入，不再將所有輸出裝置平鋪成一長排開關，離線裝置也會保留以便隨時移除。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;系統聲音同步顯示自訂名稱&lt;/strong&gt;：&lt;strong&gt;設定 › 控制 ›
+系統聲音&lt;/strong&gt;中的&lt;strong&gt;聲音效果輸出&lt;/strong&gt;現會直接顯示你在面板中改過的裝置別名，找裝置更直覺；&lt;strong&gt;音訊守護&lt;/strong&gt;的離線裝置移除圖示也已與設定頁一致。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;首次引導新增多喇叭對齊示範&lt;/strong&gt;：初次開啟 Tutti
+時的多裝置同步播放示範，新增了自動對齊多喇叭延遲的效果展示。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修復"&gt;修復&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;修復部分外接顯示器在硬體調光無回應時反覆重試導致操作卡頓的問題，現在會及時停止重試並自動切回軟體調暗。&lt;/li&gt;
+&lt;li&gt;修復部分 USB
+音訊裝置重新插拔或重新開機後系統識別變動，導致&lt;strong&gt;音訊守護&lt;/strong&gt;的輸出優先順序與麥克風鎖定失效的問題。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;複数スピーカーの音のズレを自動補正&lt;/strong&gt;：Mac
+のスピーカー、Bluetooth スピーカー、AirPlay
+スピーカーを同時に鳴らしても、エコーや音の重なりが気になりません。&lt;strong&gt;設定
+› コントロール › 出力処理 › 遅延キャリブレーション&lt;/strong&gt;で
+Mac・USB・iPhone
+のマイクを使って一度測るだけで時間差を自動算出してワンクリック適用でき、補正前後の聴き比べもその場で行えます。（安竹
+さんに感謝）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;シーンオートメーションと一時プリセット&lt;/strong&gt;：会議が始まったら自動でヘッドフォンに切り替えて画面を点灯したままにする、ヘッドフォンを外したらすぐ消音して音漏れを防ぐ、AI
+やバックグラウンド作業中にスリープさせない、就寝前に決まった時刻で消音して画面をオフにする――こうした手間をすべて自動化できます。&lt;strong&gt;設定
+› オートメーション&lt;/strong&gt;にはすぐ使える 12
+種類のテンプレートがあり、デスクトップ Mac
+ではバッテリー向けテンプレートを自動で非表示にします。パネルの&lt;strong&gt;プリセット&lt;/strong&gt;行からいつでも&lt;strong&gt;一時的に切り替え&lt;/strong&gt;を始められ、時間が来ると自動で元に戻ります。手動での調整は常に優先され、メニューバーとパネル上部バーにはリングやカウントダウンカプセルで状況が表示されます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;スリープ防止&lt;/strong&gt;：AI
+処理や大容量ダウンロード、プレゼン中に、別のスリープ防止アプリを入れる必要はもうありません。メニューバーのアイコンを右クリックして&lt;strong&gt;スリープ防止&lt;/strong&gt;を開けば、時間指定または&lt;strong&gt;無期限&lt;/strong&gt;で
+Mac
+のスリープを防げます。&lt;strong&gt;画面をオンのままにする&lt;/strong&gt;と画面オフを許す&lt;strong&gt;システムのみ起動したままにする&lt;/strong&gt;の両方に対応し、MacBook
+ではバッテリー残量が 20%
+を下回ると自動停止するので消し忘れも安心。&lt;strong&gt;設定 ›
+ショートカット&lt;/strong&gt;からワンキーで切り替えることもできます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;タイマー操作&lt;/strong&gt;：音楽を聴きながら寝るときや、休憩・離席の前に、メニューバーを右クリックして&lt;strong&gt;オートメーション
+›
+タイマー操作&lt;/strong&gt;から&lt;strong&gt;再生を一時停止して消音&lt;/strong&gt;、&lt;strong&gt;すべての出力を消音&lt;/strong&gt;、&lt;strong&gt;画面をオフにする&lt;/strong&gt;をタイマー予約できます。複数同時に動いていても一番早く終わるカウントダウンが優先表示され、クリックして個別にキャンセル可能。スリープ中に期限を過ぎたタイマーは復帰後に自動で破棄されるため、遅れて誤作動することはありません。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;プリセットで解像度やディスプレイ切断も記憶&lt;/strong&gt;：ゲームや動画編集、外部モニター接続に合わせて、&lt;strong&gt;プリセット&lt;/strong&gt;に各画面の解像度やリフレッシュレート、&lt;strong&gt;ディスプレイを切断&lt;/strong&gt;の状態までまとめて保存できるようになりました。スピーカーを紐付けずディスプレイやマイク、単体アプリだけのプリセットも作れ、&lt;strong&gt;プリセットの内容&lt;/strong&gt;は再生を止めずにいつでも編集できます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;ローカル CLI と MCP&lt;/strong&gt;：&lt;code&gt;tutti&lt;/code&gt; コマンドや
+Claude・Codex などの AI
+アシスタントから、デバイスや画面の確認・調整、&lt;strong&gt;スリープ防止&lt;/strong&gt;と&lt;strong&gt;タイマー操作&lt;/strong&gt;の開始・停止に加え、オートメーションルールの作成・管理や&lt;strong&gt;一時プリセット&lt;/strong&gt;の開始も行えます。同梱のオフライン
+Agent Skill も更新しました。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;1 ms
+単位の細かい遅延調整&lt;/strong&gt;：&lt;strong&gt;出力遅延&lt;/strong&gt;は標準では ±5 ms
+ずつ動き、&lt;strong&gt;Option&lt;/strong&gt; キーを押しながらなら ±1 ms
+単位で微調整できるため、わずかなズレもすっきり揃えられます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;不安定な外部ディスプレイを保護&lt;/strong&gt;：明るさや音量の調整でブラックアウトや切断が起きやすい外部ディスプレイは、&lt;strong&gt;設定
+› コントロール ›
+ディスプレイの詳細設定&lt;/strong&gt;の&lt;strong&gt;ハードウェア制御を無効にする（DDC）&lt;/strong&gt;に追加すれば、すぐソフトウェア調光に切り替えられます。リストから外せばいつでも元に戻せます（macOS
+15 以降が必要）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;サードパーティ製プラグインの不具合で Tutti
+が落ち続けない&lt;/strong&gt;：Audio Unit
+プラグインが原因で予期せず終了しても、次回起動時にそのプラグインだけを自動で無効化し、プリセットや設定はそのまま守ります。いつでも&lt;strong&gt;再試行&lt;/strong&gt;でき、プラグインの画面だけが開けない場合も音は途切れず、自動で&lt;strong&gt;汎用コントロール&lt;/strong&gt;に切り替わります。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="変更"&gt;変更&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;画面上の通知（HUD）を一か所で管理&lt;/strong&gt;：各種フロート通知のスイッチを&lt;strong&gt;設定
+› 外観 › HUD&lt;/strong&gt;にまとめました。&lt;strong&gt;HUD
+を表示&lt;/strong&gt;のマスタースイッチから、&lt;strong&gt;音量と明るさ&lt;/strong&gt;、&lt;strong&gt;プリセット切り替え&lt;/strong&gt;、&lt;strong&gt;オートメーション&lt;/strong&gt;、&lt;strong&gt;MIDIコントローラ&lt;/strong&gt;ごとに表示を切り替えられます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;右クリックメニューと設定画面をよりわかりやすく&lt;/strong&gt;：メニューバーの右クリックメニューとパネルメニューに直感的なアイコンを追加し、入力アイコンは現在使っているマイクに合わせて変化します。設定の下層ページ上部バーや機能案内の見た目も統一しました。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;「出力処理」カードをすっきり整理&lt;/strong&gt;：&lt;strong&gt;遅延キャリブレーション&lt;/strong&gt;と&lt;strong&gt;オーディオ処理を事前に有効にする&lt;/strong&gt;を
+1
+枚の&lt;strong&gt;出力処理&lt;/strong&gt;カードに統合しました。後者は全デバイスを並べる代わりに必要な出力だけ追加する形式になり、オフラインの出力も残していつでも削除できます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;システムサウンドにもカスタム名を表示&lt;/strong&gt;：&lt;strong&gt;設定
+› コントロール ›
+システムサウンド&lt;/strong&gt;の&lt;strong&gt;サウンドエフェクト出力&lt;/strong&gt;にパネルで付けた別名がそのまま表示されるようになり、目的のデバイスを見つけやすくなりました。&lt;strong&gt;オーディオガード&lt;/strong&gt;のオフライン削除アイコンも統一しています。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;初回ガイドに複数スピーカー自動補正デモを追加&lt;/strong&gt;：初めて
+Tutti
+を開いたときの同時再生デモに、音のズレを自動で揃える紹介を追加しました。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="修正"&gt;修正&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;一部の外部ディスプレイでハードウェア調光が応答しなくなった際に再試行を続けて動作が重くなる問題を修正し、速やかにソフトウェア調光へ切り替わるようにしました。&lt;/li&gt;
+&lt;li&gt;一部の USB オーディオ機器を抜き差ししたり Mac
+を再起動したりした後に機器が別物として認識され、&lt;strong&gt;オーディオガード&lt;/strong&gt;の優先順位やマイク固定が外れる問題を修正しました。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;여러 스피커 소리 시차 자동 맞춤&lt;/strong&gt;: Mac 스피커,
+Bluetooth 스피커, AirPlay 스피커를 함께 재생해도 메아리처럼 울리지
+않습니다. &lt;strong&gt;설정 › 제어 › 출력 처리 › 지연 보정&lt;/strong&gt;에서
+Mac·USB·iPhone 마이크로 한 번만 측정하면 기기 간 시간차를 자동으로
+계산해 클릭 한 번으로 적용하고, 보정 전후 소리를 바로 비교해 들을 수
+있습니다. (安竹 님께 감사드립니다)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;장면 자동화 및 임시 프리셋&lt;/strong&gt;: 회의가 시작되면
+자동으로 헤드폰으로 바꾸고 화면을 켜 두기, 헤드폰을 빼면 바로 음소거해
+소리 새어 나감 막기, AI나 백그라운드 작업 중 잠자기 방지하기, 취침
+시간에 맞춰 음소거하고 화면 끄기까지 이제 모두 자동으로 처리됩니다.
+&lt;strong&gt;설정 › 자동화&lt;/strong&gt;에 바로 써 볼 수 있는 12가지 시나리오
+템플릿이 들어 있고 데스크톱 Mac에서는 배터리 템플릿이 자동으로
+숨겨집니다. 메뉴 패널의 &lt;strong&gt;프리셋&lt;/strong&gt; 행에서 언제든
+&lt;strong&gt;임시 프리셋&lt;/strong&gt;을 시작하면 시간이 끝나자마자 자동으로
+되돌아가며, 수동 조정은 항상 우선되고 메뉴 막대와 패널 상단 바에 링이나
+카운트다운 캡슐로 상태가 표시됩니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;잠자기 방지&lt;/strong&gt;: AI 작업을 돌리거나 큰 파일을 받을 때,
+발표할 때 별도 잠자기 방지 앱을 깔지 않아도 됩니다. 메뉴 막대 아이콘을
+오른쪽 클릭해 &lt;strong&gt;잠자기 방지&lt;/strong&gt;를 열면 원하는 시간 또는
+&lt;strong&gt;무기한&lt;/strong&gt;으로 Mac이 잠들지 않게 유지할 수 있고,
+&lt;strong&gt;디스플레이 켜 두기&lt;/strong&gt;와 화면은 끌 수 있는 &lt;strong&gt;시스템만
+깨어 있게 유지&lt;/strong&gt; 중 고를 수 있습니다. MacBook은 배터리가 20%
+아래로 떨어지면 자동으로 멈춰 방전 걱정이 없으며, &lt;strong&gt;설정 ›
+단축키&lt;/strong&gt;에서 한 번에 켜고 끄는 단축키도 지정할 수 있습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;타이머 동작&lt;/strong&gt;: 자기 전 음악을 틀어 두거나 잠시 자리를
+비우기 전에 메뉴 막대 &lt;strong&gt;자동화 › 타이머 동작&lt;/strong&gt;에서
+&lt;strong&gt;재생 일시 정지 및 음소거&lt;/strong&gt;, &lt;strong&gt;모든 출력
+음소거&lt;/strong&gt;, &lt;strong&gt;디스플레이 끄기&lt;/strong&gt;를 예약할 수 있습니다.
+여러 타이머가 함께 돌면 가장 빨리 끝나는 항목이 상태 캡슐에 먼저
+표시되고 클릭해서 하나씩 취소할 수 있으며, 잠자기 중에 만료된 타이머는
+깨어난 뒤 조용히 취소되어 엉뚱한 시점에 실행되지 않습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;프리셋에 화면 해상도와 디스플레이 연결 해제 저장&lt;/strong&gt;:
+게임, 영상 편집, 외장 모니터 연결에 맞춰 이제 &lt;strong&gt;프리셋&lt;/strong&gt;이
+각 화면의 해상도·주사율과 &lt;strong&gt;디스플레이 연결 해제&lt;/strong&gt; 여부까지
+한 번에 기억합니다. 스피커를 묶지 않고 디스플레이, 마이크, 특정 앱
+설정만 따로 저장할 수도 있으며, 재생을 끊지 않고 언제든 &lt;strong&gt;프리셋
+내용&lt;/strong&gt;을 수정할 수 있습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;로컬 CLI 및 MCP&lt;/strong&gt;: &lt;code&gt;tutti&lt;/code&gt; 명령줄 도구나
+Claude·Codex 같은 AI 어시스턴트로 기기와 화면을 확인·조절하고
+&lt;strong&gt;잠자기 방지&lt;/strong&gt;와 &lt;strong&gt;타이머 동작&lt;/strong&gt;을 켜고 끌 수
+있으며, 자동화 규칙 생성·관리와 &lt;strong&gt;임시 프리셋&lt;/strong&gt; 시작도
+지원합니다. 내장 오프라인 Agent Skill도 함께 업데이트했습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;1 ms 단위의 세밀한 지연 미세 조정&lt;/strong&gt;: &lt;strong&gt;출력
+지연&lt;/strong&gt;은 기본 ±5 ms 간격으로 조절되며, &lt;strong&gt;Option&lt;/strong&gt;
+키를 누른 채 조절하면 ±1 ms 단위로 미세하게 맞출 수 있어 미세한 울림도
+깔끔하게 잡을 수 있습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;외장 디스플레이 깜박임·끊김 보호&lt;/strong&gt;: 밝기나 음량을
+바꿀 때 화면이 검게 변하거나 연결이 자주 끊기는 외장 모니터가 있다면
+&lt;strong&gt;설정 › 제어 › 고급 디스플레이 설정&lt;/strong&gt;의 &lt;strong&gt;하드웨어
+제어 비활성화(DDC)&lt;/strong&gt;에 추가해 바로 소프트웨어 디밍으로 전환할 수
+있습니다. 목록에서 빼면 언제든 하드웨어 제어로 돌아갑니다(macOS 15 이상
+필요).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;서드파티 오디오 플러그인 오류가 Tutti를 멈추지
+않음&lt;/strong&gt;: Audio Unit 플러그인 때문에 예기치 않게 종료되어도 다음
+실행 시 해당 플러그인만 자동으로 잠시 끄고 프리셋과 설정은 그대로 지켜
+줍니다. 원할 때 &lt;strong&gt;다시 시도&lt;/strong&gt;를 누르면 되고, 플러그인
+화면만 열리지 않는 경우에도 소리는 끊기지 않은 채 &lt;strong&gt;일반
+컨트롤&lt;/strong&gt;로 자연스럽게 전환됩니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="변경-사항"&gt;변경 사항&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;화면 알림(HUD)을 한곳에서 관리&lt;/strong&gt;: 모든 화면 팝업 알림
+스위치를 &lt;strong&gt;설정 › 모양 › HUD&lt;/strong&gt;로 모았습니다. &lt;strong&gt;HUD
+표시&lt;/strong&gt; 전체 스위치 아래에서 &lt;strong&gt;음량 및 밝기&lt;/strong&gt;,
+&lt;strong&gt;프리셋 전환&lt;/strong&gt;, &lt;strong&gt;자동화&lt;/strong&gt;, &lt;strong&gt;MIDI
+컨트롤러&lt;/strong&gt;별로 표시 여부를 고를 수 있습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;더 직관적인 오른쪽 클릭 메뉴와 통일된 설정 화면&lt;/strong&gt;:
+메뉴 막대 오른쪽 클릭 메뉴와 패널 메뉴에 보기 쉬운 아이콘을 더했고, 입력
+아이콘은 현재 사용 중인 마이크에 맞춰 자동으로 바뀝니다. 설정 하위
+페이지 상단 바와 기능 안내 디자인도 한결 깔끔하게 통일했습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;더 깔끔해진 ‘출력 처리’ 카드&lt;/strong&gt;: &lt;strong&gt;지연
+보정&lt;/strong&gt;과 &lt;strong&gt;오디오 처리 미리 활성화&lt;/strong&gt;를 하나의
+&lt;strong&gt;출력 처리&lt;/strong&gt; 카드로 합쳤습니다. 후자는 모든 기기를
+나열하는 대신 필요한 출력만 추가하는 목록으로 바뀌었으며, 오프라인
+기기도 남겨 두어 언제든 삭제할 수 있습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;시스템 사운드에도 사용자 지정 이름 반영&lt;/strong&gt;:
+&lt;strong&gt;설정 › 제어 › 시스템 사운드&lt;/strong&gt;의 &lt;strong&gt;사운드 효과
+출력&lt;/strong&gt;에서 패널에 지정한 기기 별칭이 그대로 보여 기기를 찾기
+쉬워졌고, &lt;strong&gt;오디오 보호&lt;/strong&gt;의 오프라인 기기 제거 아이콘도
+설정 전반과 통일했습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;첫 시작 가이드에 다중 스피커 자동 정렬 데모 추가&lt;/strong&gt;:
+처음 실행 시 보여 주는 다중 기기 동시 재생 안내에 소리 지연을 자동으로
+맞추는 데모를 더했습니다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="수정-사항"&gt;수정 사항&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;일부 외장 디스플레이에서 하드웨어 밝기 조절이 응답하지 않을 때 계속
+재시도해 조작이 버벅이던 문제를 수정해, 빠르게 재시도를 멈추고 자동으로
+소프트웨어 디밍으로 전환되도록 했습니다.&lt;/li&gt;
+&lt;li&gt;일부 USB 오디오 기기를 다시 꽂거나 Mac을 재시동한 뒤 기기 인식이
+바뀌어 &lt;strong&gt;오디오 보호&lt;/strong&gt;의 출력 우선순위와 마이크 고정이
+풀리던 문제를 수정했습니다.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Alignement automatique du délai entre enceintes :&lt;/strong&gt;
+profitez ensemble des haut-parleurs du Mac, d’une enceinte Bluetooth et
+d’une enceinte AirPlay sans écho ni dédoublement. Dans &lt;strong&gt;Réglages
+› Contrôle › Traitement de sortie › Calibration de la latence&lt;/strong&gt;,
+une simple mesure avec le micro du Mac, un micro USB ou votre iPhone
+calcule automatiquement le décalage, l’applique en un clic et vous
+laisse comparer le résultat avant et après. (merci à 安竹)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Automatisations de scène et préréglages temporaires
+:&lt;/strong&gt; passez automatiquement sur votre casque en gardant l’écran
+allumé pendant vos réunions, coupez le son dès que le casque est
+débranché, empêchez la mise en veille pendant une tâche IA ou en
+arrière-plan, ou coupez le son et éteignez l’écran à l’heure du coucher.
+&lt;strong&gt;Réglages › Automatisations&lt;/strong&gt; inclut 12 modèles prêts à
+l’emploi — les modèles liés à la batterie étant masqués automatiquement
+sur Mac de bureau — qu’il suffit d’adapter à vos besoins. Vous pouvez
+aussi lancer un &lt;strong&gt;Préréglage temporaire&lt;/strong&gt; à tout moment
+depuis une ligne de &lt;strong&gt;Préréglages&lt;/strong&gt; dans le panneau : il se
+rétablit automatiquement à l’échéance, vos réglages manuels restent
+toujours prioritaires, et la barre des menus comme le haut du panneau
+affichent un anneau ou une capsule de compte à rebours.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Maintien en éveil :&lt;/strong&gt; plus besoin d’installer un
+utilitaire séparé pour garder votre Mac actif pendant un traitement IA,
+un téléchargement ou une présentation. Faites un clic droit sur l’icône
+de la barre des menus puis ouvrez &lt;strong&gt;Maintien en éveil&lt;/strong&gt;
+pour choisir une durée ou &lt;strong&gt;Sans limite&lt;/strong&gt;, en mode
+&lt;strong&gt;Garder l’écran allumé&lt;/strong&gt; ou &lt;strong&gt;Garder uniquement le
+système actif&lt;/strong&gt; tout en laissant l’écran s’éteindre. Sur MacBook,
+la protection intégrée s’arrête automatiquement sous 20 % de batterie
+pour éviter de la vider par oubli, et vous pouvez assigner un raccourci
+rapide dans &lt;strong&gt;Réglages › Raccourcis&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Actions différées :&lt;/strong&gt; avant de vous endormir en
+musique, de faire une pause ou de quitter votre bureau, faites un clic
+droit sur la barre des menus puis ouvrez &lt;strong&gt;Automatisations ›
+Actions différées&lt;/strong&gt; pour programmer &lt;strong&gt;Mettre en pause et
+couper le son&lt;/strong&gt;, &lt;strong&gt;Couper le son de toutes les
+sorties&lt;/strong&gt; ou &lt;strong&gt;Mettre l’écran en veille&lt;/strong&gt;. Si
+plusieurs minuteurs tournent en même temps, la capsule affiche en
+priorité celui qui se termine le plus tôt et permet d’annuler chacun
+séparément ; un minuteur expiré pendant la veille est ignoré au réveil
+pour éviter toute surprise.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Résolution d’écran et déconnexion dans les préréglages
+:&lt;/strong&gt; pour jouer, monter une vidéo ou brancher un grand écran, vos
+&lt;strong&gt;Préréglages&lt;/strong&gt; peuvent désormais mémoriser la résolution,
+la fréquence de rafraîchissement et l’état &lt;strong&gt;Déconnecter
+l’écran&lt;/strong&gt; de chaque moniteur en un clic. Vous pouvez aussi créer
+un préréglage uniquement pour vos écrans, un micro ou une app sans y
+lier vos enceintes, et modifier &lt;strong&gt;Contenu du préréglage&lt;/strong&gt; à
+tout moment sans couper la lecture.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CLI locale et MCP :&lt;/strong&gt; utilisez la commande
+&lt;code&gt;tutti&lt;/code&gt; ou un assistant IA comme Claude ou Codex pour
+consulter et piloter vos appareils et écrans, lancer ou arrêter
+&lt;strong&gt;Maintien en éveil&lt;/strong&gt; et &lt;strong&gt;Actions
+différées&lt;/strong&gt;, et créer ou gérer vos règles d’automatisation et
+&lt;strong&gt;Préréglages temporaires&lt;/strong&gt;, avec un Agent Skill hors ligne
+mis à jour.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Réglage fin du délai au milliseconde près :&lt;/strong&gt;
+&lt;strong&gt;Délai de sortie&lt;/strong&gt; garde un pas de ±5 ms par défaut, et
+maintenir la touche &lt;strong&gt;Option&lt;/strong&gt; permet d’ajuster par pas de
+±1 ms pour gommer le moindre écho.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Protection contre les écrans noirs sur moniteurs externes
+:&lt;/strong&gt; si un écran externe a tendance à s’éteindre ou se déconnecter
+lors des réglages de luminosité ou de volume, ajoutez-le à
+&lt;strong&gt;Désactiver le contrôle matériel (DDC)&lt;/strong&gt; dans
+&lt;strong&gt;Réglages › Contrôle › Réglages avancés de l’écran&lt;/strong&gt; pour
+passer directement à l’atténuation logicielle ; retirez-le à tout moment
+pour rétablir le contrôle matériel (nécessite macOS 15 ou
+ultérieur).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Un plug-in audio défaillant ne fait plus planter Tutti
+:&lt;/strong&gt; si un plug-in Audio Unit provoque une fermeture imprévue,
+Tutti le désactive automatiquement au lancement suivant tout en
+conservant vos préréglages et réglages intacts, avec un bouton
+&lt;strong&gt;Réessayer&lt;/strong&gt; disponible à tout moment. Si seule
+l’interface du plug-in pose problème, le son continue normalement et
+Tutti bascule sur &lt;strong&gt;Contrôles génériques&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="modifications"&gt;Modifications&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Toutes les notifications à l’écran réunies au même endroit
+:&lt;/strong&gt; tous les réglages d’affichage flottant sont désormais
+regroupés dans &lt;strong&gt;Réglages › Apparence › HUD&lt;/strong&gt;, avec
+l’interrupteur principal &lt;strong&gt;Afficher le HUD&lt;/strong&gt; et des options
+distinctes pour &lt;strong&gt;Volume et luminosité&lt;/strong&gt;,
+&lt;strong&gt;Changement de préréglage&lt;/strong&gt;,
+&lt;strong&gt;Automatisations&lt;/strong&gt; et &lt;strong&gt;Contrôleur
+MIDI&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Menus contextuels plus clairs et réglages harmonisés
+:&lt;/strong&gt; ajout d’icônes intuitives dans le menu clic droit de la barre
+des menus — dont l’icône d’entrée s’adapte automatiquement à votre micro
+actif — et dans les menus du panneau, avec des en-têtes de sous-pages et
+des messages d’information plus cohérents.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Carte « Traitement de sortie » plus épurée :&lt;/strong&gt;
+&lt;strong&gt;Calibration de la latence&lt;/strong&gt; et &lt;strong&gt;Préparer le
+traitement audio&lt;/strong&gt; sont désormais réunis dans une seule carte
+&lt;strong&gt;Traitement de sortie&lt;/strong&gt;. La seconde option devient une
+liste d’ajout à la demande au lieu d’afficher toutes vos sorties
+d’emblée, tout en gardant les sorties hors ligne faciles à retirer.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Noms personnalisés synchronisés dans Son système :&lt;/strong&gt;
+le menu &lt;strong&gt;Sortie des effets sonores&lt;/strong&gt; dans &lt;strong&gt;Réglages
+› Contrôle › Son système&lt;/strong&gt; affiche désormais les alias définis
+dans votre panneau pour repérer chaque appareil au premier coup d’œil,
+et l’icône de suppression des appareils hors ligne dans
+&lt;strong&gt;Protection audio&lt;/strong&gt; est harmonisée avec le reste des
+réglages.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Démonstration d’alignement dans le guide d’accueil
+:&lt;/strong&gt; la présentation de la lecture multi-enceintes lors du premier
+lancement montre désormais l’alignement automatique du délai.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="corrections"&gt;Corrections&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Correction de ralentissements lorsque certains écrans externes
+cessaient de répondre à la gradation matérielle : Tutti arrête désormais
+vite de réessayer et passe automatiquement à l’atténuation
+logicielle.&lt;/li&gt;
+&lt;li&gt;Correction d’un problème où le rebranchement de certains
+périphériques audio USB ou le redémarrage du Mac faisait perdre à
+&lt;strong&gt;Protection audio&lt;/strong&gt; la priorité de sortie et le
+verrouillage du micro.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Automatischer Verzögerungsabgleich für mehrere
+Lautsprecher:&lt;/strong&gt; Spiele gleichzeitig über Mac-Lautsprecher,
+Bluetooth-Boxen und AirPlay-Lautsprecher ohne Echo oder Doppelklang.
+Unter &lt;strong&gt;Einstellungen › Steuerung › Ausgabeverarbeitung ›
+Latenzkalibrierung&lt;/strong&gt; misst ein kurzer Test mit Mac-, USB- oder
+iPhone-Mikrofon automatisch den Zeitversatz, übernimmt ihn per Klick und
+lässt dich direkt Vorher und Nachher vergleichen. (Danke an 安竹)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Szenen-Automationen und temporäre Voreinstellungen:&lt;/strong&gt;
+In Meetings automatisch auf Kopfhörer wechseln und den Bildschirm wach
+halten, beim Abziehen der Kopfhörer sofort stummschalten, bei KI- oder
+Hintergrundaufgaben den Ruhezustand verhindern oder vor dem Schlafen
+pünktlich Ton und Bildschirm ausschalten – all das läuft jetzt von
+selbst. Unter &lt;strong&gt;Einstellungen › Automationen&lt;/strong&gt; warten 12
+sofort nutzbare Vorlagen, wobei Batterie-Vorlagen auf Desktop-Macs
+automatisch ausgeblendet werden. Außerdem kannst du in jeder
+&lt;strong&gt;Presets&lt;/strong&gt;-Zeile im Menüpanel jederzeit eine
+&lt;strong&gt;Temporäre Voreinstellung&lt;/strong&gt; starten: Nach Ablauf wird
+automatisch zurückgestellt, manuelle Änderungen haben immer Vorrang, und
+Menüleiste wie Panel-Kopfleiste zeigen den Status als Ring oder
+Countdown-Kapsel.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Wach halten:&lt;/strong&gt; Bei KI-Aufgaben, großen Downloads oder
+Präsentationen brauchst du kein separates Wachhalte-Tool mehr. Öffne per
+Rechtsklick auf das Menüleisten-Symbol &lt;strong&gt;Wach halten&lt;/strong&gt;,
+wähle eine Dauer oder &lt;strong&gt;Unbegrenzt&lt;/strong&gt; und entscheide
+zwischen &lt;strong&gt;Bildschirm eingeschaltet lassen&lt;/strong&gt; oder
+&lt;strong&gt;Nur das System wach halten&lt;/strong&gt; mit erlaubtem
+Bildschirm-Ruhezustand. Auf MacBooks stoppt der Schutz unter 20 % Akku
+automatisch, damit der Akku nicht versehentlich leerläuft, und unter
+&lt;strong&gt;Einstellungen › Kurzbefehle&lt;/strong&gt; kannst du einen schnellen
+Umschalt-Kurzbefehl festlegen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Zeitgesteuerte Aktionen:&lt;/strong&gt; Zum Einschlafen mit Musik,
+für eine Pause oder beim Verlassen des Schreibtischs öffnest du per
+Rechtsklick &lt;strong&gt;Automationen › Zeitgesteuerte Aktionen&lt;/strong&gt;, um
+&lt;strong&gt;Pausieren und stummschalten&lt;/strong&gt;, &lt;strong&gt;Alle Ausgänge
+stummschalten&lt;/strong&gt; oder &lt;strong&gt;Bildschirm ausschalten&lt;/strong&gt; per
+Timer zu planen. Laufen mehrere Timer gleichzeitig, zeigt die
+Statuskapsel den frühesten Ablauf zuerst und lässt jeden einzeln
+abbrechen; während des Ruhezustands abgelaufene Timer werden beim
+Aufwachen still verworfen, statt verspätet auszulösen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auflösung und Display trennen in Presets:&lt;/strong&gt; Beim
+Spielen, Schneiden oder am externen Monitor merken sich
+&lt;strong&gt;Presets&lt;/strong&gt; jetzt pro Bildschirm auch Auflösung,
+Bildwiederholrate und &lt;strong&gt;Display trennen&lt;/strong&gt; auf einen Klick.
+Du kannst zudem Teil-Presets nur für Displays, ein Mikrofon oder eine
+einzelne App speichern, ohne Lautsprecher mitzunehmen, und
+&lt;strong&gt;Preset-Inhalt&lt;/strong&gt; jederzeit anpassen, ohne die Wiedergabe
+zu unterbrechen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lokale CLI und MCP:&lt;/strong&gt; Über das Befehlszeilentool
+&lt;code&gt;tutti&lt;/code&gt; oder KI-Assistenten wie Claude und Codex kannst du
+Geräte und Displays abfragen und steuern, &lt;strong&gt;Wach halten&lt;/strong&gt;
+und &lt;strong&gt;Zeitgesteuerte Aktionen&lt;/strong&gt; starten oder beenden sowie
+Automationsregeln verwalten und &lt;strong&gt;Temporäre
+Voreinstellungen&lt;/strong&gt; starten – begleitet von einem aktualisierten
+Offline-Agent-Skill.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Feinjustierung in 1-ms-Schritten:&lt;/strong&gt;
+&lt;strong&gt;Ausgabeverzögerung&lt;/strong&gt; ändert sich standardmäßig weiter in
+±5-ms-Schritten, und mit gedrückter &lt;strong&gt;Option&lt;/strong&gt;-Taste kannst
+du in ±1-ms-Schritten nachregeln, um selbst kleinste Echos
+auszugleichen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Schutz vor Aussetzern externer Displays:&lt;/strong&gt; Neigt ein
+externer Monitor beim Ändern von Helligkeit oder Lautstärke zu schwarzem
+Bild oder Verbindungsabbrüchen, füge ihn unter &lt;strong&gt;Einstellungen ›
+Steuerung › Erweiterte Displayeinstellungen&lt;/strong&gt; zu
+&lt;strong&gt;Hardwaresteuerung deaktivieren (DDC)&lt;/strong&gt; hinzu, um direkt
+Software-Dimmung zu nutzen – ein Entfernen stellt die Hardwaresteuerung
+jederzeit wieder her (erfordert macOS 15 oder neuer).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fehlerhafte Audio-Plug-ins reißen Tutti nicht mehr
+mit:&lt;/strong&gt; Führt ein Audio-Unit-Plug-in zu einem unerwarteten
+Absturz, deaktiviert Tutti es beim nächsten Start automatisch, behält
+alle Presets und Einstellungen und bietet jederzeit &lt;strong&gt;Erneut
+versuchen&lt;/strong&gt;. Macht nur das eigene Plug-in-Fenster Probleme, läuft
+der Ton ungestört weiter und Tutti wechselt automatisch zu
+&lt;strong&gt;Generische Steuerung&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="geändert"&gt;Geändert&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Alle Bildschirm-Hinweise an einem Ort:&lt;/strong&gt; Sämtliche
+Einblendungen findest du jetzt gebündelt unter &lt;strong&gt;Einstellungen ›
+Erscheinungsbild › HUD&lt;/strong&gt; – mit dem Hauptschalter &lt;strong&gt;HUD
+anzeigen&lt;/strong&gt; sowie eigenen Schaltern für &lt;strong&gt;Lautstärke &amp;amp;
+Helligkeit&lt;/strong&gt;, &lt;strong&gt;Preset-Wechsel&lt;/strong&gt;,
+&lt;strong&gt;Automationen&lt;/strong&gt; und &lt;strong&gt;MIDI-Controller&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Klarere Kontextmenüs und aufgeräumte Einstellungen:&lt;/strong&gt;
+Das Rechtsklickmenü der Menüleiste – dessen Eingabesymbol sich
+automatisch an dein aktives Mikrofon anpasst – und die Panel-Menüs
+tragen nun intuitive Symbole; zudem wirken Unterseiten-Kopfleisten und
+Hinweise in den Einstellungen einheitlicher.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Übersichtlichere Karte „Ausgabeverarbeitung“:&lt;/strong&gt;
+&lt;strong&gt;Latenzkalibrierung&lt;/strong&gt; und &lt;strong&gt;Audioverarbeitung
+vorbereiten&lt;/strong&gt; teilen sich jetzt eine gemeinsame Karte
+&lt;strong&gt;Ausgabeverarbeitung&lt;/strong&gt;. Letzteres zeigt nur noch gezielt
+hinzugefügte Ausgaben statt alle Geräte auf einmal, während offline
+gegangene Einträge bequem entfernbar bleiben.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Eigene Gerätenamen im Systemton sichtbar:&lt;/strong&gt; Das Menü
+&lt;strong&gt;Ausgabe für Toneffekte&lt;/strong&gt; unter &lt;strong&gt;Einstellungen ›
+Steuerung › Systemton&lt;/strong&gt; zeigt nun die im Panel vergebenen Namen,
+damit du Geräte sofort erkennst; das Entfernen-Symbol für Offline-Geräte
+unter &lt;strong&gt;Audioschutz&lt;/strong&gt; passt nun zum Rest der
+Einstellungen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auto-Abgleich-Demo bei der Ersteinrichtung:&lt;/strong&gt; Die
+Einführung in die gleichzeitige Wiedergabe auf mehreren Lautsprechern
+zeigt jetzt auch den automatischen Verzögerungsabgleich.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="behoben"&gt;Behoben&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Hänger behoben, wenn manche externe Displays nicht mehr auf
+Hardware-Dimmung reagierten: Tutti bricht Wiederholungen nun rasch ab
+und schaltet automatisch auf Software-Dimmung um.&lt;/li&gt;
+&lt;li&gt;Problem behoben, bei dem &lt;strong&gt;Audioschutz&lt;/strong&gt; nach dem
+erneuten Anschließen mancher USB-Audiogeräte oder einem Mac-Neustart die
+Ausgabepriorität und Mikrofonsperre verlor.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Allineamento automatico del ritardo tra più
+altoparlanti:&lt;/strong&gt; riproduci insieme su altoparlanti del Mac,
+Bluetooth e AirPlay senza eco o effetto doppio. In &lt;strong&gt;Impostazioni
+› Controllo › Elaborazione in uscita › Calibrazione della
+latenza&lt;/strong&gt;, una breve misura con il microfono del Mac, USB o
+iPhone calcola automaticamente lo sfasamento, lo applica in un clic e ti
+fa ascoltare subito la differenza prima e dopo. (grazie a 安竹)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Automazioni di scena e preset temporanei:&lt;/strong&gt; passa
+automaticamente alle cuffie tenendo acceso lo schermo durante le
+riunioni, silenzia all’istante quando scolleghi le cuffie, evita lo stop
+durante attività IA o in background oppure silenzia e spegni lo schermo
+prima di dormire. &lt;strong&gt;Impostazioni › Automazioni&lt;/strong&gt; include 12
+modelli pronti all’uso — con i modelli per batteria nascosti
+automaticamente sui Mac desktop — da adattare in pochi secondi. Da
+qualsiasi riga di &lt;strong&gt;Preset&lt;/strong&gt; nel pannello puoi anche
+avviare un &lt;strong&gt;Preset temporaneo&lt;/strong&gt;: allo scadere ripristina
+tutto in automatico, le modifiche manuali hanno sempre priorità e la
+barra dei menu e la barra superiore del pannello mostrano un anello o
+una capsula con conto alla rovescia.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mantieni attivo:&lt;/strong&gt; durante elaborazioni IA, download
+lunghi o presentazioni non ti serve più un’app dedicata per impedire lo
+stop. Fai clic destro sull’icona nella barra dei menu e apri
+&lt;strong&gt;Mantieni attivo&lt;/strong&gt; per scegliere una durata o
+&lt;strong&gt;Senza limiti&lt;/strong&gt;, tra &lt;strong&gt;Mantieni acceso lo
+schermo&lt;/strong&gt; e &lt;strong&gt;Mantieni attivo solo il sistema&lt;/strong&gt;
+lasciando spegnere lo schermo. Sui MacBook la protezione si ferma
+automaticamente sotto il 20% di batteria per evitare di scaricarlo per
+sbaglio, e in &lt;strong&gt;Impostazioni › Scorciatoie&lt;/strong&gt; puoi assegnare
+una scorciatoia rapida.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Azioni a tempo:&lt;/strong&gt; prima di addormentarti con la
+musica, fare una pausa o alzarti dalla scrivania, fai clic destro su
+&lt;strong&gt;Automazioni › Azioni a tempo&lt;/strong&gt; nella barra dei menu per
+programmare &lt;strong&gt;Metti in pausa e silenzia&lt;/strong&gt;, &lt;strong&gt;Silenzia
+tutte le uscite&lt;/strong&gt; o &lt;strong&gt;Spegni lo schermo&lt;/strong&gt;. Con più
+timer attivi la capsula evidenzia quello più vicino alla scadenza e ti
+permette di annullarli uno per uno; se un timer scade mentre il Mac è in
+stop, al risveglio viene saltato in silenzio senza coglierti di
+sorpresa.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Risoluzione e scollegamento schermo nei Preset:&lt;/strong&gt;
+quando giochi, monti video o colleghi un monitor esterno, i
+&lt;strong&gt;Preset&lt;/strong&gt; possono ora ricordare risoluzione, frequenza di
+aggiornamento e &lt;strong&gt;Scollega schermo&lt;/strong&gt; con un clic. Puoi
+anche salvare preset parziali solo per schermi, un microfono o una
+singola app senza legarli agli altoparlanti, e modificare
+&lt;strong&gt;Contenuto del preset&lt;/strong&gt; in qualsiasi momento senza
+interrompere la riproduzione.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CLI locale e MCP:&lt;/strong&gt; usa lo strumento da riga di
+comando &lt;code&gt;tutti&lt;/code&gt; o assistenti IA come Claude e Codex per
+controllare e regolare dispositivi e schermi, avviare o fermare
+&lt;strong&gt;Mantieni attivo&lt;/strong&gt; e &lt;strong&gt;Azioni a tempo&lt;/strong&gt;, e
+creare o gestire regole di automazione e &lt;strong&gt;Preset
+temporanei&lt;/strong&gt;, con un Agent Skill offline aggiornato.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Regolazione fine del ritardo a passi di 1 ms:&lt;/strong&gt;
+&lt;strong&gt;Ritardo di uscita&lt;/strong&gt; mantiene il passo predefinito di ±5
+ms e, tenendo premuto &lt;strong&gt;Option&lt;/strong&gt;, ti consente di rifinire a
+passi di ±1 ms per eliminare anche gli echi più lievi.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Protezione per schermi esterni instabili:&lt;/strong&gt; se un
+monitor esterno tende a diventare nero o scollegarsi quando regoli
+luminosità o volume, aggiungilo a &lt;strong&gt;Disattiva controllo hardware
+(DDC)&lt;/strong&gt; in &lt;strong&gt;Impostazioni › Controllo › Impostazioni
+schermo avanzate&lt;/strong&gt; per usare subito l’attenuazione software;
+rimuovilo quando vuoi per ripristinare il controllo hardware (richiede
+macOS 15 o successivo).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Un plug-in audio difettoso non blocca più Tutti:&lt;/strong&gt; se
+un plug-in Audio Unit causa una chiusura imprevista, al riavvio Tutti lo
+disattiva automaticamente mantenendo intatti preset e parametri, con il
+pulsante &lt;strong&gt;Riprova&lt;/strong&gt; sempre pronto. Se il problema riguarda
+solo la finestra del plug-in, l’audio continua senza interruzioni e
+Tutti passa a &lt;strong&gt;Controlli generici&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="modifiche"&gt;Modifiche&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Tutti gli avvisi su schermo in un solo posto:&lt;/strong&gt; ogni
+opzione di avviso a comparsa è ora riunita in &lt;strong&gt;Impostazioni ›
+Aspetto › HUD&lt;/strong&gt;, con l’interruttore principale &lt;strong&gt;Mostra
+HUD&lt;/strong&gt; e controlli separati per &lt;strong&gt;Volume e
+luminosità&lt;/strong&gt;, &lt;strong&gt;Cambio preset&lt;/strong&gt;,
+&lt;strong&gt;Automazioni&lt;/strong&gt; e &lt;strong&gt;Controller MIDI&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Menu contestuali più chiari e impostazioni più
+curate:&lt;/strong&gt; aggiunte icone intuitive al menu del clic destro nella
+barra dei menu — dove l’icona di ingresso segue automaticamente il
+microfono in uso — e ai menu del pannello, con intestazioni delle
+sottopagine e avvisi delle funzionalità più coerenti.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scheda «Elaborazione in uscita» più ordinata:&lt;/strong&gt;
+&lt;strong&gt;Calibrazione della latenza&lt;/strong&gt; e &lt;strong&gt;Prepara
+l’elaborazione audio&lt;/strong&gt; ora convivono nella stessa scheda
+&lt;strong&gt;Elaborazione in uscita&lt;/strong&gt;. La seconda diventa un elenco su
+richiesta invece di mostrare subito tutte le uscite, lasciando comunque
+facili da rimuovere quelle offline.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nomi personalizzati sincronizzati in Suoni di
+sistema:&lt;/strong&gt; il selettore &lt;strong&gt;Uscita effetti sonori&lt;/strong&gt; in
+&lt;strong&gt;Impostazioni › Controllo › Suoni di sistema&lt;/strong&gt; mostra ora
+i nomi personalizzati impostati nel pannello così da trovare subito il
+dispositivo giusto, e l’icona per rimuovere i dispositivi offline in
+&lt;strong&gt;Protezione audio&lt;/strong&gt; è allineata al resto delle
+impostazioni.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Demo di allineamento automatico nella guida
+iniziale:&lt;/strong&gt; la panoramica della riproduzione multi-altoparlante
+al primo avvio mostra ora anche l’allineamento automatico del
+ritardo.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="correzioni"&gt;Correzioni&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Risolti i rallentamenti quando alcuni schermi esterni smettevano di
+rispondere alla regolazione hardware: Tutti ora interrompe subito i
+tentativi e passa automaticamente all’attenuazione software.&lt;/li&gt;
+&lt;li&gt;Risolto un problema per cui, ricollegando alcuni dispositivi audio
+USB o riavviando il Mac, &lt;strong&gt;Protezione audio&lt;/strong&gt; perdeva la
+priorità di uscita e il blocco del microfono.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Alineación automática de retardo entre altavoces:&lt;/strong&gt;
+reproduce a la vez en los altavoces del Mac, Bluetooth y AirPlay sin
+ecos ni sonido doble. En &lt;strong&gt;Ajustes › Control › Procesamiento de
+salida › Calibración de latencia&lt;/strong&gt;, una prueba rápida con el
+micrófono del Mac, USB o iPhone calcula el desfase automáticamente, lo
+aplica en un clic y te deja comparar el antes y el después al instante.
+(gracias a 安竹)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Automatizaciones de escena y preajustes temporales:&lt;/strong&gt;
+cambia automáticamente a tus auriculares manteniendo la pantalla
+encendida en reuniones, silencia al instante si desconectas los
+auriculares, evita el reposo durante tareas de IA o en segundo plano, o
+silencia y apaga la pantalla al acostarte. &lt;strong&gt;Ajustes ›
+Automatizaciones&lt;/strong&gt; incluye 12 plantillas listas para usar
+—ocultando automáticamente las de batería en Mac de escritorio— que
+puedes adaptar en segundos. También puedes iniciar un &lt;strong&gt;Preajuste
+temporal&lt;/strong&gt; desde cualquier fila de &lt;strong&gt;Presets&lt;/strong&gt; en el
+panel: al terminar el tiempo vuelve atrás solo, tus ajustes manuales
+siempre mandan y la barra de menús y la barra superior del panel
+muestran un anillo o una cápsula con cuenta atrás.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mantener activo:&lt;/strong&gt; ya no necesitas otra app aparte
+para evitar que el Mac entre en reposo durante tareas de IA, descargas
+largas o presentaciones. Haz clic derecho en el icono de la barra de
+menús y abre &lt;strong&gt;Mantener activo&lt;/strong&gt; para elegir una duración o
+&lt;strong&gt;Sin límite&lt;/strong&gt;, entre &lt;strong&gt;Mantener la pantalla
+encendida&lt;/strong&gt; o &lt;strong&gt;Mantener activo solo el sistema&lt;/strong&gt;
+dejando que la pantalla se apague. En MacBook se detiene solo por debajo
+del 20 % de batería para que no se agote por descuido, y en
+&lt;strong&gt;Ajustes › Atajos&lt;/strong&gt; puedes asignar un atajo rápido.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Acciones temporizadas:&lt;/strong&gt; antes de dormirte con
+música, tomarte un descanso o levantarte del escritorio, haz clic
+derecho en &lt;strong&gt;Automatizaciones › Acciones temporizadas&lt;/strong&gt;
+desde la barra de menús para programar &lt;strong&gt;Pausar y
+silenciar&lt;/strong&gt;, &lt;strong&gt;Silenciar todas las salidas&lt;/strong&gt; o
+&lt;strong&gt;Poner la pantalla en reposo&lt;/strong&gt;. Si hay varios
+temporizadores a la vez, la cápsula muestra primero el más próximo y te
+deja cancelar cada uno por separado; si alguno vence mientras el Mac
+duerme, se descarta al despertar para no activarse fuera de hora.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Resolución y desconexión de pantallas en Presets:&lt;/strong&gt;
+al jugar, editar vídeo o conectar un monitor externo, tus
+&lt;strong&gt;Presets&lt;/strong&gt; ahora pueden recordar la resolución, la
+frecuencia de actualización y &lt;strong&gt;Desconectar pantalla&lt;/strong&gt; con
+un solo clic. También puedes guardar presets solo para pantallas, un
+micrófono o una app sin vincular altavoces, y editar &lt;strong&gt;Contenido
+del preset&lt;/strong&gt; cuando quieras sin cortar la reproducción.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CLI local y MCP:&lt;/strong&gt; usa la herramienta de línea de
+comandos &lt;code&gt;tutti&lt;/code&gt; o asistentes de IA como Claude y Codex para
+consultar y ajustar tus dispositivos y pantallas, activar o detener
+&lt;strong&gt;Mantener activo&lt;/strong&gt; y &lt;strong&gt;Acciones
+temporizadas&lt;/strong&gt;, y crear o gestionar reglas de automatización y
+&lt;strong&gt;Preajustes temporales&lt;/strong&gt;, junto con un Agent Skill sin
+conexión actualizado.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ajuste fino de retardo de 1 ms:&lt;/strong&gt; &lt;strong&gt;Retardo de
+salida&lt;/strong&gt; sigue moviéndose en pasos de ±5 ms por defecto y,
+manteniendo pulsada la tecla &lt;strong&gt;Option&lt;/strong&gt;, puedes afinar en
+pasos de ±1 ms para eliminar hasta el eco más sutil.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Protección para pantallas externas conflictivas:&lt;/strong&gt; si
+un monitor externo tiende a quedarse en negro o desconectarse al ajustar
+el brillo o el volumen, añádelo a &lt;strong&gt;Desactivar control de hardware
+(DDC)&lt;/strong&gt; en &lt;strong&gt;Ajustes › Control › Ajustes avanzados de
+pantalla&lt;/strong&gt; para pasar directamente a la atenuación por software;
+quítalo cuando quieras para recuperar el control por hardware (requiere
+macOS 15 o posterior).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Un plug-in de audio con fallos ya no cierra Tutti:&lt;/strong&gt;
+si un plug-in Audio Unit provoca un cierre inesperado, Tutti lo
+desactiva automáticamente al volver a abrirse conservando tus presets y
+ajustes, con el botón &lt;strong&gt;Reintentar&lt;/strong&gt; siempre a mano. Si el
+fallo es solo en la ventana del plug-in, el sonido sigue sin cortes y
+Tutti cambia a &lt;strong&gt;Controles genéricos&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="cambios"&gt;Cambios&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Todos los avisos en pantalla en un solo lugar:&lt;/strong&gt;
+todos los interruptores de avisos flotantes ahora se reúnen en
+&lt;strong&gt;Ajustes › Apariencia › HUD&lt;/strong&gt;, con el interruptor general
+&lt;strong&gt;Mostrar HUD&lt;/strong&gt; y opciones separadas para &lt;strong&gt;Volumen y
+brillo&lt;/strong&gt;, &lt;strong&gt;Cambio de preset&lt;/strong&gt;,
+&lt;strong&gt;Automatizaciones&lt;/strong&gt; y &lt;strong&gt;Controlador
+MIDI&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Menús contextuales más claros y ajustes más
+uniformes:&lt;/strong&gt; añadimos iconos intuitivos al menú contextual de la
+barra de menús —donde el icono de entrada se adapta a tu micrófono
+activo— y a los menús del panel, junto con encabezados de subpáginas y
+avisos de funciones más coherentes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tarjeta «Procesamiento de salida» más limpia:&lt;/strong&gt;
+&lt;strong&gt;Calibración de latencia&lt;/strong&gt; y &lt;strong&gt;Preparar el
+procesamiento de audio&lt;/strong&gt; comparten ahora una sola tarjeta
+&lt;strong&gt;Procesamiento de salida&lt;/strong&gt;. La segunda pasa a ser una
+lista bajo demanda en lugar de mostrar todas las salidas de entrada,
+manteniendo fáciles de quitar las salidas sin conexión.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nombres personalizados sincronizados en Sonido del
+sistema:&lt;/strong&gt; el menú &lt;strong&gt;Salida de efectos de sonido&lt;/strong&gt;
+en &lt;strong&gt;Ajustes › Control › Sonido del sistema&lt;/strong&gt; muestra ahora
+los nombres personalizados del panel para reconocer cada dispositivo al
+vuelo, y el icono para quitar dispositivos sin conexión en
+&lt;strong&gt;Protección de audio&lt;/strong&gt; se unifica con el resto de los
+ajustes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Demostración de alineación automática en la guía
+inicial:&lt;/strong&gt; el recorrido de reproducción en varios altavoces del
+primer inicio muestra ahora la alineación automática del retardo.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="correcciones"&gt;Correcciones&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Se corrigió la lentitud cuando algunas pantallas externas dejaban de
+responder a la atenuación por hardware: ahora Tutti detiene rápido los
+reintentos y pasa automáticamente a la atenuación por software.&lt;/li&gt;
+&lt;li&gt;Se corrigió un problema por el que, al volver a conectar ciertos
+dispositivos de audio USB o reiniciar el Mac, &lt;strong&gt;Protección de
+audio&lt;/strong&gt; perdía la prioridad de salida y el bloqueo de
+micrófono.&lt;/li&gt;
+&lt;/ul&gt;
+</description></item>
+        <item>
             <title>2.3.2</title>
             <pubDate>Sun, 20 Dec 2026 20:24:21 +0800</pubDate>
             <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.3.2</link>
@@ -79,7 +925,7 @@ permission isn’t granted).&lt;/li&gt;
 &lt;/ul&gt;
 </description>
             <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.3.2/Tutti-2.3.2.zip" length="16698066" type="application/octet-stream" sparkle:edSignature="P1+K9ylTkXbTZkL7RF56n0rXUy5hYz9a0ExZG9IN2qRbltg0WC1Vye/hMIF43Gv5dDsC9vOJf3DJxOH20HUSAQ==" />
-        <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+            <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;macOS 27.3+
 免权限直接用键盘调音量与亮度&lt;/strong&gt;：不用再折腾&lt;strong&gt;系统与 App
@@ -119,7 +965,8 @@ AU 效果响应更干脆，减少切换后的短暂等待。&lt;/li&gt;
 &lt;li&gt;优化音效暂停时的提示文字，一眼就能分清是因 AirPlay
 或影院模式主动暂停还是遇到故障，不再显示点了也没用的&lt;strong&gt;重试&lt;/strong&gt;按钮（包括未授予&lt;strong&gt;系统音频录制&lt;/strong&gt;权限时）。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+</description>
+            <description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;macOS 27.3+
 免權限直接用鍵盤調音量與亮度&lt;/strong&gt;：不用再設定&lt;strong&gt;覆蓋系統與App防護&lt;/strong&gt;（或&lt;strong&gt;輔助使用&lt;/strong&gt;）權限、不跳出繁瑣授權，選單列也不會一直掛著藍色使用提示，開箱就能用鍵盤調整多喇叭音量與顯示器亮度。macOS
@@ -160,7 +1007,8 @@ AU 效果反應更俐落，減少切換後的短暫等待。&lt;/li&gt;
 &lt;li&gt;改善音效暫停時的提示文字，一眼就能分辨是因 AirPlay
 或劇院模式主動暫停，還是遇到故障，且不再顯示點了也沒用的&lt;strong&gt;重試&lt;/strong&gt;按鈕（包含未授予&lt;strong&gt;系統音訊錄製&lt;/strong&gt;權限時）。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
+</description>
+            <description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;macOS 27.3
 以降では追加権限なしで音量・輝度キーをそのまま操作&lt;/strong&gt;：&lt;strong&gt;システムとアプリの保護の上書き&lt;/strong&gt;（または&lt;strong&gt;アクセシビリティ&lt;/strong&gt;）の許可や煩わしいダイアログは不要になり、メニューバーに青い使用中インジケーターが出続けることもありません。使い始めてすぐ、キーボードで複数スピーカーの音量やディスプレイの明るさを調整できます。macOS
@@ -208,7 +1056,8 @@ Esc キーで自動的に閉じます。&lt;/li&gt;
 &lt;li&gt;エフェクト一時停止時の案内メッセージを分かりやすく整理し、AirPlay
 やシアターモードによる意図的な停止なのかエラーなのかが一目で分かるようにしました。また、押しても解消できない場面（&lt;strong&gt;システムオーディオ録音&lt;/strong&gt;の許可がない場合を含む）では&lt;strong&gt;再試行&lt;/strong&gt;ボタンを表示しないようにしました。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
+</description>
+            <description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;macOS 27.3 이상에서 별도 권한 없이 키보드 음량·밝기 키 바로
 사용&lt;/strong&gt;: &lt;strong&gt;시스템 및 앱 보호 기능 오버라이드&lt;/strong&gt;(또는
@@ -270,7 +1119,8 @@ Tutti로 계속 제어할 수 있습니다(반대도 가능하며, &lt;strong&gt
 권한이 거부된 경우 포함)에서는 &lt;strong&gt;다시 시도&lt;/strong&gt; 버튼을
 숨겼습니다.&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
+</description>
+            <description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Utilisez les touches de volume et de luminosité sans
 autorisation supplémentaire sur macOS 27.3+ :&lt;/strong&gt; plus besoin
@@ -345,7 +1195,8 @@ mode Cinéma) d’un problème, sans afficher un bouton
 &lt;strong&gt;Enregistrement audio du système&lt;/strong&gt; n’est pas
 autorisé).&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
+</description>
+            <description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Lautstärke- und Helligkeitstasten ab macOS 27.3 ohne
 zusätzliche Berechtigung nutzen:&lt;/strong&gt; Kein Einrichten von
@@ -421,7 +1272,8 @@ wirkungslose Schaltfläche &lt;strong&gt;Erneut versuchen&lt;/strong&gt; anzuzei
 (auch wenn &lt;strong&gt;Systemaudioaufnahme&lt;/strong&gt; nicht erteilt
 wurde).&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
+</description>
+            <description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Usa i tasti volume e luminosità senza autorizzazioni extra
 su macOS 27.3+:&lt;/strong&gt; non serve più concedere &lt;strong&gt;Ignora
@@ -493,7 +1345,8 @@ Cinema) o di un errore, nascondendo il pulsante &lt;strong&gt;Riprova&lt;/strong
 quando cliccarlo non servirebbe (anche quando manca il permesso
 &lt;strong&gt;Registrazione audio di sistema&lt;/strong&gt;).&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
+</description>
+            <description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Usa las teclas de volumen y brillo sin permisos adicionales
 en macOS 27.3+:&lt;/strong&gt; ya no hace falta activar &lt;strong&gt;Anulación de
@@ -566,7 +1419,8 @@ Cine) o por un fallo, ocultando el botón &lt;strong&gt;Reintentar&lt;/strong&gt
 cuando pulsarlo no ayuda (incluido cuando falta el permiso de
 &lt;strong&gt;Grabación del audio del sistema&lt;/strong&gt;).&lt;/li&gt;
 &lt;/ul&gt;
-</description></item>
+</description>
+        </item>
         <item>
             <title>2.3.1</title>
             <pubDate>Thu, 17 Dec 2026 19:30:52 +0800</pubDate>
@@ -1370,742 +2224,6 @@ seguridad al actualizar &lt;strong&gt;Sparkle&lt;/strong&gt; a la versión
 &lt;strong&gt;2.11.0&lt;/strong&gt;. También se corrige un problema por el que la
 ventana de actualización podía no activarse en primer plano al abrirla
 desde la barra de menús (NSStatusItem).&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-        </item>
-        <item>
-            <title>2.3.0</title>
-            <pubDate>Tue, 15 Dec 2026 10:46:21 +0800</pubDate>
-            <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.3.0</link>
-            <sparkle:version>45</sparkle:version>
-            <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description>&lt;h2 id="added"&gt;Added&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay &amp;amp; HomePod:&lt;/strong&gt; Discover and stream to
-HomePod, HomePod stereo pairs, Apple TV, and home theater groups over
-your local network without a virtual audio driver (requires AirPlay
-2–compatible devices, macOS 14.4 or later, and Local Network + System
-Audio Recording permissions). Play solo or simultaneously with local
-speakers with automatic hardware latency alignment, or send individual
-apps to HomePod or AirPlay speakers with App Route. Swap stereo-pair
-left/right channels without reconnecting, pair standalone Apple TVs with
-a 4-digit PIN, include AirPlay speakers in Presets, and automatically
-resume selected HomePods after launch or sleep/wake (standalone Apple
-TVs require explicit selection so your TV isn’t woken unexpectedly).
-Selecting speakers in Tutti unlocks simultaneous multi-device playback,
-App Route, and Pro output effects; switching from macOS Control Center
-uses Apple’s low-latency single-device native path, and Tutti yields
-automatically. AirPlay playback, simultaneous multi-device playback,
-automatic latency alignment, and stereo-pair L/R swap are free; output
-EQ, Audio Units, manual output delay, balance, iPhone Remote, and
-Presets are part of Tutti Pro. AirPlay outputs in Tutti support the full
-output EQ and Audio Unit chain; while main output plays simultaneously
-to AirPlay and local speakers, output EQ and Audio Units on the local
-mirror are temporarily paused. Real-time streaming adds roughly 250–400
-ms of buffer latency, making it ideal for music, podcasts, and
-background audio.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay &amp;amp; HomePod control in Tutti Remote:&lt;/strong&gt; Pair
-with &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt; on iOS to select or deselect
-HomePod and AirPlay speakers, adjust volume and mute, and cancel a
-pending Apple TV pairing request from your iPhone or iPad (the 4-digit
-Apple TV code is still entered on your Mac).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Saved default microphone and full 4-section Preset
-editing:&lt;/strong&gt; Creating or overwriting a Preset now saves the current
-system default microphone automatically (applying switches the device
-without overwriting input gain or mute; legacy Presets leave your
-microphone unchanged). A dedicated Preset content editor lets you
-inspect and edit all four sections—&lt;strong&gt;Outputs, Input, Displays, and
-Apps&lt;/strong&gt;—with instant saving, shared undo, and no interruption to
-live playback.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Multi-app MIDI mappings:&lt;/strong&gt; Bind a single MIDI fader,
-knob, or button to multiple apps at once with synchronized volume,
-relative stepping, unified mute toggling, clearer &lt;strong&gt;Mute Multiple
-Apps…&lt;/strong&gt; labels, and a summary HUD.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Merry Christmas:&lt;/strong&gt; Added gentle winter snow and
-rotating holiday characters to the menu panel header. Enabled
-automatically from December 15 through January 5, or switch anytime
-between &lt;strong&gt;Auto (Seasonal)&lt;/strong&gt;, &lt;strong&gt;Christmas
-Snow&lt;/strong&gt;, and &lt;strong&gt;Off&lt;/strong&gt; in &lt;strong&gt;Settings › Appearance
-› Interface Effect&lt;/strong&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="changed"&gt;Changed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;External playback transport resolution and stacked
-adjustment HUD:&lt;/strong&gt; Playback transport commands (play/pause, next,
-previous) from MIDI, iPhone Remote, Stream Deck, and CLI &amp;amp; MCP are
-now decoupled from Now Playing display arbitration—controlling an active
-music source first and falling back cleanly to system media keys when a
-browser or another app is playing. Adjusting multiple volumes,
-brightness levels, inputs, or apps at once now stacks up to 4 live rows
-in the on-screen HUD.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Unified Mac typography and refined menu panel
-alignment:&lt;/strong&gt; Standardized typography across the Mac app, aligned
-right-side status indicators and action buttons to a consistent grid
-while keeping display actions inside card bounds, and preserved rounded
-card corners and Presets card width during menu folds — thanks to
-Francis.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Snappier Audio Unit picker dismissal:&lt;/strong&gt; Separated
-picker dismissal from Audio Unit insertion so the effect picker closes
-immediately when you add an effect.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="fixed"&gt;Fixed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Fixed local output level mismatches and startup echo when playing
-local speakers alongside AirPlay speakers in Tutti; hardened non-EQ
-steady-stream buffering against burst writes and sender catch-up
-underruns with expanded stream diagnostics.&lt;/li&gt;
-&lt;li&gt;Multichannel App Routes now prefer verified native stream capture to
-preserve playback levels without mixdown attenuation.&lt;/li&gt;
-&lt;li&gt;When macOS native AirPlay is active from Control Center, Tutti now
-keeps the active system AirPlay output visible in the list (hiding it
-when idle and omitting inapplicable output-effect badges) while yielding
-Tutti’s AirPlay session cleanly.&lt;/li&gt;
-&lt;li&gt;Fixed a crash in the onboarding Presets demo.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.3.0/Tutti-2.3.0.zip" length="16236928" type="application/octet-stream" sparkle:edSignature="j9gf6yGinLkkU7okMTRkxya1WS1J2oyN/loNqo2sGJZB1AGNH9NseGtIfi6LXaNJxkFMw1oOX/uUY9UR3KalDw==" />
-            <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay 与 HomePod&lt;/strong&gt;：在 macOS 14.4
-或更高版本上，无需虚拟声卡或额外插件，即可直接发现并连接到局域网内的
-HomePod、HomePod 立体声对、Apple TV 与家庭影院（需支持 AirPlay 2
-的设备，并授予「本地网络」与「系统音频录制」权限）。可单独播放或与本地扬声器同步播放并自动对齐硬件延迟，也可通过应用路由将单个应用推送到
-HomePod 或 AirPlay 扬声器；支持立体声对左右声道互换、Apple TV
-四位验证码配对、纳入预设，以及重启或休眠唤醒后自动恢复已选 HomePod（独立
-Apple TV 需手动重选以免误唤醒电视）。在 Tutti
-中勾选可启用多设备同播、应用路由与 Pro 输出效果；若从 macOS
-控制中心切换系统声音，则会走低延迟的单设备原生通道，Tutti
-会自动让位。AirPlay
-播放、多设备同播、自动延迟对齐与立体声对声道互换均免费开放；输出均衡器、Audio
-Unit、输出延迟、左右平衡、iPhone 遥控与预设属于 Tutti Pro。在 Tutti
-中使用 AirPlay 时支持完整的输出均衡器与 Audio Unit；当主输出同时包含
-AirPlay 与本地扬声器时，本地镜像的输出均衡器与 Audio Unit
-会暂时暂停。实时推流存在约 250–400 ms
-缓冲，适合音乐、播客和背景音频。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Tutti Remote 支持 AirPlay 与 HomePod 控制&lt;/strong&gt;：搭配 iOS
-端 &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt;，可在 iPhone 或 iPad
-上直接勾选和取消勾选 HomePod 与 AirPlay 扬声器、调节音量与静音，并在
-Apple TV 等待配对时远程取消连接（四位验证码仍在 Mac 上输入）。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;预设记住默认麦克风与全四类内容编辑&lt;/strong&gt;：新建或覆盖预设时自动保存当前系统默认麦克风（应用时只切换设备，不改动输入增益或静音状态；旧预设保持不改当前麦克风）。新增独立的预设内容编辑器，可直接查看并修改预设内的&lt;strong&gt;输出、输入、显示器、应用&lt;/strong&gt;四类配置，即时保存并支持统一撤销，不打断当前播放。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;MIDI 多应用映射&lt;/strong&gt;：单条 MIDI
-旋钮、推子或按钮映射现可同时控制多个应用，支持音量同步、相对步进与统一静音切换，并为多应用静音按钮提供清晰的「静音多个应用…」标签与汇总提示。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;圣诞节快乐&lt;/strong&gt;：为菜单面板顶部加入轻柔的冬日飘雪与轮换角色彩蛋。12
-月 15 日至次年 1 月 5 日期间自动启用，也可在 &lt;strong&gt;设置 › 外观 ›
-界面特效&lt;/strong&gt;
-中随时切换为「自动（节日）」「圣诞白雪」或「关闭」。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="变更"&gt;变更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;外部播放控制目标解析与叠加调整
-HUD&lt;/strong&gt;：外部控制器（MIDI、iPhone 遥控、Stream Deck、CLI &amp;amp;
-MCP）的播放/暂停与切歌不再受「正在播放」卡片展示仲裁限制——优先控制正在播放的音乐源，当浏览器或其他应用发声或无在播音乐源时通过系统媒体键兜底。同时调节多个音量、亮度、麦克风或应用音量时，屏幕提示
-HUD 最多叠加显示 4 行，状态更一目了然。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;主面板排版与布局网格优化&lt;/strong&gt;：统一 Mac
-端字体层级与视觉比例；对齐菜单栏面板右侧状态指示与操作按钮网格，并确保显示器展开操作严格保持在卡片边界内；折叠菜单与预设卡片时保持圆角完整、卡片宽度稳定。（感谢用户
-Francis）&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Audio Unit
-效果选择器响应提速&lt;/strong&gt;：将选择器关闭与效果节点插入解耦，添加 Audio
-Unit 效果时的关闭反馈更顺滑。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修复"&gt;修复&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;修复在 Tutti 中同时播放 AirPlay
-扬声器与本地多设备时的电平一致性偏差与启动瞬时回声问题；优化非 EQ
-路径下的突发写入与发送端追赶缓冲，防止播放欠载卡顿并增强流状态诊断。&lt;/li&gt;
-&lt;li&gt;多声道应用路由优先采用经验证的原生捕获路径，避免混缩电平衰减。&lt;/li&gt;
-&lt;li&gt;从系统控制中心切到 macOS 原生 AirPlay 时，Tutti
-输出列表会保持显示当前活跃的系统 AirPlay
-项（闲置时自动隐藏，且不误显示输出效果角标），并自动让出 Tutti 的
-AirPlay 会话以避免冲突。&lt;/li&gt;
-&lt;li&gt;修复新手引导中「预设」演示环节可能发生崩溃的问题。&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay 與 HomePod&lt;/strong&gt;：在 macOS 14.4
-或以上版本上，無需虛擬音效卡或額外外掛，即可直接探索並連線區域網路內的
-HomePod、HomePod 立體聲配對、Apple TV 與家庭劇院（需支援 AirPlay 2
-的裝置，並授予「區域網路」與「系統音訊錄製」權限）。可單獨播放或與本機揚聲器同步播放並自動對齊硬體延遲，也可透過
-App 路由將單一 App 推送至 HomePod 或 AirPlay
-揚聲器；支援立體聲配對左右聲道互換、Apple TV
-四位數驗證碼配對、納入預設，以及重新啟動或休眠喚醒後自動恢復已選
-HomePod（獨立 Apple TV 需手動重選以免誤喚醒電視）。在 Tutti
-中勾選可啟用多裝置同播、App 路由與 Pro 輸出效果；若從 macOS
-控制中心切換系統聲音，則會走低延遲的單裝置原生通道，Tutti
-會自動讓位。AirPlay
-播放、多裝置同播、自動延遲對齊與立體聲配對聲道互換均免費開放；輸出等化器、Audio
-Unit、輸出延遲、左右平衡、iPhone 遙控與預設屬於 Tutti Pro。在 Tutti
-中使用 AirPlay 時支援完整的輸出等化器與 Audio Unit；當主輸出同時包含
-AirPlay 與本機揚聲器時，本機鏡像的輸出等化器與 Audio Unit
-會暫時暫停。即時串流存在約 250–400 ms 緩衝，適合音樂、Podcast
-與背景音訊。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Tutti Remote 支援 AirPlay 與 HomePod 控制&lt;/strong&gt;：搭配 iOS
-端 &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt;，可在 iPhone 或 iPad
-上直接勾選與取消勾選 HomePod 與 AirPlay 揚聲器、調整音量與靜音，並在
-Apple TV 等待配對時遠端取消連線（四位數驗證碼仍在 Mac 上輸入）。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;預設記住預設麥克風與全四類內容編輯&lt;/strong&gt;：新建或覆寫預設時自動儲存目前系統預設麥克風（套用時僅切換裝置，不改動輸入增益或靜音狀態；舊預設維持不更動目前麥克風）。新增獨立的預設內容編輯器，可直接檢視並修改預設內的&lt;strong&gt;輸出、輸入、顯示器、App&lt;/strong&gt;四類設定，即時儲存並支援統一還原，不中斷目前播放。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;MIDI 多應用程式對應&lt;/strong&gt;：單條 MIDI
-旋鈕、推桿或按鈕對應現可同時控制多個
-App，支援音量同步、相對步進與統一靜音切換，並為多 App
-靜音按鈕提供清晰的「靜音多個應用程式…」標籤與彙總提示。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;聖誕節快樂&lt;/strong&gt;：為選單面板頂部加入輕柔的冬日飄雪與輪換角色彩蛋。12
-月 15 日至隔年 1 月 5 日期間自動啟用，也可在 &lt;strong&gt;設定 › 外觀 ›
-介面特效&lt;/strong&gt;
-中隨時切換為「自動（節日）」「聖誕白雪」或「關閉」。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="變更"&gt;變更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;外部播放控制目標解析與疊加調整
-HUD&lt;/strong&gt;：外部控制器（MIDI、iPhone 遙控、Stream Deck、CLI &amp;amp;
-MCP）的播放／暫停與切歌不再受「正在播放」卡片顯示仲裁限制——優先控制正在播放的音樂來源，當瀏覽器或其他
-App
-發聲或無在播音樂來源時透過系統媒體鍵補位。同時調整多項音量、亮度、麥克風或
-App 音量時，螢幕提示 HUD 最多疊加顯示 4 列，狀態更一目了然。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;主面板排版與版面格線最佳化&lt;/strong&gt;：統一 Mac
-端字體層級與視覺比例；對齊選單列面板右側狀態指示與操作按鈕格線，並確保顯示器展開操作維持在卡片邊界內；摺疊選單與預設卡片時保持圓角完整、卡片寬度穩定。（感謝使用者
-Francis）&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Audio Unit
-效果選擇器回應提速&lt;/strong&gt;：將選擇器關閉與效果節點插入解耦，加入 Audio
-Unit 效果時的關閉回饋更俐落流暢。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修復"&gt;修復&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;修復在 Tutti 中同時播放 AirPlay
-揚聲器與本機多裝置時的電平一致性偏差與啟動瞬時回音問題；最佳化非 EQ
-路徑下的突發寫入與傳送端追趕緩衝，防止播放欠載卡頓並強化串流狀態診斷。&lt;/li&gt;
-&lt;li&gt;多聲道 App 路由優先採用經驗證的原生擷取路徑，避免混縮電平衰減。&lt;/li&gt;
-&lt;li&gt;從系統控制中心切至 macOS 原生 AirPlay 時，Tutti
-輸出列表會保持顯示目前啟用的系統 AirPlay
-項目（閒置時自動隱藏，且不誤顯示輸出效果角標），並自動讓出 Tutti 的
-AirPlay 工作階段以避免衝突。&lt;/li&gt;
-&lt;li&gt;修復新手導覽中「預設」示範環節可能發生當機的問題。&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay と HomePod：&lt;/strong&gt;
-仮想オーディオドライバなしで、ローカルネットワーク上の HomePod、HomePod
-ステレオペア、Apple TV、ホームシアターを検出して再生できます（AirPlay 2
-対応デバイス、macOS 14.4
-以降、「ローカルネットワーク」と「システムオーディオ録音」の権限が必要です）。単独再生はもちろん、ハードウェア遅延を自動補正したローカルスピーカーとの同時再生や、アプリルーティングによるアプリ単位の
-HomePod／AirPlay 送信にも対応。ステレオペアの左右チャンネル入替、Apple
-TV の 4 桁 PIN
-ペアリング、プリセット保存、起動・スリープ復帰時の選択済み HomePod
-自動再接続をサポートします（テレビの意図しない起動を防ぐため、単体 Apple
-TV は手動で再選択します）。Tutti
-内で選ぶとマルチデバイス同時再生・アプリルーティング・Pro
-出力エフェクトが利用でき、macOS
-コントロールセンターから切り替えた場合は低遅延の単体ネイティブ経路が優先され、Tutti
-は自動で譲ります。AirPlay
-再生、同時再生、自動遅延補正、ステレオペア左右入替は無料です。出力イコライザ、Audio
-Unit、出力遅延、左右バランス、iPhone リモート、プリセットは Tutti Pro
-に含まれます。Tutti の AirPlay 出力は出力イコライザと Audio Unit
-に対応しており、メイン出力でローカルスピーカーと同時再生している間はローカルミラー側の出力イコライザと
-Audio Unit が一時停止します。リアルタイム配信には約 250〜400 ms
-のバッファ遅延があるため、音楽やポッドキャスト、BGM
-の再生に適しています。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Tutti Remote からの AirPlay と HomePod 操作：&lt;/strong&gt; iOS
-版 &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt; と組み合わせることで、iPhone や
-iPad から HomePod や AirPlay
-スピーカーの選択・解除、音量・ミュート操作、ペアリング待機中の Apple TV
-接続キャンセルが行えます（4 桁コードの入力は引き続き Mac
-側で行います）。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;プリセットのデフォルトマイク記憶と全 4
-項目の内容編集：&lt;/strong&gt;
-プリセットの作成・上書き時に現在のシステムデフォルトマイクを自動保存します（適用時はマイク入力ゲインやミュート状態を変更せず、従来のプリセットは現在のマイクを維持します）。専用のプリセット内容エディタを追加し、再生を途切れさせることなく
-&lt;strong&gt;出力・入力・ディスプレイ・アプリ&lt;/strong&gt; の 4
-項目すべてを直接確認・編集でき、即時保存と取り消しに対応しました。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;MIDI の複数アプリ同時マッピング：&lt;/strong&gt; 1 つの MIDI
-フェーダー、ノブ、ボタンに複数のアプリをまとめて割り当てられるようになり、音量同期、相対ステップ調整、一括ミュート切替に対応しました。複数アプリ用ミュートボタンには分かりやすい「複数のアプリを消音…」ラベルと集約
-HUD を表示します。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;メリークリスマス：&lt;/strong&gt;
-メニューパネルの上部に、やさしい冬の雪と入れ替わるホリデーキャラクターの小さな演出を追加しました。12
-月 15 日〜1 月 5 日の間は自動で有効になり、&lt;strong&gt;設定 › 外観 ›
-インターフェイスエフェクト&lt;/strong&gt;
-からいつでも「自動（季節限定）」「クリスマススノー」「オフ」を切り替えられます。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="変更"&gt;変更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;外部再生コントロールの対象判定とスタック表示 HUD：&lt;/strong&gt;
-MIDI、iPhone リモート、Stream Deck、CLI &amp;amp; MCP
-からの再生／一時停止・曲送りの対象判定を「再生中」カードの表示判定から分離しました。再生中の音楽アプリを優先し、ブラウザや別アプリが鳴っているときや再生中の音楽アプリがないときはシステムメディアキーへ自然にフォールバックします。音量、明るさ、マイク、アプリ音量を同時に操作した際は、画面
-HUD に最大 4 行まで重ねて表示されます。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Mac アプリのタイポグラフィ統一とパネル整列の改善：&lt;/strong&gt;
-Mac
-アプリ全体のフォント階層と視認性を統一し、メニューパネル右側のステータス表示とボタンの配置グリッドを整えました。ディスプレイ操作項目がカード枠内に収まるように調整し、折りたたみアニメーション中もカードの角丸とプリセットカードの幅を安定維持します。（Francis
-さんに感謝）&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Audio Unit ピッカーの応答性を高速化：&lt;/strong&gt;
-ピッカーを閉じる処理と Audio Unit
-の挿入処理を分離し、エフェクト追加時にピッカーが素早く閉じるようになりました。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修正"&gt;修正&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Tutti で AirPlay
-スピーカーと複数のローカルデバイスを同時再生する際に起きていた音量レベルのずれと開始時の一瞬のエコーを修正しました。EQ
-未使用経路でのバースト書き込みや送信追従時のバッファ処理も強化し、音切れ（アンダーラン）を防ぎつつストリーム診断情報を拡充しました。&lt;/li&gt;
-&lt;li&gt;マルチチャンネルのアプリルーティングで検証済みのネイティブキャプチャを優先し、ミックスダウンによるレベル低下を防ぎます。&lt;/li&gt;
-&lt;li&gt;macOS コントロールセンターからシステム標準の AirPlay
-に切り替えた際、有効なシステム AirPlay
-出力をリストに表示し続け（未使用時は非表示、対象外の出力エフェクトバッジも非表示）、競合を避けるため
-Tutti の AirPlay セッションを安全に譲るようにしました。&lt;/li&gt;
-&lt;li&gt;オンボーディングのプリセットデモでクラッシュする場合がある問題を修正しました。&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay 및 HomePod:&lt;/strong&gt; 가상 오디오 드라이버 없이 같은
-로컬 네트워크의 HomePod, HomePod 스테레오 쌍, Apple TV, 홈 시어터를 찾아
-재생할 수 있습니다(AirPlay 2 지원 기기, macOS 14.4 이상, ‘로컬 네트워크’
-및 ‘시스템 오디오 녹음’ 권한 필요). 단독 재생은 물론 자동 하드웨어 지연
-정렬로 로컬 스피커와 동시 재생하거나 앱 라우팅으로 특정 앱만
-HomePod·AirPlay 스피커로 보낼 수 있습니다. 스테레오 쌍 좌우 채널
-맞바꾸기, Apple TV 4자리 PIN 페어링, 프리셋 저장, 앱 실행 및 잠자기 해제
-시 선택한 HomePod 자동 복원을 지원합니다(TV가 의도치 않게 켜지지 않도록
-단독 Apple TV는 직접 다시 선택해야 합니다). Tutti에서 선택하면 다중 기기
-동시 재생, 앱 라우팅, Pro 출력 효과를 함께 쓸 수 있으며, macOS 제어
-센터에서 전환하면 저지연 단일 기기 기본 경로로 동작하고 Tutti는 자동으로
-양보합니다. AirPlay 재생, 다중 기기 동시 재생, 자동 지연 정렬, 스테레오
-쌍 좌우 전환은 무료이며 출력 이퀄라이저, Audio Unit, 출력 지연, 좌우
-밸런스, iPhone 리모트, 프리셋은 Tutti Pro에 포함됩니다. Tutti의 AirPlay
-출력은 출력 이퀄라이저와 Audio Unit을 모두 지원하며, 메인 출력에서
-AirPlay와 로컬 스피커를 함께 재생하는 동안에는 로컬 미러의 출력
-이퀄라이저와 Audio Unit이 일시 중지됩니다. 실시간 스트리밍에는 약
-250–400 ms의 버퍼 지연이 있어 음악, 팟캐스트, 배경 오디오에
-적합합니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Tutti Remote에서 AirPlay 및 HomePod 제어:&lt;/strong&gt; iOS용
-&lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt;과 함께 사용하면 iPhone이나 iPad에서
-HomePod 및 AirPlay 스피커를 선택·해제하고 음량과 음소거를 조절할 수
-있으며, 페어링 대기 중인 Apple TV 연결도 원격으로 취소할 수
-있습니다(4자리 코드는 계속 Mac에서 입력합니다).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;프리셋 기본 마이크 저장 및 4개 영역 전체 편집:&lt;/strong&gt;
-프리셋을 새로 만들거나 덮어쓸 때 현재 시스템 기본 마이크가 자동으로
-저장됩니다(적용 시 입력 게인이나 음소거 상태는 건드리지 않으며, 기존
-프리셋은 현재 마이크를 유지합니다). 전용 프리셋 내용 편집기에서
-&lt;strong&gt;출력, 입력, 디스플레이, 앱&lt;/strong&gt; 네 가지 구성을 모두 확인하고
-바로 수정할 수 있으며, 재생을 끊지 않고 즉시 저장과 통합 실행 취소를
-지원합니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;MIDI 다중 앱 매핑:&lt;/strong&gt; 하나의 MIDI 페이더, 노브 또는
-버튼에 여러 앱을 한꺼번에 매핑해 음량 동기화, 상대 단계 조절, 일괄
-음소거 전환을 할 수 있습니다. 다중 앱 음소거 버튼에는 명확한 ‘여러 앱
-음소거…’ 레이블과 요약 HUD를 제공합니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;메리 크리스마스:&lt;/strong&gt; 메뉴 패널 상단에 잔잔한 겨울 눈과
-번갈아 등장하는 홀리데이 캐릭터 이스터 에그를 추가했습니다. 12월
-15일부터 다음 해 1월 5일까지 자동으로 켜지며, &lt;strong&gt;설정 › 모양 ›
-인터페이스 효과&lt;/strong&gt;에서 언제든 ‘자동(시즌)’, ‘크리스마스 눈’,
-‘끔’으로 전환할 수 있습니다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="변경-사항"&gt;변경 사항&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;외부 재생 제어 대상 판별 및 스택형 조절 HUD:&lt;/strong&gt; MIDI,
-iPhone 리모트, Stream Deck, CLI &amp;amp; MCP의 재생/일시 정지 및 트랙 이동
-명령을 ‘지금 재생 중’ 카드 표시 기준과 분리했습니다. 재생 중인 음악
-소스를 우선 제어하고 브라우저 등 다른 앱이 재생 중이거나 재생 중인 음악
-앱이 없을 때는 시스템 미디어 키로 자연스럽게 폴백합니다. 여러 음량,
-밝기, 마이크, 앱 음량을 동시에 조절할 때 화면 HUD가 최대 4행까지 겹쳐
-표시됩니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Mac 앱 타이포그래피 통일 및 메뉴 패널 정렬 개선:&lt;/strong&gt;
-Mac 앱 전반의 글꼴 위계를 통일하고, 메뉴 막대 패널 오른쪽의 상태 표시와
-동작 버튼 정렬 그리드를 다듬어 디스플레이 동작이 카드 경계 안에 깔끔하게
-유지되도록 했습니다. 메뉴와 프리셋 카드를 접을 때도 둥근 모서리와 카드
-너비가 안정적으로 유지됩니다. (Francis 님께 감사드립니다)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Audio Unit 선택기 반응 속도 개선:&lt;/strong&gt; 선택기 닫힘과
-Audio Unit 추가 처리를 분리해 효과를 고르는 즉시 선택기가 빠르게
-닫힙니다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="수정-사항"&gt;수정 사항&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Tutti에서 AirPlay 스피커와 여러 로컬 기기를 함께 재생할 때 발생하던
-음량 레벨 불일치와 시작 직후 짧은 에코를 수정했습니다. EQ 미사용 경로의
-버스트 쓰기와 송신 따라잡기 버퍼를 개선해 끊김(언더런)을 방지하고 스트림
-진단 정보를 보강했습니다.&lt;/li&gt;
-&lt;li&gt;멀티채널 앱 라우팅에서 검증된 네이티브 스트림 캡처를 우선 사용해
-믹스다운으로 인한 음량 감쇠를 방지합니다.&lt;/li&gt;
-&lt;li&gt;macOS 제어 센터에서 시스템 기본 AirPlay로 전환하면 활성화된 시스템
-AirPlay 항목을 Tutti 출력 목록에 계속 표시하고(비활성 시 숨김, 해당 없는
-출력 효과 배지 제외) 충돌이 없도록 Tutti의 AirPlay 세션을 깔끔하게
-양보합니다.&lt;/li&gt;
-&lt;li&gt;온보딩의 프리셋 데모에서 충돌이 발생할 수 있던 문제를
-수정했습니다.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay et HomePod :&lt;/strong&gt; Détectez et diffusez vers vos
-HomePod, paires stéréo HomePod, Apple TV et ensembles Home Cinéma sur le
-réseau local sans pilote audio virtuel (appareils compatibles AirPlay 2,
-macOS 14.4 ou ultérieur, et autorisations &lt;strong&gt;Réseau local&lt;/strong&gt;
-et &lt;strong&gt;Enregistrement de l’audio système&lt;/strong&gt; requis). Jouez
-uniquement en AirPlay ou simultanément avec des haut-parleurs locaux
-grâce à l’alignement automatique de la latence matérielle, ou envoyez
-une app donnée vers un HomePod ou un haut-parleur AirPlay grâce au
-routage par app. Inversez les canaux gauche/droite d’une paire stéréo
-sans reconnexion, jumelez une Apple TV autonome via code PIN à 4
-chiffres, incluez vos haut-parleurs AirPlay dans les préréglages et
-rétablissez automatiquement les HomePod sélectionnés au lancement ou au
-réveil (les Apple TV autonomes demandent une sélection explicite pour
-éviter d’allumer le téléviseur par erreur). Sélectionner des
-haut-parleurs dans Tutti active la lecture simultanée multi-appareils,
-le routage par app et les effets de sortie Pro ; basculer depuis le
-Centre de contrôle de macOS utilise le canal natif mono-appareil à
-faible latence d’Apple et Tutti cède automatiquement la main. La lecture
-AirPlay, la lecture simultanée multi-appareils, l’alignement automatique
-de la latence et l’inversion G/D des paires stéréo sont gratuits ;
-l’égaliseur de sortie, les Audio Units, le délai manuel, la balance, la
-télécommande iPhone et les préréglages font partie de Tutti Pro. Les
-sorties AirPlay dans Tutti prennent en charge l’égaliseur de sortie et
-les Audio Units ; lorsque la sortie principale combine AirPlay et des
-haut-parleurs locaux, l’égaliseur de sortie et les Audio Units du miroir
-local sont temporairement mis en pause. La diffusion temps réel ajoute
-environ 250–400 ms de tampon, idéale pour la musique, les podcasts et
-l’audio d’ambiance.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Contrôle AirPlay et HomePod dans Tutti Remote :&lt;/strong&gt;
-Avec &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt; sur iOS, sélectionnez ou
-désélectionnez vos HomePod et haut-parleurs AirPlay, réglez leur volume
-ou coupez le son depuis votre iPhone ou iPad, et annulez une connexion
-Apple TV en attente (le code à 4 chiffres reste saisi sur le Mac).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Microphone par défaut mémorisé et édition complète des
-préréglages :&lt;/strong&gt; La création ou le remplacement d’un préréglage
-enregistre désormais automatiquement le microphone système par défaut
-(sans modifier le gain ni la sourdine lors de l’application ; les
-anciens préréglages laissent votre microphone inchangé). Un éditeur
-dédié permet de consulter et modifier directement les quatre sections
-d’un préréglage — &lt;strong&gt;Sorties, Entrée, Écrans et Apps&lt;/strong&gt; —
-avec enregistrement instantané, annulation unifiée et sans interrompre
-la lecture.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Associations MIDI multi-apps :&lt;/strong&gt; Associez un même
-fader, potentiomètre ou bouton MIDI à plusieurs apps simultanément avec
-synchronisation du volume, pas relatifs, mise en sourdine groupée,
-libellés &lt;strong&gt;Couper le son de plusieurs apps…&lt;/strong&gt; plus clairs
-et résumé HUD.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Joyeux Noël :&lt;/strong&gt; Ajout d’une douce neige d’hiver et de
-personnages de fête en rotation en haut du panneau de la barre des
-menus. Activé automatiquement du 15 décembre au 5 janvier, ou modifiable
-à tout moment entre &lt;strong&gt;Automatique (saisonnier)&lt;/strong&gt;,
-&lt;strong&gt;Neige de Noël&lt;/strong&gt; et &lt;strong&gt;Désactivé&lt;/strong&gt; dans
-&lt;strong&gt;Réglages › Apparence › Effet d’interface&lt;/strong&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="modifications"&gt;Modifications&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Résolution des commandes de lecture externes et HUD empilé
-:&lt;/strong&gt; Les commandes lecture/pause et changement de piste depuis
-MIDI, iPhone Remote, Stream Deck et CLI &amp;amp; MCP sont désormais
-découplées de l’arbitrage d’affichage de la carte &lt;strong&gt;À
-l’écoute&lt;/strong&gt; : la source musicale active reste prioritaire, avec
-repli naturel sur les touches multimédias système lorsqu’un navigateur
-ou une autre app lit de l’audio. Lorsque vous ajustez plusieurs volumes,
-luminosités, entrées ou apps en même temps, le HUD à l’écran empile
-jusqu’à 4 lignes en direct.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Typographie Mac unifiée et alignement affiné du panneau
-:&lt;/strong&gt; Hiérarchie typographique harmonisée sur tout le Mac,
-indicateurs d’état et boutons de droite alignés sur une grille cohérente
-tout en gardant les actions d’affichage dans les limites de la carte,
-avec coins arrondis et largeur de la carte &lt;strong&gt;Préréglages&lt;/strong&gt;
-préservés lors du repliage — merci à Francis.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Fermeture plus réactive du sélecteur d’Audio Units
-:&lt;/strong&gt; La fermeture du sélecteur est désormais dissociée de
-l’insertion de l’Audio Unit pour une fermeture immédiate lors de l’ajout
-d’un effet.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="corrections"&gt;Corrections&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Correction des écarts de niveau local et de l’écho bref au démarrage
-lors de la lecture simultanée de haut-parleurs locaux et AirPlay dans
-Tutti ; renforcement du tampon en flux continu hors EQ contre les
-écritures par rafales et les décrochages de rattrapage, avec diagnostics
-enrichis.&lt;/li&gt;
-&lt;li&gt;Le routage d’apps multicanal privilégie désormais la capture native
-vérifiée afin de préserver les niveaux sans atténuation de mixage.&lt;/li&gt;
-&lt;li&gt;Lorsque l’AirPlay natif de macOS est actif depuis le Centre de
-contrôle, Tutti garde désormais la sortie AirPlay système visible dans
-la liste (masquée lorsqu’elle est inactive, sans badges d’effets non
-applicables) tout en cédant proprement sa session AirPlay.&lt;/li&gt;
-&lt;li&gt;Correction d’un plantage dans la démonstration des préréglages de
-l’écran d’accueil.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay &amp;amp; HomePod:&lt;/strong&gt; Entdecke und streame ohne
-virtuellen Audiotreiber an HomePod, HomePod-Stereopaare, Apple TV und
-Heimkino-Gruppen im lokalen Netzwerk (erfordert AirPlay 2-kompatible
-Geräte, macOS 14.4 oder neuer sowie die Berechtigungen &lt;strong&gt;Lokales
-Netzwerk&lt;/strong&gt; und &lt;strong&gt;Systemaudioaufnahme&lt;/strong&gt;). Spiele
-allein oder gleichzeitig mit lokalen Lautsprechern inklusive
-automatischer Hardware-Latenzanpassung, oder leite einzelne Apps per
-App-Routing an HomePod oder AirPlay-Lautsprecher weiter. Tausche
-Links/Rechts bei Stereopaaren ohne erneute Verbindung, kopple
-eigenständige Apple TVs per 4-stelligem PIN, speichere
-AirPlay-Lautsprecher in Presets und stelle ausgewählte HomePods beim
-Start oder Aufwachen automatisch wieder her (eigenständige Apple TVs
-werden zur Vermeidung unbeabsichtigten Einschaltens erst nach
-ausdrücklicher Auswahl verbunden). Die Auswahl in Tutti schaltet
-gleichzeitige Wiedergabe auf mehreren Geräten, App-Routing und
-Pro-Ausgabe-Effekte frei; ein Wechsel über das macOS-Kontrollzentrum
-nutzt Apples nativen Einzelgerät-Kanal mit geringer Latenz, und Tutti
-tritt automatisch zurück. AirPlay-Wiedergabe, gleichzeitige Wiedergabe,
-automatische Latenzanpassung und L/R-Tausch für Stereopaare sind
-kostenlos; Ausgabe-EQ, Audio Units, manuelle Ausgabeverzögerung,
-Balance, iPhone-Fernbedienung und Presets gehören zu Tutti Pro.
-AirPlay-Ausgaben in Tutti unterstützen den vollständigen Ausgabe-EQ und
-Audio Units; während die Hauptausgabe gleichzeitig über AirPlay und
-lokale Lautsprecher läuft, werden Ausgabe-EQ und Audio Units auf dem
-lokalen Spiegel vorübergehend pausiert. Echtzeit-Streaming bringt rund
-250–400 ms Pufferlatenz mit und eignet sich für Musik, Podcasts und
-Hintergrundaudio.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay &amp;amp; HomePod-Steuerung in Tutti Remote:&lt;/strong&gt; In
-Verbindung mit &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt; für iOS lassen sich
-HomePod- und AirPlay-Lautsprecher auf iPhone oder iPad auswählen und
-abwählen, in Lautstärke und Stummschaltung regeln sowie ausstehende
-Apple TV-Verbindungen abbrechen (der vierstellige Code wird weiterhin am
-Mac eingegeben).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Standardmikrofon in Presets und vollständige Bearbeitung
-aller 4 Bereiche:&lt;/strong&gt; Beim Erstellen oder Überschreiben eines
-Presets wird nun automatisch das aktuelle System-Standardmikrofon
-gespeichert (beim Anwenden bleiben Eingangspegel und Stummschaltung
-unverändert; ältere Presets lassen dein Mikrofon unberührt). Ein eigener
-Inhaltseditor erlaubt das Ansehen und Bearbeiten aller vier Bereiche –
-&lt;strong&gt;Ausgaben, Eingabe, Displays und Apps&lt;/strong&gt; – mit sofortigem
-Speichern, gemeinsamem Rückgängig und ohne Unterbrechung der
-Wiedergabe.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;MIDI-Zuordnungen für mehrere Apps:&lt;/strong&gt; Verknüpfe einen
-einzelnen MIDI-Fader, Drehregler oder eine Taste gleichzeitig mit
-mehreren Apps – mit synchronisierter Lautstärke, relativen Schritten,
-gemeinsamer Stummschaltung, klareren Beschriftungen wie &lt;strong&gt;Mehrere
-Apps stummschalten…&lt;/strong&gt; und einem kompakten HUD.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Frohe Weihnachten:&lt;/strong&gt; Sanfter Winterschnee und
-wechselnde festliche Figuren zieren jetzt den oberen Bereich des
-Menüpanels. Vom 15. Dezember bis 5. Januar automatisch aktiv – oder
-jederzeit unter &lt;strong&gt;Einstellungen › Erscheinungsbild ›
-Oberflächeneffekt&lt;/strong&gt; zwischen &lt;strong&gt;Automatisch
-(Saisonal)&lt;/strong&gt;, &lt;strong&gt;Weihnachtsschnee&lt;/strong&gt; und
-&lt;strong&gt;Aus&lt;/strong&gt; umschaltbar.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="geändert"&gt;Geändert&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Externe Wiedergabesteuerung und gestapeltes
-Anpassungs-HUD:&lt;/strong&gt; Wiedergabe-/Pause- und Titelwechsel-Befehle von
-MIDI, iPhone-Fernbedienung, Stream Deck sowie CLI &amp;amp; MCP sind jetzt
-von der Anzeige-Arbitrierung der &lt;strong&gt;Aktuelle
-Wiedergabe&lt;/strong&gt;-Karte entkoppelt – aktive Musikquellen haben
-Vorrang, und bei laufenden Browsern oder anderen Apps übernehmen die
-System-Medientasten nahtlos. Werden mehrere Lautstärken, Helligkeiten,
-Eingänge oder Apps gleichzeitig angepasst, stapelt das HUD bis zu 4
-Live-Zeilen.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Einheitliche Mac-Typografie und verfeinerte
-Panel-Ausrichtung:&lt;/strong&gt; Einheitliche Schriftgrößen und -hierarchien
-in der gesamten Mac-App, sauber am Raster ausgerichtete Statusanzeigen
-und Schaltflächen rechts im Menüpanel mit Display-Aktionen innerhalb der
-Kartengrenzen sowie saubere abgerundete Ecken und stabile Breite der
-Presets-Karte beim Ein- und Ausklappen – danke an Francis.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Schnelleres Schließen der Audio-Unit-Auswahl:&lt;/strong&gt; Das
-Schließen der Auswahl wurde vom Einfügen der Audio Unit getrennt, sodass
-sich das Auswahlfeld beim Hinzufügen eines Effekts sofort schließt.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="behoben"&gt;Behoben&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Pegelabweichungen und kurzes Start-Echo bei gleichzeitiger
-Wiedergabe lokaler Lautsprecher und AirPlay-Lautsprecher in Tutti wurden
-behoben; die Pufferung im Nicht-EQ-Dauerbetrieb wurde gegen
-Burst-Schreibvorgänge und Aufhol-Aussetzer gehärtet und um erweiterte
-Stream-Diagnosen ergänzt.&lt;/li&gt;
-&lt;li&gt;Mehrkanal-App-Routing bevorzugt nun die verifizierte native
-Stream-Aufnahme, um Pegelverluste durch Downmix zu vermeiden.&lt;/li&gt;
-&lt;li&gt;Wenn macOS-natives AirPlay über das Kontrollzentrum aktiv ist,
-bleibt die aktive System-AirPlay-Ausgabe in Tutti sichtbar (im Leerlauf
-ausgeblendet und ohne unpassende Effekt-Badges), während Tutti seine
-eigene AirPlay-Sitzung sauber freigibt.&lt;/li&gt;
-&lt;li&gt;Ein Absturz in der Presets-Demo des Einführungsassistenten wurde
-behoben.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay e HomePod:&lt;/strong&gt; Rileva e trasmetti verso
-HomePod, coppie stereo HomePod, Apple TV e sistemi Home Theater nella
-rete locale senza driver audio virtuali (richiede dispositivi
-compatibili con AirPlay 2, macOS 14.4 o successivo e le autorizzazioni
-&lt;strong&gt;Rete locale&lt;/strong&gt; e &lt;strong&gt;Registrazione audio di
-sistema&lt;/strong&gt;). Riproduci da solo o in sincronia con gli altoparlanti
-locali grazie all’allineamento automatico della latenza hardware, oppure
-indirizza singole app verso HomePod o altoparlanti AirPlay con il
-routing per app. Inverti i canali sinistro/destro delle coppie stereo
-senza riconnetterti, abbina Apple TV autonome con codice PIN a 4 cifre,
-includi gli altoparlanti AirPlay nei preset e ripristina automaticamente
-gli HomePod selezionati all’avvio o al risveglio (le Apple TV autonome
-richiedono la selezione esplicita per evitare accensioni involontarie
-della TV). Selezionare gli altoparlanti in Tutti abilita la riproduzione
-multi-dispositivo, il routing per app e gli effetti di uscita Pro; il
-passaggio dal Centro di Controllo di macOS utilizza il percorso nativo
-Apple a bassa latenza per singolo dispositivo e Tutti cede
-automaticamente il passo. Riproduzione AirPlay, riproduzione
-multi-dispositivo, allineamento automatico della latenza e inversione
-S/D delle coppie stereo sono gratuiti; equalizzatore di uscita, Audio
-Unit, ritardo manuale, bilanciamento, Telecomando iPhone e preset fanno
-parte di Tutti Pro. Le uscite AirPlay in Tutti supportano l’intera
-catena di equalizzatore e Audio Unit; quando l’uscita principale
-riproduce simultaneamente su AirPlay e altoparlanti locali,
-l’equalizzatore e le Audio Unit sul mirror locale vengono
-temporaneamente messi in pausa. Lo streaming in tempo reale introduce
-circa 250–400 ms di buffer, ideale per musica, podcast e audio di
-sottofondo.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Controllo AirPlay e HomePod in Tutti Remote:&lt;/strong&gt;
-Abbinando &lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt; su iOS puoi selezionare o
-deselezionare HomePod e altoparlanti AirPlay, regolarne volume e stato
-muto e annullare un abbinamento Apple TV in attesa direttamente da
-iPhone o iPad (il codice a 4 cifre si inserisce comunque sul Mac).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Microfono predefinito nei preset e modifica completa delle 4
-sezioni:&lt;/strong&gt; Creando o sovrascrivendo un preset viene ora salvato
-automaticamente il microfono predefinito di sistema (l’applicazione
-cambia dispositivo senza alterare guadagno o stato muto; i preset
-precedenti non modificano il microfono attuale). Un editor dedicato
-consente di consultare e modificare tutte e quattro le sezioni del
-preset — &lt;strong&gt;Uscite, Ingresso, Schermi e App&lt;/strong&gt; — con
-salvataggio immediato, annullamento unificato e senza interrompere la
-riproduzione.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Mappature MIDI multi-app:&lt;/strong&gt; Collega un singolo fader,
-manopola o pulsante MIDI a più app contemporaneamente con
-sincronizzazione del volume, regolazione relativa,
-attivazione/disattivazione audio unificata, etichette più chiare come
-&lt;strong&gt;Silenzia più app…&lt;/strong&gt; e HUD riassuntivo.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Buon Natale:&lt;/strong&gt; Aggiunta una leggera nevicata
-invernale con personaggi festivi a rotazione nella parte superiore del
-pannello della barra dei menu. Attivo automaticamente dal 15 dicembre al
-5 gennaio, oppure regolabile in qualsiasi momento tra &lt;strong&gt;Automatico
-(stagionale)&lt;/strong&gt;, &lt;strong&gt;Neve di Natale&lt;/strong&gt; e
-&lt;strong&gt;Disattivato&lt;/strong&gt; in &lt;strong&gt;Impostazioni › Aspetto › Effetto
-interfaccia&lt;/strong&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="modifiche"&gt;Modifiche&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Risoluzione dei comandi di riproduzione esterni e HUD
-impilato:&lt;/strong&gt; I comandi riproduci/pausa e cambio traccia da MIDI,
-Telecomando iPhone, Stream Deck e CLI &amp;amp; MCP sono ora indipendenti
-dall’arbitraggio della scheda &lt;strong&gt;In riproduzione&lt;/strong&gt;: danno
-priorità alla sorgente musicale attiva e ripiegano sui tasti
-multimediali di sistema quando sta suonando un browser o un’altra app.
-Regolando più volumi, luminosità, ingressi o app insieme, l’HUD su
-schermo impila fino a 4 righe in tempo reale.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Tipografia Mac uniformata e allineamento del pannello
-migliorato:&lt;/strong&gt; Gerarchia tipografica unificata in tutta l’app Mac,
-indicatori di stato e pulsanti sul lato destro allineati su una griglia
-coerente mantenendo le azioni schermo entro i bordi della scheda, con
-angoli arrotondati e larghezza della scheda &lt;strong&gt;Preset&lt;/strong&gt;
-preservati durante la chiusura delle sezioni — grazie a Francis.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Chiusura più rapida del selettore Audio Unit:&lt;/strong&gt; La
-chiusura del selettore è stata separata dall’inserimento dell’Audio
-Unit, così il menu si chiude all’istante quando aggiungi un
-effetto.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="correzioni"&gt;Correzioni&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Risolti gli scostamenti di livello locale e il breve eco iniziale
-durante la riproduzione simultanea di altoparlanti locali e AirPlay in
-Tutti; rafforzato il buffering continuo senza EQ contro scritture a
-raffica e interruzioni di recupero, con diagnostica di flusso
-ampliata.&lt;/li&gt;
-&lt;li&gt;Il routing multicanale per app ora preferisce l’acquisizione nativa
-verificata per preservare i livelli senza attenuazione da downmix.&lt;/li&gt;
-&lt;li&gt;Quando l’AirPlay nativo di macOS è attivo dal Centro di Controllo,
-Tutti mantiene visibile nell’elenco l’uscita AirPlay di sistema attiva
-(nascondendola quando è inattiva e senza badge di effetti non
-applicabili), cedendo in modo pulito la sessione AirPlay di Tutti.&lt;/li&gt;
-&lt;li&gt;Risolto un arresto anomalo nella demo dei preset durante la
-configurazione iniziale.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay y HomePod:&lt;/strong&gt; Descubre y transmite a HomePod,
-pares estéreo HomePod, Apple TV y conjuntos de cine en casa en tu red
-local sin controladores de audio virtuales (requiere dispositivos
-compatibles con AirPlay 2, macOS 14.4 o posterior y permisos de
-&lt;strong&gt;Red local&lt;/strong&gt; y &lt;strong&gt;Grabación de audio del
-sistema&lt;/strong&gt;). Reproduce solo o de forma simultánea con altavoces
-locales con alineación automática de latencia de hardware, o envía apps
-concretas a HomePod o altavoces AirPlay mediante el enrutamiento por
-app. Intercambia los canales izquierdo y derecho de un par estéreo sin
-reconectar, enlaza Apple TV independientes mediante PIN de 4 dígitos,
-guarda altavoces AirPlay en presets y reconecta automáticamente los
-HomePod seleccionados al iniciar o al reactivar el Mac (los Apple TV
-independientes requieren selección manual para evitar encender el
-televisor por error). Al seleccionar altavoces en Tutti dispones de
-reproducción multidispositivo simultánea, enrutamiento por app y efectos
-de salida Pro; al cambiar desde el Centro de control de macOS se usa el
-canal nativo de baja latencia para un solo dispositivo y Tutti cede el
-paso automáticamente. La reproducción AirPlay, la reproducción
-multidispositivo, la alineación automática de latencia y el intercambio
-I/D en pares estéreo son gratuitos; el ecualizador de salida, Audio
-Units, retardo manual, balance, Control remoto de iPhone y presets
-forman parte de Tutti Pro. Las salidas AirPlay en Tutti admiten la
-cadena completa de ecualizador de salida y Audio Units; mientras la
-salida principal reproduce a la vez en AirPlay y altavoces locales, el
-ecualizador de salida y las Audio Units del espejo local quedan en pausa
-temporalmente. La transmisión en tiempo real añade unos 250–400 ms de
-búfer, ideal para música, pódcasts y audio de fondo.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Control de AirPlay y HomePod en Tutti Remote:&lt;/strong&gt; Con
-&lt;strong&gt;Tutti Remote 2.1.0&lt;/strong&gt; en iOS puedes seleccionar o
-deseleccionar HomePod y altavoces AirPlay, ajustar su volumen o
-silenciarlos y cancelar una conexión pendiente con Apple TV desde el
-iPhone o iPad (el código de cuatro dígitos sigue introduciéndose en el
-Mac).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Micrófono predeterminado en presets y edición completa de
-las 4 secciones:&lt;/strong&gt; Al crear o sobrescribir un preset ahora se
-guarda automáticamente el micrófono predeterminado del sistema (al
-aplicarlo no cambia la ganancia ni el silencio de entrada; los presets
-anteriores mantienen sin cambios el micrófono actual). Un editor
-dedicado permite consultar y editar las cuatro secciones del preset
-—&lt;strong&gt;Salidas, Entrada, Pantallas y Apps&lt;/strong&gt;— con guardado
-inmediato, deshacer unificado y sin interrumpir la reproducción.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Asignaciones MIDI para varias apps:&lt;/strong&gt; Vincula un solo
-deslizador, mando o botón MIDI a varias apps a la vez con volumen
-sincronizado, ajuste relativo, silencio conjunto, etiquetas más claras
-como &lt;strong&gt;Silenciar varias apps…&lt;/strong&gt; y un HUD de resumen.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Feliz Navidad:&lt;/strong&gt; Añadimos una suave nieve invernal y
-personajes festivos rotativos en la cabecera del panel de la barra de
-menús. Se activa automáticamente del 15 de diciembre al 5 de enero, y
-puedes cambiar entre &lt;strong&gt;Automático (de temporada)&lt;/strong&gt;,
-&lt;strong&gt;Nieve de Navidad&lt;/strong&gt; y &lt;strong&gt;Desactivado&lt;/strong&gt; cuando
-quieras en &lt;strong&gt;Ajustes › Apariencia › Efecto de
-interfaz&lt;/strong&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="cambios"&gt;Cambios&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Resolución de controles de reproducción externos y HUD
-apilado:&lt;/strong&gt; Los comandos de reproducir/pausar y cambio de pista
-desde MIDI, Control remoto de iPhone, Stream Deck y CLI &amp;amp; MCP se
-desacoplan ahora del arbitraje visual de &lt;strong&gt;En
-reproducción&lt;/strong&gt;: controlan primero la fuente de música activa y
-recurren a las teclas multimedia del sistema cuando suena un navegador u
-otra app. Al ajustar varios volúmenes, brillos, entradas o apps a la
-vez, el HUD en pantalla apila hasta 4 filas en vivo.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Tipografía unificada en Mac y mejor alineación del
-panel:&lt;/strong&gt; Se unificó la jerarquía tipográfica en toda la app de
-Mac, se alinearon los indicadores de estado y botones derechos en una
-cuadrícula consistente manteniendo las acciones de pantalla dentro de
-los límites de la tarjeta, y se conservaron las esquinas redondeadas y
-el ancho estable de la tarjeta &lt;strong&gt;Presets&lt;/strong&gt; al plegar
-secciones — gracias a Francis.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Cierre más rápido del selector de Audio Units:&lt;/strong&gt; Se
-separó el cierre del selector de la inserción del Audio Unit para que el
-menú se cierre al instante al añadir un efecto.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="correcciones"&gt;Correcciones&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Se corrigieron las diferencias de nivel local y el breve eco al
-iniciar al reproducir altavoces locales junto con altavoces AirPlay en
-Tutti; se reforzó el búfer en flujo continuo sin EQ frente a escrituras
-en ráfaga y cortes al recuperar el ritmo, con diagnósticos
-ampliados.&lt;/li&gt;
-&lt;li&gt;El enrutamiento multicanal por app ahora prioriza la captura nativa
-verificada para conservar el nivel de reproducción sin atenuación por
-mezcla.&lt;/li&gt;
-&lt;li&gt;Cuando el AirPlay nativo de macOS está activo desde el Centro de
-control, Tutti mantiene visible en la lista la salida AirPlay del
-sistema activa (ocultándola cuando está inactiva y sin insignias de
-efectos no aplicables) y cede su sesión AirPlay sin conflictos.&lt;/li&gt;
-&lt;li&gt;Se corrigió un cierre inesperado en la demostración de presets del
-asistente de bienvenida.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
         </item>
