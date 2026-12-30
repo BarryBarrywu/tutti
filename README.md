@@ -28,6 +28,24 @@
 - **Switch scenes in one click—or automate them.** Adjust brightness and display modes on supported displays for free on macOS 15 or later. With Pro **Presets**, recall audio devices, microphones, per-app settings, and each display's brightness, resolution, refresh rate, and **Disconnect Display** state together—or save partial presets for just displays, a microphone, or a single app without binding speakers. Edit **Preset Contents** anytime without interrupting playback, start a **Temporary Preset** that reverts on its own, or let **Scene Automations** switch and restore automatically.
 - **Keep your Mac awake and schedule wind-down timers—free.** Right-click the menu bar icon to start **Keep Awake** (keep display on or keep only the system running, with built-in 20% MacBook battery protection) or schedule **Timed Actions** to pause and mute, mute all outputs, or sleep your display.
 
+## Menu Bar Icon States
+
+<p align="center">
+  <img src="docs/screenshots/menu-icon-states.png" width="560" alt="Tutti menu bar icon states in light and dark macOS menu bars, left to right: unmuted 0% flat wave, low volume (≤50%), high volume (>50%), muted in red, automation active with frosted ring, countdown capsule with clockwise progress ring, and final 1-minute warning in amber.">
+</p>
+
+| Group | State | Meaning |
+|---|---|---|
+| **Volume & Mute** | **Unmuted 0%** | Flat wave in normal black/white (never turns red) |
+| | **Low volume (≤50%)** | Short wave for volume above 0% through 50% |
+| | **High volume (>50%)** | Full wave for volume above 50% |
+| | **Muted** | Fixed red icon (flat wave) |
+| **Automation & Countdown** | **Automation active** | Translucent frosted ring for active Scene Automations or indefinite Keep Awake |
+| | **Countdown capsule** | Clockwise progress ring for Temporary Presets, Timed Actions, sleep timers, and timed Keep Awake |
+| | **Final 1-minute warning** | Progress ring and countdown text turn amber in the last 60 seconds |
+
+Hide the menu bar status ring and countdown display in **Settings → Automations** without affecting automation execution; **Settings → Icons** includes 12 icons (the default Tutti mark plus 11 instruments and musical notes) using the same 7 states.
+
 ## Install
 
 [Download the latest DMG](https://github.com/BarryBarrywu/tutti/releases/latest/download/Tutti.dmg), move Tutti to Applications, and open it. Or install with Homebrew:
