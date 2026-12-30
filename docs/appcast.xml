@@ -6,6 +6,218 @@
         <description>Tutti release feed</description>
         <language>en</language>
         <item>
+            <title>2.5.1</title>
+            <pubDate>Wed, 30 Dec 2026 16:35:41 +0800</pubDate>
+            <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.5.1</link>
+            <sparkle:version>54</sparkle:version>
+            <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2 id="added"&gt;Added&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay Idle Standby &amp;amp; automatic wake:&lt;/strong&gt; Under
+&lt;strong&gt;Settings › Devices › AirPlay&lt;/strong&gt;, a new &lt;strong&gt;AirPlay
+Idle Standby&lt;/strong&gt; option (&lt;strong&gt;Off&lt;/strong&gt;, &lt;strong&gt;1
+min&lt;/strong&gt;, &lt;strong&gt;3 min&lt;/strong&gt; by default, or &lt;strong&gt;5
+min&lt;/strong&gt;; does not apply to Apple TV) lets selected AirPlay
+speakers—whether playing your main output or an app routed directly to
+them—enter standby after continuous silence so the speaker isn’t held
+indefinitely. Your selection stays checked, with a sleep moon icon and
+&lt;strong&gt;AirPlay in standby&lt;/strong&gt; indicator on that row in the panel
+(standby status is also shown in CLI and MCP status queries). Speakers
+wake and reconnect automatically when audio resumes, when you adjust
+volume, run a channel test, or start Latency Calibration—and Latency
+Calibration waits for selected AirPlay speakers to be ready before
+measuring.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Quick access to Latency Calibration:&lt;/strong&gt; Right-click
+the menu bar icon and choose &lt;strong&gt;Latency Calibration…&lt;/strong&gt; to
+jump straight to the calibration workbench without digging through
+Settings—without interrupting a calibration session already in progress.
+You can also assign a custom global shortcut to &lt;strong&gt;Open Latency
+Calibration&lt;/strong&gt; under &lt;strong&gt;Settings › Shortcuts&lt;/strong&gt;
+(&lt;strong&gt;Global&lt;/strong&gt;) to launch it with a single keystroke.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.5.1/Tutti-2.5.1.zip" length="18848193" type="application/octet-stream" sparkle:edSignature="axNaHEHkqhCCjLyyv7atTqNiR31hGFlE5NDpMW11JAsahvTzQK6mqFZvf0smtYIqTDIi+mq5o2b6GotrrshoAA==" />
+        <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay 静音待机与自动唤醒&lt;/strong&gt;：在&lt;strong&gt;设置 › 设备 ›
+AirPlay&lt;/strong&gt; 新增&lt;strong&gt;AirPlay
+静音待机&lt;/strong&gt;选项（提供&lt;strong&gt;关闭&lt;/strong&gt;、&lt;strong&gt;1
+分钟&lt;/strong&gt;、&lt;strong&gt;3 分钟&lt;/strong&gt;与&lt;strong&gt;5 分钟&lt;/strong&gt;，默认
+&lt;strong&gt;3 分钟&lt;/strong&gt;；不适用于 Apple TV）。选中的 AirPlay
+音箱（包括主输出同播与单独路由到该音箱的应用）在持续无声达到设定时长后，会自动进入待机以释放音箱占用，同时保留你的勾选状态，并在面板该行显示月亮休眠图标与&lt;strong&gt;AirPlay
+待机中&lt;/strong&gt;提示（CLI 与 MCP
+状态查询也可看到待机状态）。当声音恢复播放、调整音量、进行声道试听或启动延迟校准时，音箱会自动唤醒重连；延迟校准也会等待选中的
+AirPlay 音箱就绪后再开始测量。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;延迟校准快捷入口&lt;/strong&gt;：右键菜单栏图标新增&lt;strong&gt;延迟校准…&lt;/strong&gt;，无需层层进入设置即可直达校准工作台，且若正在校准中也不会打断当前会话。同时在&lt;strong&gt;设置
+›
+快捷键&lt;/strong&gt;的&lt;strong&gt;全局&lt;/strong&gt;分组中新增&lt;strong&gt;打开延迟校准&lt;/strong&gt;，可自定义全局快捷键一键唤起延迟校准。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay 靜音待機與自動喚醒&lt;/strong&gt;：在&lt;strong&gt;設定 › 裝置 ›
+AirPlay&lt;/strong&gt; 新增&lt;strong&gt;AirPlay
+靜音待機&lt;/strong&gt;選項（提供&lt;strong&gt;關閉&lt;/strong&gt;、&lt;strong&gt;1
+分鐘&lt;/strong&gt;、&lt;strong&gt;3 分鐘&lt;/strong&gt;與&lt;strong&gt;5 分鐘&lt;/strong&gt;，預設
+&lt;strong&gt;3 分鐘&lt;/strong&gt;；不適用於 Apple TV）。已勾選的 AirPlay
+喇叭（包括主輸出同播與單獨路由到該喇叭的
+App）在持續無聲達到設定時長後，會自動進入待機以釋放喇叭佔用，同時保留你的勾選狀態，並在面板該列顯示月亮休眠圖示與&lt;strong&gt;AirPlay
+待機中&lt;/strong&gt;提示（CLI 與 MCP
+狀態查詢也能看到待機狀態）。當聲音恢復播放、調整音量、進行聲道試聽或開始延遲校準時，喇叭會自動喚醒並重新連線；延遲校準也會等已選取的
+AirPlay 喇叭就緒後再開始測量。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;延遲校準快捷入口&lt;/strong&gt;：右鍵點擊選單列圖示新增&lt;strong&gt;延遲校準…&lt;/strong&gt;，無須層層進入設定即可直達校準工作台，若正在校準中也不會中斷目前工作階段。同時在&lt;strong&gt;設定
+›
+快捷鍵&lt;/strong&gt;的&lt;strong&gt;全域&lt;/strong&gt;分組中新增&lt;strong&gt;打開延遲校準&lt;/strong&gt;，支援自訂全域快捷鍵一鍵喚起延遲校準。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay 無音時の待機と自動復帰&lt;/strong&gt;：&lt;strong&gt;設定 › 装置
+› AirPlay&lt;/strong&gt; に &lt;strong&gt;AirPlay
+無音時の待機&lt;/strong&gt;（&lt;strong&gt;オフ&lt;/strong&gt;、&lt;strong&gt;1
+分&lt;/strong&gt;、&lt;strong&gt;3 分&lt;/strong&gt;（デフォルト）、&lt;strong&gt;5
+分&lt;/strong&gt;／Apple TV は対象外）を追加しました。選択中の AirPlay
+スピーカー（メイン出力の同時再生とアプリ別ルーティングの両方に対応）は、無音が設定時間続くと自動的に待機状態になって占有を解放しつつ、選択状態を保ったままパネルの該当行に月のスリープアイコンと
+&lt;strong&gt;AirPlay 待機中&lt;/strong&gt; の表示を出します（CLI・MCP
+の状態確認でも待機状態を確認できます）。再生の再開、音量調整、チャンネルテスト、または遅延キャリブレーションの開始時に自動で復帰・再接続され、遅延キャリブレーションは選択中の
+AirPlay スピーカーの準備が整ってから測定を始めます。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;遅延キャリブレーションへのクイックアクセス&lt;/strong&gt;：メニューバーアイコンの右クリックメニューに
+&lt;strong&gt;遅延キャリブレーション…&lt;/strong&gt;
+を追加し、設定画面をたどらずにそのまま開けるようになりました（キャリブレーションの実行中でも進行中のセッションを中断しません）。さらに
+&lt;strong&gt;設定 › ショートカット&lt;/strong&gt; の &lt;strong&gt;グローバル&lt;/strong&gt; に
+&lt;strong&gt;遅延キャリブレーションを開く&lt;/strong&gt;
+を追加し、好みのグローバルショートカットでワンタッチ起動できます。&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay 무음 대기 및 자동 깨우기&lt;/strong&gt;: &lt;strong&gt;설정 ›
+기기 › AirPlay&lt;/strong&gt;에 &lt;strong&gt;AirPlay 무음 대기&lt;/strong&gt;
+옵션(&lt;strong&gt;끔&lt;/strong&gt;, &lt;strong&gt;1분&lt;/strong&gt;, 기본값
+&lt;strong&gt;3분&lt;/strong&gt;, &lt;strong&gt;5분&lt;/strong&gt; / Apple TV 제외)을
+추가했습니다. 선택된 AirPlay 스피커(메인 출력 동시 재생과 해당 스피커로
+단독 라우팅된 앱 모두 포함)는 무음이 설정 시간 동안 이어지면 자동으로
+대기 모드로 전환해 점유를 해제하며, 선택 상태는 그대로 유지한 채 패널
+해당 행에 달 모양 절전 아이콘과 &lt;strong&gt;AirPlay 대기 중&lt;/strong&gt; 표시를
+보여 줍니다(CLI 및 MCP 상태 조회에서도 대기 상태를 확인할 수 있습니다).
+소리가 다시 재생되거나 음량 조절, 채널 테스트, 지연 보정을 시작하면
+자동으로 깨어나 다시 연결되며, 지연 보정은 선택된 AirPlay 스피커가
+준비된 뒤 측정을 시작합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;지연 보정 빠른 진입&lt;/strong&gt;: 메뉴 막대 아이콘 오른쪽 클릭
+메뉴에 &lt;strong&gt;지연 보정…&lt;/strong&gt;을 추가해 설정을 거치지 않고 바로 보정
+화면을 열 수 있으며, 이미 보정이 진행 중이어도 현재 세션을 끊지
+않습니다. 또한 &lt;strong&gt;설정 › 단축키&lt;/strong&gt;의 &lt;strong&gt;전역&lt;/strong&gt;
+항목에 &lt;strong&gt;지연 보정 열기&lt;/strong&gt;를 추가해 원하는 전역 단축키로 한
+번에 실행할 수 있습니다.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Veille AirPlay en cas de silence et réveil automatique
+:&lt;/strong&gt; dans &lt;strong&gt;Réglages › Appareils › AirPlay&lt;/strong&gt;, la
+nouvelle option &lt;strong&gt;Veille AirPlay en cas de silence&lt;/strong&gt;
+(&lt;strong&gt;Désactivé&lt;/strong&gt;, &lt;strong&gt;1 min&lt;/strong&gt;, &lt;strong&gt;3
+min&lt;/strong&gt; par défaut ou &lt;strong&gt;5 min&lt;/strong&gt; ; ne s’applique pas à
+l’Apple TV) permet aux enceintes AirPlay sélectionnées — qu’elles
+diffusent la sortie principale ou une app routée directement vers elles
+— de passer en veille après un silence prolongé afin de libérer
+l’enceinte sans la désélectionner. Une icône de lune en veille et
+l’indication &lt;strong&gt;AirPlay en veille&lt;/strong&gt; s’affichent sur la ligne
+correspondante du panneau (l’état de veille apparaît aussi dans les
+requêtes d’état CLI et MCP). Les enceintes se réveillent et se
+reconnectent automatiquement dès que le son reprend, lors d’un réglage
+de volume, d’un test de canal ou au lancement de la calibration de la
+latence, qui attend d’ailleurs que les enceintes AirPlay sélectionnées
+soient prêtes avant de mesurer.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Accès rapide à la calibration de la latence :&lt;/strong&gt;
+faites un clic droit sur l’icône de la barre des menus et choisissez
+&lt;strong&gt;Calibration de la latence…&lt;/strong&gt; pour ouvrir directement
+l’outil de calibration sans parcourir les réglages, sans interrompre une
+session déjà en cours. Vous pouvez également attribuer un raccourci
+global personnalisé à &lt;strong&gt;Ouvrir la calibration de la
+latence&lt;/strong&gt; dans &lt;strong&gt;Réglages › Raccourcis&lt;/strong&gt;
+(&lt;strong&gt;Global&lt;/strong&gt;) pour l’ouvrir en une pression.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AirPlay-Standby bei Stille und automatisches
+Aufwachen:&lt;/strong&gt; Unter &lt;strong&gt;Einstellungen › Geräte ›
+AirPlay&lt;/strong&gt; gibt es jetzt die Option &lt;strong&gt;AirPlay-Standby bei
+Stille&lt;/strong&gt; (&lt;strong&gt;Aus&lt;/strong&gt;, &lt;strong&gt;1 Minute&lt;/strong&gt;,
+standardmäßig &lt;strong&gt;3 Minuten&lt;/strong&gt; oder &lt;strong&gt;5
+Minuten&lt;/strong&gt;; gilt nicht für Apple TV). Ausgewählte
+AirPlay-Lautsprecher – sowohl bei gemeinsamer Hauptausgabe als auch bei
+direkt dorthin gerouteten Apps – wechseln nach anhaltender Stille
+automatisch in den Standby und geben den Lautsprecher frei, bleiben aber
+ausgewählt und zeigen in der jeweiligen Panelzeile ein Mond-Symbol mit
+dem Hinweis &lt;strong&gt;AirPlay im Standby&lt;/strong&gt; (der Standby-Status ist
+auch bei Statusabfragen per CLI und MCP sichtbar). Sobald wieder Ton
+läuft, du die Lautstärke änderst, einen Kanaltest startest oder die
+Latenzkalibrierung beginnst, wachen die Lautsprecher automatisch auf und
+verbinden sich neu; die Latenzkalibrierung wartet dabei, bis ausgewählte
+AirPlay-Lautsprecher bereit sind.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Schnellzugriff auf die Latenzkalibrierung:&lt;/strong&gt; Im
+Rechtsklickmenü des Menüleisten-Symbols steht jetzt
+&lt;strong&gt;Latenzkalibrierung…&lt;/strong&gt; bereit, sodass du ohne Umweg über
+die Einstellungen direkt starten kannst – eine bereits laufende
+Kalibrierung wird dabei nicht unterbrochen. Zusätzlich findest du unter
+&lt;strong&gt;Einstellungen › Kurzbefehle&lt;/strong&gt; (&lt;strong&gt;Global&lt;/strong&gt;)
+die Aktion &lt;strong&gt;Latenzkalibrierung öffnen&lt;/strong&gt; für einen eigenen
+globalen Kurzbefehl.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Standby di AirPlay in assenza di audio e risveglio
+automatico:&lt;/strong&gt; in &lt;strong&gt;Impostazioni › Dispositivi ›
+AirPlay&lt;/strong&gt; è ora disponibile &lt;strong&gt;Standby di AirPlay in assenza
+di audio&lt;/strong&gt; (&lt;strong&gt;Disattivato&lt;/strong&gt;, &lt;strong&gt;1 min&lt;/strong&gt;,
+&lt;strong&gt;3 min&lt;/strong&gt; come valore predefinito o &lt;strong&gt;5 min&lt;/strong&gt;;
+non si applica ad Apple TV). Gli altoparlanti AirPlay selezionati — sia
+per l’uscita principale sia per le app instradate direttamente su
+quell’altoparlante — entrano automaticamente in standby dopo un periodo
+di silenzio continuo per liberare il dispositivo senza rimuovere la
+selezione, mostrando sulla riga nel pannello un’icona della luna in
+riposo e l’indicazione &lt;strong&gt;AirPlay in standby&lt;/strong&gt; (lo stato di
+standby è visibile anche nelle interrogazioni di stato via CLI e MCP).
+Gli altoparlanti si risvegliano e si riconnettono automaticamente quando
+riprende l’audio, quando regoli il volume, esegui un test dei canali o
+avvii la calibrazione della latenza, che attende inoltre che gli
+altoparlanti AirPlay selezionati siano pronti prima di iniziare la
+misurazione.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Accesso rapido alla calibrazione della latenza:&lt;/strong&gt; fai
+clic destro sull’icona nella barra dei menu e scegli
+&lt;strong&gt;Calibrazione della latenza…&lt;/strong&gt; per aprire subito lo
+strumento di calibrazione senza passare dalle impostazioni, senza
+interrompere una sessione già in corso. In &lt;strong&gt;Impostazioni ›
+Scorciatoie&lt;/strong&gt; (&lt;strong&gt;Globale&lt;/strong&gt;) trovi inoltre
+&lt;strong&gt;Apri calibrazione della latenza&lt;/strong&gt; per assegnare una
+scorciatoia globale personalizzata.&lt;/li&gt;
+&lt;/ul&gt;
+</description><description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Reposo de AirPlay sin audio y reactivación
+automática:&lt;/strong&gt; en &lt;strong&gt;Ajustes › Dispositivos ›
+AirPlay&lt;/strong&gt; se añade &lt;strong&gt;Reposo de AirPlay sin audio&lt;/strong&gt;
+(&lt;strong&gt;Desactivado&lt;/strong&gt;, &lt;strong&gt;1 min&lt;/strong&gt;, &lt;strong&gt;3
+min&lt;/strong&gt; por defecto o &lt;strong&gt;5 min&lt;/strong&gt;; no se aplica al Apple
+TV). Los altavoces AirPlay seleccionados —tanto en la reproducción
+conjunta de la salida principal como con apps enviadas directamente a
+ese altavoz— pasan automáticamente a reposo tras el tiempo configurado
+sin sonido para liberar el altavoz sin perder tu selección, mostrando en
+esa fila del panel un icono de luna en reposo y el aviso &lt;strong&gt;AirPlay
+en reposo&lt;/strong&gt; (el estado de reposo también puede consultarse desde
+CLI y MCP). Se reactivan y reconectan automáticamente al volver a sonar
+el audio, al ajustar el volumen, hacer una prueba de canal o iniciar la
+calibración de latencia, que además espera a que los altavoces AirPlay
+seleccionados estén listos antes de medir.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Acceso rápido a la calibración de latencia:&lt;/strong&gt; al
+hacer clic derecho en el icono de la barra de menús ahora aparece
+&lt;strong&gt;Calibración de latencia…&lt;/strong&gt;, para ir directo a la
+herramienta de calibración sin navegar por los ajustes y sin interrumpir
+una sesión que ya esté en marcha. Además, en &lt;strong&gt;Ajustes ›
+Atajos&lt;/strong&gt; (&lt;strong&gt;Global&lt;/strong&gt;) se añade &lt;strong&gt;Abrir
+calibración de latencia&lt;/strong&gt; para asignarle un atajo global
+personalizado.&lt;/li&gt;
+&lt;/ul&gt;
+</description></item>
+        <item>
             <title>2.5.0</title>
             <pubDate>Tue, 29 Dec 2026 10:15:57 +0800</pubDate>
             <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.5.0</link>
@@ -117,7 +329,7 @@ handling and signature verification (Sparkle 2.11.1).&lt;/li&gt;
 &lt;/ul&gt;
 </description>
             <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.5.0/Tutti-2.5.0.zip" length="18797109" type="application/octet-stream" sparkle:edSignature="mJnFbXYaZSEnOq2fxIuhU2kV67KxHY3lPf0tVHFdnTPh6V+dxXgNBh+IGrRJnhwnugZKFI9u0f5jV6Xcg433CQ==" />
-        <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+            <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;HomePod 声音光晕与专辑封面同步&lt;/strong&gt;：用 Tutti 向 HomePod
 播放音乐时，顶部光环现可随音乐点亮（需 HomePod 运行 audioOS 27.2
@@ -185,7 +397,8 @@ Mac&lt;/strong&gt; 标签在部分语言下出现换行的问题。&lt;/li&gt;
 &lt;li&gt;进一步加固应用内自动更新的补丁处理与签名校验安全性（Sparkle
 2.11.1）。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
+</description>
+            <description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;HomePod 聲音光暈與專輯封面同步&lt;/strong&gt;：用 Tutti 向 HomePod
 播放音樂時，頂部光環現可隨音樂點亮（需 HomePod 執行 audioOS 27.2
@@ -256,7 +469,8 @@ Mac&lt;/strong&gt; 標籤在部分語言下換行的問題。&lt;/li&gt;
 &lt;li&gt;進一步強化 App 內自動更新的修補檔處理與簽章驗證安全性（Sparkle
 2.11.1）。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
+</description>
+            <description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;HomePod サウンドグローとアートワーク同期&lt;/strong&gt;：Tutti
 から HomePod
@@ -334,7 +548,8 @@ Mac&lt;/strong&gt;
 &lt;li&gt;アプリ内自動アップデートにおける更新パッチ処理と署名検証の安全性を強化しました（Sparkle
 2.11.1）。&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
+</description>
+            <description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;HomePod 사운드 글로우 및 앨범 표지 동기화&lt;/strong&gt;: Tutti로
 HomePod에서 음악을 재생할 때 상단 라이트 링이 음악에 맞춰
@@ -423,7 +638,8 @@ AirPlay&lt;/strong&gt;에 전역 &lt;strong&gt;버퍼 지연 시간&lt;/strong&g
 &lt;li&gt;앱 내 자동 업데이트의 패치 처리와 서명 검증 보안을
 강화했습니다(Sparkle 2.11.1).&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
+</description>
+            <description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Halo sonore du HomePod et synchronisation des pochettes
 :&lt;/strong&gt; lorsque vous écoutez de la musique sur un HomePod avec Tutti,
@@ -537,7 +753,8 @@ perturber l’apparence et le contraste du menu système.&lt;/li&gt;
 avec un traitement plus sûr des correctifs de mise à jour et de la
 vérification de signature (Sparkle 2.11.1).&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
+</description>
+            <description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;HomePod-Klanglicht und Albumcover-Synchronisierung:&lt;/strong&gt;
 Wenn du über Tutti Musik auf HomePod-Lautsprechern abspielst, leuchtet
@@ -647,7 +864,8 @@ Hintergrund und Kontrast des Systemmenüs beeinträchtigte.&lt;/li&gt;
 verbesserte Verarbeitung von Update-Patches und eine strengere
 Signaturprüfung weiter gestärkt (Sparkle 2.11.1).&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
+</description>
+            <description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Bagliore sonoro di HomePod e sincronizzazione
 copertine:&lt;/strong&gt; quando riproduci musica su HomePod tramite Tutti,
@@ -761,7 +979,8 @@ sistema.&lt;/li&gt;
 una gestione più sicura delle patch di aggiornamento e della verifica
 della firma (Sparkle 2.11.1).&lt;/li&gt;
 &lt;/ul&gt;
-</description><description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
+</description>
+            <description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Halo de sonido del HomePod y sincronización de
 portadas:&lt;/strong&gt; al reproducir música en altavoces HomePod con Tutti,
@@ -872,7 +1091,8 @@ interfiriera con el aspecto y el contraste del menú del sistema.&lt;/li&gt;
 integradas mediante un procesamiento más seguro de los parches de
 actualización y la verificación de firmas (Sparkle 2.11.1).&lt;/li&gt;
 &lt;/ul&gt;
-</description></item>
+</description>
+        </item>
         <item>
             <title>2.4.0</title>
             <pubDate>Sat, 26 Dec 2026 09:15:05 +0800</pubDate>
@@ -1724,576 +1944,6 @@ reintentos y pasa automáticamente a la atenuación por software.&lt;/li&gt;
 dispositivos de audio USB o reiniciar el Mac, &lt;strong&gt;Protección de
 audio&lt;/strong&gt; perdía la prioridad de salida y el bloqueo de
 micrófono.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-        </item>
-        <item>
-            <title>2.3.2</title>
-            <pubDate>Sun, 20 Dec 2026 20:24:21 +0800</pubDate>
-            <link>https://github.com/BarryBarrywu/tutti/releases/tag/v2.3.2</link>
-            <sparkle:version>48</sparkle:version>
-            <sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description>&lt;h2 id="added"&gt;Added&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Control volume and brightness keys with no extra permissions
-on macOS 27.3+:&lt;/strong&gt; Skip granting &lt;strong&gt;System &amp;amp; App
-Protection Override&lt;/strong&gt; (or &lt;strong&gt;Accessibility&lt;/strong&gt;)
-permission—no extra permission prompts and no persistent blue menu bar
-indicator. Just press your keyboard keys right out of the box to adjust
-multi-speaker volume and display brightness. macOS 27.3 and later
-default to &lt;strong&gt;No Permission Required (Recommended)&lt;/strong&gt;, while
-earlier versions default to &lt;strong&gt;Full Compatibility&lt;/strong&gt;. You can
-switch anytime under &lt;strong&gt;Settings › Shortcuts › Takeover
-Mode&lt;/strong&gt;, or click &lt;strong&gt;Use Full Compatibility&lt;/strong&gt; if
-another key-remapping tool conflicts.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Turn Volume Keys and Brightness Keys on or off
-separately:&lt;/strong&gt; Toggle &lt;strong&gt;Volume Keys&lt;/strong&gt; and
-&lt;strong&gt;Brightness Keys&lt;/strong&gt; independently in &lt;strong&gt;Settings ›
-Shortcuts&lt;/strong&gt;—for example, hand brightness keys back to
-BetterDisplay or MonitorControl while keeping Tutti in charge of volume
-keys, or vice versa (&lt;strong&gt;Brightness Keys&lt;/strong&gt; requires macOS 15
-or later with &lt;strong&gt;Display Control&lt;/strong&gt; enabled).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;No stuck keys on lock, disconnect, or crash:&lt;/strong&gt; When
-you lock your Mac, put it to sleep, record a shortcut, or your Bluetooth
-keyboard suddenly disconnects, Tutti stops key repeats immediately and
-hands your keys back to macOS. Even if Tutti closes unexpectedly, your
-keyboard returns to normal on its own and picks back up seamlessly after
-you unlock.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="changed"&gt;Changed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Simpler first-time setup on macOS 27.3+:&lt;/strong&gt; Onboarding
-now asks for just &lt;strong&gt;System Audio Recording&lt;/strong&gt; so you can
-start listening right away. &lt;strong&gt;System &amp;amp; App Protection
-Override&lt;/strong&gt; moves to &lt;strong&gt;On-demand permissions&lt;/strong&gt; in
-&lt;strong&gt;Settings › Permissions&lt;/strong&gt; so you only turn it on when you
-actually need it, paired with clear step-by-step instructions whose
-button labels match your system language.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Cleaner paused-effects indicator:&lt;/strong&gt; When local audio
-effects are temporarily paused for AirPlay or Theater Mode, the menu
-panel no longer adds an extra line of text. Instead, it shows a compact
-inline &lt;strong&gt;Paused ⓘ&lt;/strong&gt; badge—hover or click to see why, and
-scroll or press Esc to dismiss.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Easier per-app control on AirPlay speakers:&lt;/strong&gt; When
-you route an app directly to an AirPlay speaker, its app icon and an
-independent volume slider (with scroll-wheel support) now appear on that
-row even when the speaker isn’t selected as your main output. Speakers
-carrying app audio are also protected from being accidentally
-hidden.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Faster audio effects when switching speaker setups:&lt;/strong&gt;
-Switching between your selected multi-device outputs brings
-&lt;strong&gt;Equalizer&lt;/strong&gt;, &lt;strong&gt;Headphone Correction&lt;/strong&gt;, and
-AU effects back more snappily with less brief waiting.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="fixed"&gt;Fixed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Fixed occasional timeouts and failed connections when waking a
-HomePod or connecting to AirPlay speakers, making reconnections more
-reliable.&lt;/li&gt;
-&lt;li&gt;Fixed occasional flicker or bounce-back when switching output
-devices from the menu bar, making switches cleaner and snappier.&lt;/li&gt;
-&lt;li&gt;Improved paused-effects messages so you can tell at a glance whether
-effects are intentionally paused (AirPlay or Theater Mode) or ran into
-an error, and hid the &lt;strong&gt;Retry&lt;/strong&gt; button when clicking it
-wouldn’t help (including when &lt;strong&gt;System Audio Recording&lt;/strong&gt;
-permission isn’t granted).&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <enclosure url="https://github.com/BarryBarrywu/tutti/releases/download/v2.3.2/Tutti-2.3.2.zip" length="16698066" type="application/octet-stream" sparkle:edSignature="P1+K9ylTkXbTZkL7RF56n0rXUy5hYz9a0ExZG9IN2qRbltg0WC1Vye/hMIF43Gv5dDsC9vOJf3DJxOH20HUSAQ==" />
-            <description xml:lang="zh-Hans">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;macOS 27.3+
-免权限直接用键盘调音量与亮度&lt;/strong&gt;：不用再折腾&lt;strong&gt;系统与 App
-保护覆盖&lt;/strong&gt;（或&lt;strong&gt;辅助功能&lt;/strong&gt;）权限、不弹繁琐授权，菜单栏也不会一直挂着蓝色使用提示，开箱就能用键盘调多音箱音量和显示器亮度。macOS
-27.3
-及以上默认开启&lt;strong&gt;免权限（推荐）&lt;/strong&gt;，更早版本默认&lt;strong&gt;完整兼容&lt;/strong&gt;，随时可在&lt;strong&gt;设置
-›
-快捷键&lt;/strong&gt;的&lt;strong&gt;接管方式&lt;/strong&gt;里自由切换；如遇外部改键工具冲突，也可一键&lt;strong&gt;切换到完整兼容&lt;/strong&gt;。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;音量键和亮度键可分别开关&lt;/strong&gt;：在&lt;strong&gt;设置 ›
-快捷键&lt;/strong&gt;里可以单独开关&lt;strong&gt;音量键&lt;/strong&gt;和&lt;strong&gt;亮度键&lt;/strong&gt;——比如把亮度键交还给
-BetterDisplay、MonitorControl 等显示器工具，同时继续用 Tutti
-调音量（反之亦然；&lt;strong&gt;亮度键&lt;/strong&gt;需 macOS 15
-及以上并开启&lt;strong&gt;显示器控制&lt;/strong&gt;）。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;锁屏、断键或意外退出也不卡按键&lt;/strong&gt;：锁屏、休眠、录制快捷键或蓝牙键盘突然断开时，自动停止连发并把按键归还系统；即使
-Tutti 意外关闭，键盘也会自动恢复正常，解锁后无感续接。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="变更"&gt;变更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;macOS 27.3+
-初次上手更省心&lt;/strong&gt;：首次引导只需授予&lt;strong&gt;系统音频录制&lt;/strong&gt;一项权限就能直接开始用；&lt;strong&gt;系统与
-App 保护覆盖&lt;/strong&gt;移至&lt;strong&gt;设置 ›
-权限&lt;/strong&gt;的&lt;strong&gt;按需权限&lt;/strong&gt;中，真正用到时再按需开启，并提供清晰的步骤指引，按钮名称自动匹配你的系统语言。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;音效暂停提示更清爽&lt;/strong&gt;：因使用 AirPlay
-或影院模式暂时停用本地音效时，面板不再多占一行文字，改为紧凑的行内&lt;strong&gt;已暂停
-ⓘ&lt;/strong&gt; 标签；悬停或点击即可查看原因，滚动或按 Esc 自动收起。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay 音箱上的应用声音更好管&lt;/strong&gt;：把某个 App
-单独路由到 AirPlay
-音箱后，即使该音箱未选为主输出，也能直接看到对应应用图标，并用滑块或滚轮独立调音量；正在承载应用声音的音箱也不会在右键菜单中被误隐藏。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;切换多音箱组合时，音效恢复更快&lt;/strong&gt;：在已选好的多设备之间切换播放时，&lt;strong&gt;均衡器&lt;/strong&gt;、&lt;strong&gt;耳机校正&lt;/strong&gt;和
-AU 效果响应更干脆，减少切换后的短暂等待。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修复"&gt;修复&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;修复 HomePod 休眠唤醒或连接 AirPlay
-音箱时偶尔超时、连不上的问题，重新连接更稳定。&lt;/li&gt;
-&lt;li&gt;修复在菜单栏切换输出设备时偶尔晃动或重复切回的问题，切换更干脆。&lt;/li&gt;
-&lt;li&gt;优化音效暂停时的提示文字，一眼就能分清是因 AirPlay
-或影院模式主动暂停还是遇到故障，不再显示点了也没用的&lt;strong&gt;重试&lt;/strong&gt;按钮（包括未授予&lt;strong&gt;系统音频录制&lt;/strong&gt;权限时）。&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="zh-Hant">&lt;h2 id="新增"&gt;新增&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;macOS 27.3+
-免權限直接用鍵盤調音量與亮度&lt;/strong&gt;：不用再設定&lt;strong&gt;覆蓋系統與App防護&lt;/strong&gt;（或&lt;strong&gt;輔助使用&lt;/strong&gt;）權限、不跳出繁瑣授權，選單列也不會一直掛著藍色使用提示，開箱就能用鍵盤調整多喇叭音量與顯示器亮度。macOS
-27.3
-以上預設開啟&lt;strong&gt;免權限（建議）&lt;/strong&gt;，較早版本預設為&lt;strong&gt;完整相容&lt;/strong&gt;，隨時可在&lt;strong&gt;設定
-›
-快捷鍵&lt;/strong&gt;的&lt;strong&gt;接管方式&lt;/strong&gt;自由切換；若遇到外部改鍵工具衝突，也能一鍵&lt;strong&gt;切換至完整相容&lt;/strong&gt;。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;音量鍵與亮度鍵可分開開關&lt;/strong&gt;：在&lt;strong&gt;設定 ›
-快捷鍵&lt;/strong&gt;裡可單獨開關&lt;strong&gt;音量鍵&lt;/strong&gt;與&lt;strong&gt;亮度鍵&lt;/strong&gt;——例如把亮度鍵交還給
-BetterDisplay、MonitorControl 等顯示器工具，同時繼續用 Tutti
-調整音量（反之亦然；&lt;strong&gt;亮度鍵&lt;/strong&gt;需 macOS 15
-以上並開啟&lt;strong&gt;顯示器控制&lt;/strong&gt;）。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;鎖定螢幕、鍵盤斷線或意外關閉也不卡鍵&lt;/strong&gt;：鎖定螢幕、睡眠、錄製快捷鍵或藍牙鍵盤突然斷線時，會自動停止連發並將按鍵歸還系統；即使
-Tutti 意外關閉，鍵盤也會自動恢復正常，解鎖後無縫銜接。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="變更"&gt;變更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;macOS 27.3+
-初次上手更輕鬆&lt;/strong&gt;：首次引導只需授予&lt;strong&gt;系統音訊錄製&lt;/strong&gt;一項權限即可開始使用；&lt;strong&gt;覆蓋系統與App防護&lt;/strong&gt;移至&lt;strong&gt;設定
-›
-權限&lt;/strong&gt;的&lt;strong&gt;按需取用的權限&lt;/strong&gt;中，真正用到時再開啟，並提供清楚的步驟指引，按鈕名稱會自動符合你的系統語言。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;音效暫停提示更俐落&lt;/strong&gt;：因使用 AirPlay
-或劇院模式暫時停用本機音效時，面板不再多佔一行文字，改為精簡的行內&lt;strong&gt;已暫停
-ⓘ&lt;/strong&gt; 標籤；滑鼠移上去或點擊即可查看原因，捲動或按 Esc
-自動收合。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay 喇叭上的 App 聲音更好管理&lt;/strong&gt;：把特定 App
-單獨路由到 AirPlay 喇叭後，即使該喇叭未選為主輸出，也能直接看到對應的
-App 圖示，並用滑桿或滾輪獨立調整音量；正在播放 App
-聲音的喇叭也不會在右鍵選單中被誤隱藏。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;切換多喇叭組合時，音效恢復更快&lt;/strong&gt;：在已選好的多裝置之間切換播放時，&lt;strong&gt;等化器&lt;/strong&gt;、&lt;strong&gt;耳機校正&lt;/strong&gt;與
-AU 效果反應更俐落，減少切換後的短暫等待。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修復"&gt;修復&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;修復 HomePod 從睡眠喚醒或連線 AirPlay
-喇叭時偶爾逾時、連不上的問題，重新連線更穩定。&lt;/li&gt;
-&lt;li&gt;修復在選單列切換輸出裝置時偶爾閃動或重複切回的問題，切換更乾脆。&lt;/li&gt;
-&lt;li&gt;改善音效暫停時的提示文字，一眼就能分辨是因 AirPlay
-或劇院模式主動暫停，還是遇到故障，且不再顯示點了也沒用的&lt;strong&gt;重試&lt;/strong&gt;按鈕（包含未授予&lt;strong&gt;系統音訊錄製&lt;/strong&gt;權限時）。&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="ja">&lt;h2 id="新機能"&gt;新機能&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;macOS 27.3
-以降では追加権限なしで音量・輝度キーをそのまま操作&lt;/strong&gt;：&lt;strong&gt;システムとアプリの保護の上書き&lt;/strong&gt;（または&lt;strong&gt;アクセシビリティ&lt;/strong&gt;）の許可や煩わしいダイアログは不要になり、メニューバーに青い使用中インジケーターが出続けることもありません。使い始めてすぐ、キーボードで複数スピーカーの音量やディスプレイの明るさを調整できます。macOS
-27.3
-以降では&lt;strong&gt;権限不要（推奨）&lt;/strong&gt;、それ以前のバージョンでは&lt;strong&gt;完全互換&lt;/strong&gt;がデフォルトで選ばれ、&lt;strong&gt;設定
-›
-ショートカット&lt;/strong&gt;の&lt;strong&gt;制御方式&lt;/strong&gt;からいつでも切り替え可能です。他のキーリマップツールと競合した場合も、ワンクリックで&lt;strong&gt;完全互換に切り替え&lt;/strong&gt;られます。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;音量キーと輝度キーを個別にオン／オフ&lt;/strong&gt;：&lt;strong&gt;設定
-›
-ショートカット&lt;/strong&gt;で&lt;strong&gt;音量キー&lt;/strong&gt;と&lt;strong&gt;輝度キー&lt;/strong&gt;を別々に切り替えられます。たとえば輝度キーは
-BetterDisplay や MonitorControl
-などのディスプレイツールに任せつつ、音量キーだけ Tutti
-で操作する（またはその逆）ことも可能です（&lt;strong&gt;輝度キー&lt;/strong&gt;には
-macOS 15
-以降と&lt;strong&gt;ディスプレイ操作&lt;/strong&gt;の有効化が必要です）。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;画面ロック・キーボード切断・予期しない終了でもキーが固まらない&lt;/strong&gt;：画面ロック、スリープ、ショートカットの記録、または
-Bluetooth キーボードの急な切断時に、キー連打を即座に止めて操作を macOS
-に返します。万が一 Tutti
-が予期せず終了してもキーボードは自動で元に戻り、ロック解除後もシームレスに再開します。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="変更"&gt;変更&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;macOS 27.3
-以降の初回セットアップをシンプルに&lt;/strong&gt;：初回ガイドで必要なのは&lt;strong&gt;システムオーディオ録音&lt;/strong&gt;の許可だけになり、すぐに使い始められます。&lt;strong&gt;システムとアプリの保護の上書き&lt;/strong&gt;は&lt;strong&gt;設定
-›
-アクセス権&lt;/strong&gt;の&lt;strong&gt;必要に応じて使う権限&lt;/strong&gt;に移り、実際に使うときだけ設定できるようになりました。分かりやすい手順ガイドも備え、ボタン名はご使用のシステム言語に合わせて表示されます。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;エフェクト一時停止の表示をすっきり整理&lt;/strong&gt;：AirPlay
-やシアターモードでローカルのオーディオエフェクトが一時停止しているとき、パネルに余分な行を増やさず、コンパクトなインラインの&lt;strong&gt;一時停止中
-ⓘ&lt;/strong&gt;
-バッジを表示します。カーソルを合わせるかクリックすると理由を確認でき、スクロールまたは
-Esc キーで自動的に閉じます。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay スピーカーに送った App
-の音をより管理しやすく&lt;/strong&gt;：特定の App を AirPlay
-スピーカーにルーティングすると、そのスピーカーがメイン出力に選ばれていなくても、App
-アイコンと独立した音量スライダー（スクロールホイール対応）が表示されてそのまま音量調整できます。App
-の音声を再生中のスピーカーが誤って非表示になることも防ぎます。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;マルチスピーカー切り替え時のエフェクト復帰を高速化&lt;/strong&gt;：選択済みの複数デバイス間で再生を切り替える際、&lt;strong&gt;イコライザ&lt;/strong&gt;、&lt;strong&gt;ヘッドフォン補正&lt;/strong&gt;、AU
-エフェクトがより素早く立ち上がり、切り替え後のわずかな待ち時間を減らします。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="修正"&gt;修正&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;HomePod のスリープ復帰時や AirPlay
-スピーカーへの接続時に、まれにタイムアウトしたり接続できなかったりする問題を修正し、再接続をより安定させました。&lt;/li&gt;
-&lt;li&gt;メニューバーから出力デバイスを切り替える際、まれに選択がふらついたり元に戻ったりする問題を修正し、よりスムーズに切り替えられるようにしました。&lt;/li&gt;
-&lt;li&gt;エフェクト一時停止時の案内メッセージを分かりやすく整理し、AirPlay
-やシアターモードによる意図的な停止なのかエラーなのかが一目で分かるようにしました。また、押しても解消できない場面（&lt;strong&gt;システムオーディオ録音&lt;/strong&gt;の許可がない場合を含む）では&lt;strong&gt;再試行&lt;/strong&gt;ボタンを表示しないようにしました。&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="ko">&lt;h2 id="새-기능"&gt;새 기능&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;macOS 27.3 이상에서 별도 권한 없이 키보드 음량·밝기 키 바로
-사용&lt;/strong&gt;: &lt;strong&gt;시스템 및 앱 보호 기능 오버라이드&lt;/strong&gt;(또는
-&lt;strong&gt;손쉬운 사용&lt;/strong&gt;) 권한을 따로 설정할 필요도, 번거로운 권한
-팝업이나 메뉴 막대의 파란색 표시등도 사라집니다. 설치 직후 바로 키보드로
-여러 스피커의 음량과 디스플레이 밝기를 조절할 수 있습니다. macOS 27.3
-이상에서는 &lt;strong&gt;권한 불필요(권장)&lt;/strong&gt;, 이전 버전에서는
-&lt;strong&gt;완전 호환&lt;/strong&gt;이 기본값이며 &lt;strong&gt;설정 › 단축키&lt;/strong&gt;의
-&lt;strong&gt;제어 방식&lt;/strong&gt;에서 언제든 바꿀 수 있습니다. 다른 키 매핑
-도구와 충돌할 경우에도 원클릭으로 &lt;strong&gt;완전 호환으로 전환&lt;/strong&gt;할
-수 있습니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;음량 키와 밝기 키 개별 켜기/끄기&lt;/strong&gt;: &lt;strong&gt;설정 ›
-단축키&lt;/strong&gt;에서 &lt;strong&gt;음량 키&lt;/strong&gt;와 &lt;strong&gt;밝기
-키&lt;/strong&gt;를 따로 켜거나 끌 수 있습니다. 예를 들어 밝기 키는
-BetterDisplay나 MonitorControl 같은 디스플레이 앱에 맡기고, 음량 키만
-Tutti로 계속 제어할 수 있습니다(반대도 가능하며, &lt;strong&gt;밝기
-키&lt;/strong&gt;는 macOS 15 이상 및 &lt;strong&gt;디스플레이 제어&lt;/strong&gt; 활성화가
-필요합니다).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;화면 잠금, 키보드 연결 끊김, 예기치 않은 종료에도 키 걸림
-없음&lt;/strong&gt;: 화면을 잠그거나 잠자기 상태로 전환할 때, 단축키를 기록할
-때, 또는 Bluetooth 키보드 연결이 갑자기 끊어질 때 연속 입력을 즉시
-멈추고 키 제어권을 시스템에 돌려줍니다. Tutti가 예기치 않게 종료되어도
-키보드가 자동으로 정상 복구되며, 잠금을 해제하면 끊김 없이 다시
-이어집니다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="변경-사항"&gt;변경 사항&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;macOS 27.3 이상에서 더 간편해진 첫 설정&lt;/strong&gt;: 처음
-시작할 때 &lt;strong&gt;시스템 오디오 녹음&lt;/strong&gt; 권한 하나만 허용하면 바로
-사용할 수 있습니다. &lt;strong&gt;시스템 및 앱 보호 기능 오버라이드&lt;/strong&gt;는
-&lt;strong&gt;설정 › 권한&lt;/strong&gt;의 &lt;strong&gt;필요할 때 요청하는
-권한&lt;/strong&gt;으로 옮겨져 꼭 필요할 때만 켜면 되며, 시스템 언어에 맞춘
-버튼 이름과 함께 명확한 단계별 안내를 제공합니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;더 깔끔해진 오디오 효과 일시 정지 표시&lt;/strong&gt;: AirPlay나
-극장 모드로 인해 로컬 오디오 효과가 잠시 멈췄을 때 패널에 안내 문구가 한
-줄 더 차지하지 않고, 간결한 인라인 &lt;strong&gt;일시 정지됨 ⓘ&lt;/strong&gt; 배지로
-표시됩니다. 마우스를 올리거나 클릭하면 이유를 확인할 수 있고,
-스크롤하거나 Esc를 누르면 자동으로 닫힙니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;AirPlay 스피커로 보낸 앱 소리도 간편하게 조절&lt;/strong&gt;: 특정
-앱을 AirPlay 스피커로 따로 라우팅하면 해당 스피커가 기본 출력으로
-선택되지 않았더라도 앱 아이콘과 개별 음량 슬라이더(스크롤 휠 지원)가
-바로 표시되어 음량을 조절할 수 있습니다. 앱 소리가 재생 중인 스피커가
-실수로 숨겨지는 일도 방지됩니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;멀티 스피커 조합 전환 시 효과 복구 속도 개선&lt;/strong&gt;:
-선택해 둔 여러 장치 사이를 오가며 재생할 때 &lt;strong&gt;이퀄라이저&lt;/strong&gt;,
-&lt;strong&gt;헤드폰 보정&lt;/strong&gt;, AU 효과가 더 빠르게 반응해 전환 직후의
-짧은 기다림을 줄였습니다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="수정-사항"&gt;수정 사항&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;HomePod이 잠자기에서 깨어나거나 AirPlay 스피커에 연결할 때 간혹
-시간이 초과되거나 연결되지 않던 문제를 수정해 재연결 안정성을
-높였습니다.&lt;/li&gt;
-&lt;li&gt;메뉴 막대에서 출력 장치를 바꿀 때 선택이 간혹 흔들리거나 원래대로
-되돌아가던 문제를 수정해 전환이 더 매끄러워졌습니다.&lt;/li&gt;
-&lt;li&gt;오디오 효과가 일시 정지되었을 때 안내 문구를 다듬어 AirPlay나 극장
-모드로 인한 정상적인 일시 정지인지 오류인지 한눈에 구분할 수 있게
-했으며, 눌러도 해결되지 않는 상황(&lt;strong&gt;시스템 오디오 녹음&lt;/strong&gt;
-권한이 거부된 경우 포함)에서는 &lt;strong&gt;다시 시도&lt;/strong&gt; 버튼을
-숨겼습니다.&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="fr">&lt;h2 id="nouveautés"&gt;Nouveautés&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Utilisez les touches de volume et de luminosité sans
-autorisation supplémentaire sur macOS 27.3+ :&lt;/strong&gt; plus besoin
-d’activer &lt;strong&gt;Ignorer les protections du système et des
-apps&lt;/strong&gt; (ou &lt;strong&gt;Accessibilité&lt;/strong&gt;), fini les demandes
-d’autorisation répétées et le voyant bleu permanent dans la barre des
-menus. Réglez dès le premier lancement le volume de vos enceintes et la
-luminosité de vos écrans au clavier. macOS 27.3 et versions ultérieures
-utilisent par défaut &lt;strong&gt;Sans autorisation (recommandé)&lt;/strong&gt;,
-tandis que les versions précédentes restent sur &lt;strong&gt;Compatibilité
-complète&lt;/strong&gt;. Vous pouvez changer à tout moment dans
-&lt;strong&gt;Réglages › Raccourcis › Mode de contrôle&lt;/strong&gt;, ou passer en
-un clic sur &lt;strong&gt;Compatibilité complète&lt;/strong&gt; en cas de conflit
-avec un outil de remappage de touches.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activez ou désactivez séparément les touches de volume et de
-luminosité :&lt;/strong&gt; réglez &lt;strong&gt;Touches de volume&lt;/strong&gt; et
-&lt;strong&gt;Touches de luminosité&lt;/strong&gt; de façon indépendante dans
-&lt;strong&gt;Réglages › Raccourcis&lt;/strong&gt; — par exemple pour laisser la
-luminosité à BetterDisplay ou MonitorControl tout en gardant Tutti pour
-le volume, ou l’inverse (&lt;strong&gt;Touches de luminosité&lt;/strong&gt;
-nécessite macOS 15 ou ultérieur avec &lt;strong&gt;Contrôle des
-écrans&lt;/strong&gt; activé).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Aucune touche bloquée lors du verrouillage, d’une
-déconnexion ou d’un arrêt imprévu :&lt;/strong&gt; lorsque vous verrouillez
-votre Mac, le mettez en veille, enregistrez un raccourci ou que votre
-clavier Bluetooth se déconnecte brusquement, Tutti arrête immédiatement
-la répétition des touches et les rend à macOS. Même si Tutti se ferme de
-manière inattendue, votre clavier revient automatiquement à la normale
-et reprend sans accroc dès le déverrouillage.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="modifications"&gt;Modifications&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Prise en main simplifiée sur macOS 27.3+ :&lt;/strong&gt; la
-configuration initiale ne demande plus que &lt;strong&gt;Enregistrement audio
-du système&lt;/strong&gt; pour démarrer tout de suite. &lt;strong&gt;Ignorer les
-protections du système et des apps&lt;/strong&gt; rejoint
-&lt;strong&gt;Autorisations à la demande&lt;/strong&gt; dans &lt;strong&gt;Réglages ›
-Autorisations&lt;/strong&gt; afin de n’être activée qu’au moment utile, avec
-un guide étape par étape dont les noms de boutons correspondent à la
-langue de votre système.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Indicateur d’effets en pause plus discret :&lt;/strong&gt; lorsque
-les effets audio locaux sont mis en pause pour AirPlay ou le mode
-Cinéma, le panneau n’ajoute plus de ligne de texte supplémentaire et
-affiche à la place un badge compact &lt;strong&gt;En pause ⓘ&lt;/strong&gt;.
-Survolez-le ou cliquez dessus pour en voir la raison ; faites défiler ou
-appuyez sur Échap pour le refermer.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Contrôle facilité du volume des apps sur les enceintes
-AirPlay :&lt;/strong&gt; lorsqu’une app est routée directement vers une
-enceinte AirPlay, son icône et un curseur de volume dédié (compatible
-avec la molette) apparaissent désormais sur cette ligne même si
-l’enceinte n’est pas sélectionnée comme sortie principale. Les enceintes
-qui diffusent le son d’une app ne peuvent plus être masquées par
-erreur.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Retour plus rapide des effets lors du changement d’enceintes
-:&lt;/strong&gt; en basculant entre vos appareils sélectionnés,
-&lt;strong&gt;Égaliseur&lt;/strong&gt;, &lt;strong&gt;Correction du casque&lt;/strong&gt; et les
-effets AU répondent plus vivement, avec moins d’attente après la
-bascule.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="corrections"&gt;Corrections&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Correction de délais expirés et d’échecs occasionnels de connexion
-au réveil d’un HomePod ou lors de la connexion à des enceintes AirPlay,
-pour des reconnexions plus fiables.&lt;/li&gt;
-&lt;li&gt;Correction de légers vacillements ou retours en arrière ponctuels
-lors du changement de périphérique de sortie depuis la barre des menus,
-pour des bascules plus nettes.&lt;/li&gt;
-&lt;li&gt;Clarification des messages affichés lorsque les effets audio sont en
-pause, afin de distinguer immédiatement une pause voulue (AirPlay ou
-mode Cinéma) d’un problème, sans afficher un bouton
-&lt;strong&gt;Réessayer&lt;/strong&gt; inutile (y compris lorsque
-&lt;strong&gt;Enregistrement audio du système&lt;/strong&gt; n’est pas
-autorisé).&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="de">&lt;h2 id="neu"&gt;Neu&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Lautstärke- und Helligkeitstasten ab macOS 27.3 ohne
-zusätzliche Berechtigung nutzen:&lt;/strong&gt; Kein Einrichten von
-&lt;strong&gt;Umgehen von Schutzfunktionen für System und Apps&lt;/strong&gt; (oder
-&lt;strong&gt;Bedienungshilfen&lt;/strong&gt;), keine lästigen Berechtigungsabfragen
-und keine dauerhafte blaue Anzeige in der Menüleiste – steuere direkt
-nach dem Start die Lautstärke mehrerer Lautsprecher und die
-Bildschirmhelligkeit über deine Tastatur. Ab macOS 27.3 ist &lt;strong&gt;Ohne
-Berechtigung (Empfohlen)&lt;/strong&gt; standardmäßig aktiv, auf älteren
-Versionen &lt;strong&gt;Volle Kompatibilität&lt;/strong&gt;. Du kannst jederzeit
-unter &lt;strong&gt;Einstellungen › Kurzbefehle › Steuerungsmodus&lt;/strong&gt;
-wechseln oder bei Konflikten mit anderen Tasten-Tools mit einem Klick
-auf &lt;strong&gt;Volle Kompatibilität nutzen&lt;/strong&gt; umschalten.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Lautstärke- und Helligkeitstasten getrennt ein- oder
-ausschalten:&lt;/strong&gt; In &lt;strong&gt;Einstellungen › Kurzbefehle&lt;/strong&gt;
-lassen sich &lt;strong&gt;Lautstärketasten&lt;/strong&gt; und
-&lt;strong&gt;Helligkeitstasten&lt;/strong&gt; unabhängig voneinander steuern – zum
-Beispiel kannst du die Helligkeitstasten wieder an BetterDisplay oder
-MonitorControl abgeben, während Tutti weiterhin die Lautstärketasten
-übernimmt (oder umgekehrt; für &lt;strong&gt;Helligkeitstasten&lt;/strong&gt; sind
-macOS 15 oder neuer sowie aktivierte &lt;strong&gt;Displaysteuerung&lt;/strong&gt;
-erforderlich).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Keine hängenden Tasten bei Sperrbildschirm,
-Verbindungsabbruch oder Absturz:&lt;/strong&gt; Beim Sperren, Ruhezustand,
-Aufzeichnen von Kurzbefehlen oder wenn deine Bluetooth-Tastatur
-plötzlich die Verbindung verliert, beendet Tutti die Tastenwiederholung
-sofort und gibt die Tasten an macOS zurück. Selbst wenn Tutti unerwartet
-beendet wird, funktioniert deine Tastatur automatisch wieder normal und
-knüpft nach dem Entsperren nahtlos an.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="geändert"&gt;Geändert&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Einfacherer Einstieg ab macOS 27.3:&lt;/strong&gt; Bei der
-Ersteinrichtung wird nur noch &lt;strong&gt;Systemaudioaufnahme&lt;/strong&gt;
-abgefragt, sodass du sofort loslegen kannst. &lt;strong&gt;Umgehen von
-Schutzfunktionen für System und Apps&lt;/strong&gt; wandert in
-&lt;strong&gt;Einstellungen › Berechtigungen&lt;/strong&gt; unter
-&lt;strong&gt;Berechtigungen bei Bedarf&lt;/strong&gt; und wird erst bei
-tatsächlichem Bedarf aktiviert – inklusive klarer
-Schritt-für-Schritt-Anleitung mit Schaltflächennamen in deiner
-Systemsprache.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Aufgeräumter Hinweis bei pausierten Audioeffekten:&lt;/strong&gt;
-Wenn lokale Audioeffekte wegen AirPlay oder des Kinomodus pausiert sind,
-beansprucht das Panel keine zusätzliche Textzeile mehr, sondern zeigt
-ein kompaktes &lt;strong&gt;Pausiert ⓘ&lt;/strong&gt;-Abzeichen direkt in der Zeile.
-Zum Lesen des Grundes einfach den Zeiger darauf halten oder klicken;
-beim Scrollen oder mit Esc schließt sich die Anzeige automatisch.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;App-Audio auf AirPlay-Lautsprechern einfacher
-steuern:&lt;/strong&gt; Sobald eine App direkt auf einen AirPlay-Lautsprecher
-geleitet wird, erscheinen App-Symbol und ein eigener Lautstärkeregler
-(auch per Scrollrad bedienbar) direkt in dieser Zeile – selbst wenn der
-Lautsprecher nicht als Hauptausgabe gewählt ist. Lautsprecher mit
-aktivem App-Audio lassen sich zudem nicht versehentlich im Kontextmenü
-ausblenden.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Schnellere Effekt-Wiederherstellung beim Wechseln von
-Lautsprecher-Kombinationen:&lt;/strong&gt; Beim Umschalten zwischen deinen
-ausgewählten Geräten reagieren &lt;strong&gt;Equalizer&lt;/strong&gt;,
-&lt;strong&gt;Kopfhörerkorrektur&lt;/strong&gt; und AU-Effekte spürbar direkter, mit
-weniger kurzer Wartezeit nach dem Wechsel.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="behoben"&gt;Behoben&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Gelegentliche Zeitüberschreitungen und Verbindungsfehler beim
-Aufwecken eines HomePod oder beim Verbinden mit AirPlay-Lautsprechern
-behoben – Wiederverbindungen laufen nun zuverlässiger.&lt;/li&gt;
-&lt;li&gt;Gelegentliches Flackern oder Zurückspringen beim Wechseln von
-Ausgabegeräten in der Menüleiste behoben, sodass jeder Wechsel sauber
-greift.&lt;/li&gt;
-&lt;li&gt;Hinweise bei pausierten Audioeffekten klarer formuliert, damit du
-auf einen Blick erkennst, ob Effekte absichtlich (wegen AirPlay oder
-Kinomodus) pausiert sind oder ein Problem vorliegt – ohne eine
-wirkungslose Schaltfläche &lt;strong&gt;Erneut versuchen&lt;/strong&gt; anzuzeigen
-(auch wenn &lt;strong&gt;Systemaudioaufnahme&lt;/strong&gt; nicht erteilt
-wurde).&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="it">&lt;h2 id="novità"&gt;Novità&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Usa i tasti volume e luminosità senza autorizzazioni extra
-su macOS 27.3+:&lt;/strong&gt; non serve più concedere &lt;strong&gt;Ignora
-protezioni di sistema e app&lt;/strong&gt; (o &lt;strong&gt;Accessibilità&lt;/strong&gt;),
-niente richieste di permessi superflue né indicatore blu fisso nella
-barra dei menu. Regola subito da tastiera il volume di più altoparlanti
-e la luminosità dello schermo. Su macOS 27.3 e versioni successive è
-attiva di default &lt;strong&gt;Senza autorizzazione (consigliato)&lt;/strong&gt;,
-mentre sulle versioni precedenti rimane &lt;strong&gt;Compatibilità
-completa&lt;/strong&gt;. Puoi cambiare in qualsiasi momento da
-&lt;strong&gt;Impostazioni › Scorciatoie › Modalità di controllo&lt;/strong&gt;,
-oppure cliccare &lt;strong&gt;Usa compatibilità completa&lt;/strong&gt; in caso di
-conflitti con altri strumenti di rimappatura dei tasti.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Attiva o disattiva separatamente Tasti volume e Tasti
-luminosità:&lt;/strong&gt; in &lt;strong&gt;Impostazioni › Scorciatoie&lt;/strong&gt; puoi
-gestire &lt;strong&gt;Tasti volume&lt;/strong&gt; e &lt;strong&gt;Tasti
-luminosità&lt;/strong&gt; in modo indipendente — ad esempio lasciando i tasti
-luminosità a BetterDisplay o MonitorControl mentre Tutti continua a
-gestire il volume, o viceversa (&lt;strong&gt;Tasti luminosità&lt;/strong&gt;
-richiede macOS 15 o successivo con &lt;strong&gt;Controllo schermi&lt;/strong&gt;
-attivo).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Nessun tasto bloccato su blocco schermo, disconnessione o
-chiusura imprevista:&lt;/strong&gt; quando blocchi il Mac, lo metti in stop,
-registri una scorciatoia o la tastiera Bluetooth si disconnette
-all’improvviso, Tutti interrompe subito la ripetizione dei tasti e li
-restituisce a macOS. Anche se Tutti si chiude in modo imprevisto, la
-tastiera torna automaticamente alla normalità e riprende senza
-interruzioni allo sblocco.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="modifiche"&gt;Modifiche&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Prima configurazione più semplice su macOS 27.3+:&lt;/strong&gt;
-la guida iniziale richiede solo &lt;strong&gt;Registrazione audio di
-sistema&lt;/strong&gt;, così puoi iniziare subito. &lt;strong&gt;Ignora protezioni
-di sistema e app&lt;/strong&gt; passa in &lt;strong&gt;Impostazioni ›
-Autorizzazioni&lt;/strong&gt; sotto &lt;strong&gt;Permessi su richiesta&lt;/strong&gt;, da
-attivare solo quando serve davvero, con una guida passo passo chiara e
-nomi dei pulsanti nella lingua del tuo sistema.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Indicatore più pulito quando gli effetti sono in
-pausa:&lt;/strong&gt; quando gli effetti audio locali vengono messi in pausa
-per AirPlay o per la modalità Cinema, il pannello non aggiunge più una
-riga di testo ma mostra un compatto badge inline &lt;strong&gt;In pausa
-ⓘ&lt;/strong&gt;. Passaci sopra il puntatore o cliccalo per leggerne il
-motivo; scorri o premi Esc per chiuderlo.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Gestione più comoda dell’audio delle app sugli altoparlanti
-AirPlay:&lt;/strong&gt; quando indirizzi un’app verso un altoparlante AirPlay,
-ora vedi subito l’icona dell’app e un cursore del volume dedicato
-(regolabile anche con la rotellina) persino se l’altoparlante non è
-selezionato come uscita principale. Gli altoparlanti che stanno
-riproducendo l’audio di un’app non rischiano più di essere nascosti per
-errore.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Effetti più rapidi quando cambi combinazione di
-altoparlanti:&lt;/strong&gt; passando tra i dispositivi selezionati,
-&lt;strong&gt;Equalizzatore&lt;/strong&gt;, &lt;strong&gt;Correzione delle cuffie&lt;/strong&gt;
-ed effetti AU riprendono in modo più scattante, riducendo la breve
-attesa dopo il cambio.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="correzioni"&gt;Correzioni&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Risolti occasionali timeout e mancati collegamenti al risveglio di
-HomePod o durante la connessione ad altoparlanti AirPlay, rendendo la
-riconnessione più stabile.&lt;/li&gt;
-&lt;li&gt;Risolti occasionali sfarfallii o ritorni indietro al cambio del
-dispositivo di uscita dalla barra dei menu, per passaggi più
-puliti.&lt;/li&gt;
-&lt;li&gt;Migliorati i messaggi quando gli effetti audio sono in pausa, così
-da capire subito se si tratta di una pausa voluta (AirPlay o modalità
-Cinema) o di un errore, nascondendo il pulsante &lt;strong&gt;Riprova&lt;/strong&gt;
-quando cliccarlo non servirebbe (anche quando manca il permesso
-&lt;strong&gt;Registrazione audio di sistema&lt;/strong&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-</description>
-            <description xml:lang="es">&lt;h2 id="novedades"&gt;Novedades&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Usa las teclas de volumen y brillo sin permisos adicionales
-en macOS 27.3+:&lt;/strong&gt; ya no hace falta activar &lt;strong&gt;Anulación de
-las protecciones del sistema y las apps&lt;/strong&gt; (ni
-&lt;strong&gt;Accesibilidad&lt;/strong&gt;), sin avisos de permisos molestos ni un
-indicador azul fijo en la barra de menús. Controla desde el primer
-momento el volumen de varios altavoces y el brillo de tus pantallas con
-el teclado. En macOS 27.3 y versiones posteriores se activa por defecto
-&lt;strong&gt;Sin permisos (recomendado)&lt;/strong&gt;, mientras que en versiones
-anteriores se usa &lt;strong&gt;Compatibilidad completa&lt;/strong&gt;. Puedes
-cambiar cuando quieras en &lt;strong&gt;Ajustes › Atajos › Modo de
-control&lt;/strong&gt;, o hacer clic en &lt;strong&gt;Usar compatibilidad
-completa&lt;/strong&gt; si entra en conflicto con otra herramienta de
-reasignación de teclas.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activa o desactiva por separado las teclas de volumen y de
-brillo:&lt;/strong&gt; en &lt;strong&gt;Ajustes › Atajos&lt;/strong&gt; puedes encender o
-apagar &lt;strong&gt;Teclas de volumen&lt;/strong&gt; y &lt;strong&gt;Teclas de
-brillo&lt;/strong&gt; de forma independiente — por ejemplo, devolver las
-teclas de brillo a BetterDisplay o MonitorControl mientras sigues
-controlando el volumen con Tutti, o al revés (&lt;strong&gt;Teclas de
-brillo&lt;/strong&gt; requiere macOS 15 o posterior con &lt;strong&gt;Control de
-pantallas&lt;/strong&gt; activado).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Sin teclas atascadas al bloquear, desconectar o cerrar
-inesperadamente:&lt;/strong&gt; al bloquear el Mac, ponerlo en reposo, grabar
-un atajo o si el teclado Bluetooth se desconecta de repente, Tutti
-detiene al instante la repetición de teclas y las devuelve a macOS.
-Incluso si Tutti se cierra de forma inesperada, el teclado vuelve a la
-normalidad por sí solo y retoma el control sin cortes al
-desbloquear.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="cambios"&gt;Cambios&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Primer arranque más sencillo en macOS 27.3+:&lt;/strong&gt; la
-configuración inicial ahora solo pide &lt;strong&gt;Grabación del audio del
-sistema&lt;/strong&gt; para que puedas empezar enseguida. &lt;strong&gt;Anulación de
-las protecciones del sistema y las apps&lt;/strong&gt; pasa a &lt;strong&gt;Permisos
-bajo demanda&lt;/strong&gt; en &lt;strong&gt;Ajustes › Permisos&lt;/strong&gt; para
-activarlo solo cuando realmente lo necesites, acompañado de una guía
-paso a paso clara con nombres de botones en el idioma de tu
-sistema.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Aviso de efectos en pausa más limpio:&lt;/strong&gt; cuando los
-efectos de audio locales se pausan temporalmente por AirPlay o el modo
-Cine, el panel ya no ocupa una línea extra de texto y muestra en su
-lugar una etiqueta compacta &lt;strong&gt;En pausa ⓘ&lt;/strong&gt;. Pasa el cursor
-por encima o haz clic para ver el motivo; desplázate o pulsa Esc para
-cerrarla.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Control más cómodo del audio de apps en altavoces
-AirPlay:&lt;/strong&gt; al dirigir una app directamente a un altavoz AirPlay,
-ahora verás su icono y un deslizador de volumen independiente
-(compatible con la rueda del ratón) incluso si el altavoz no está
-seleccionado como salida principal. Los altavoces que reproducen audio
-de una app tampoco podrán ocultarse por error.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Recuperación más rápida de los efectos al cambiar de
-altavoces:&lt;/strong&gt; al alternar entre tus dispositivos seleccionados,
-&lt;strong&gt;Ecualizador&lt;/strong&gt;, &lt;strong&gt;Corrección de auriculares&lt;/strong&gt;
-y los efectos AU responden con más agilidad, reduciendo la breve espera
-tras el cambio.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="correcciones"&gt;Correcciones&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Se corrigieron los tiempos de espera agotados y fallos ocasionales
-al despertar un HomePod o conectar altavoces AirPlay, haciendo que las
-reconexiones sean más estables.&lt;/li&gt;
-&lt;li&gt;Se corrigieron parpadeos o retrocesos ocasionales al cambiar el
-dispositivo de salida desde la barra de menús, para que el cambio sea
-más directo.&lt;/li&gt;
-&lt;li&gt;Se mejoraron los textos cuando los efectos de audio están en pausa
-para distinguir de un vistazo si se pausaron a propósito (AirPlay o modo
-Cine) o por un fallo, ocultando el botón &lt;strong&gt;Reintentar&lt;/strong&gt;
-cuando pulsarlo no ayuda (incluido cuando falta el permiso de
-&lt;strong&gt;Grabación del audio del sistema&lt;/strong&gt;).&lt;/li&gt;
 &lt;/ul&gt;
 </description>
         </item>
