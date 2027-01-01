@@ -33,7 +33,7 @@ Click the menu bar icon, select one or more outputs to play together, and adjust
 
 ## What Tutti does
 
-- **Multi-output & AirPlay / HomePod:** Play across local speakers, headphones, and AirPlay 2 / HomePod (stereo pairs, home theater, Apple TV, password-protected speakers, and free HomePod Sound Glow on audioOS 27.2+). Pro adds 2.0 stereo split and automatic microphone Latency Calibration with ±1 ms fine-tuning.
+- **Multi-output & AirPlay / HomePod:** Play across local speakers, headphones, and AirPlay 2 / HomePod (stereo pairs, home theater, Apple TV, password-protected speakers, free HomePod Sound Glow on audioOS 27.2+, and per-output Volume Limit with Volume Cap & Fixed Volume). Pro adds 2.0 stereo split and automatic microphone Latency Calibration with ±1 ms fine-tuning.
 - **Per-app volume, routing & effects:** Per-app volume, Turbo boost, and App Route to local or AirPlay / HomePod outputs are free. Pro adds per-app EQ, left/right balance, and Audio Units with automatic crash quarantine.
 - **Output tuning & recording (Pro):** Per-output 6-band EQ, offline headphone correction, ordered Audio Unit chains, plus Input Mix (stereo) and Split Input (4-channel) for recording.
 - **Display control (macOS 15+):** Brightness, resolution, refresh rate, existing HiDPI modes, main display, temporary secondary-display disconnection, and Disable Hardware Control (DDC) with automatic software-dimming fallback (free); Pro adds Brightness Upscaling on eligible displays.
@@ -46,7 +46,7 @@ Explore the [interactive demo](https://tutti.barrybarrywu.com/), [menu bar icon 
 
 ## Free & Pro
 
-- **Free, no time limit:** Multi-output playback (including AirPlay 2 / HomePod and Sound Glow), per-app volume, Turbo boost, App Route, Audio Guard, display brightness and modes, temporary secondary-display disconnection, DDC software-dimming fallback, Keep Awake, Timed Actions, and read-only CLI & MCP (plus manual `keep-awake` and `countdown`).
+- **Free, no time limit:** Multi-output playback (including AirPlay 2 / HomePod and Sound Glow), per-output Volume Limit (Volume Cap & Fixed Volume), per-app volume, Turbo boost, App Route, Audio Guard, display brightness and modes, temporary secondary-display disconnection, DDC software-dimming fallback, Keep Awake, Timed Actions, and read-only CLI & MCP (plus manual `keep-awake` and `countdown`).
 - **Pro — one-time purchase (US$19.99 / 1 Mac, US$34.99 / 2 Macs, tax included, 7-day trial, 14-day refund):** Combined audio + display Presets & Scene Automations, per-app and output EQ, offline headphone correction, Audio Units, 2.0 stereo split, automatic Latency Calibration, Input Mix / Split Input, Brightness Upscaling, hardware controllers (iPhone Remote, MIDI, Stream Deck, Raycast, Shortcuts), and write/control CLI & MCP. Free features keep working after the trial, and 2.x updates are free.
 
 Tutti Remote is free to download on iPhone; controlling your Mac requires Tutti Pro. [Compare plans and get Pro](https://tutti.barrybarrywu.com/#pricing).

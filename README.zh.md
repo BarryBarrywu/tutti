@@ -33,7 +33,7 @@ brew install --cask brewforge/extras/tutti
 
 ## Tutti 可以做什么
 
-- **多设备同播与 AirPlay / HomePod：** 本地多设备同播，以及 AirPlay 2 与 HomePod（含立体声对、家庭影院、Apple TV、密码保护音箱与免费 HomePod 声音光晕）；Pro 增 2.0 立体声拆分与麦克风自动延迟校准（±1 ms 微调）。
+- **多设备同播与 AirPlay / HomePod：** 本地多设备同播、逐设备音量限制（音量上限与固定音量，免费），以及 AirPlay 2 与 HomePod（含立体声对、家庭影院、Apple TV、密码保护音箱与免费 HomePod 声音光晕）；Pro 增 2.0 立体声拆分与麦克风自动延迟校准（±1 ms 微调）。
 - **单应用音量、路由与效果：** 单应用音量、Turbo 增益与应用路由免费（支持本地音箱、耳机及 AirPlay / HomePod）；Pro 增单应用 EQ、左右平衡与 Audio Unit（含崩溃自动隔离）。
 - **输出调音与录音混音（Pro）：** 逐输出 6 段 EQ、离线耳机校正、可排序 Audio Unit 效果链，以及录音用 Input Mix（立体声）与 Split Input（4 通道）。
 - **显示器控制（macOS 15+）：** 亮度、分辨率/刷新率、现有 HiDPI 模式、主屏选择、副屏临时停用、停用硬件控制 (DDC) 与自动软件调暗回退（免费）；Pro 增符合条件屏幕的亮度增益。
@@ -46,7 +46,7 @@ AI 助手可通过 [Agent 接入指南](https://raw.githubusercontent.com/BarryB
 
 ## 免费与 Pro
 
-- **免费，不限使用时间：** 核心多设备同播（含 AirPlay 2 / HomePod 与声音光晕）、单应用音量/Turbo 增益/应用路由、音频守护、显示器亮度/显示模式/副屏临时停用/DDC 软件调暗回退、保持唤醒与定时执行，以及只读 CLI & MCP（含手动 `keep-awake` 与 `countdown`）。
+- **免费，不限使用时间：** 核心多设备同播（含 AirPlay 2 / HomePod 与声音光晕）、逐设备音量限制（音量上限与固定音量）、单应用音量/Turbo 增益/应用路由、音频守护、显示器亮度/显示模式/副屏临时停用/DDC 软件调暗回退、保持唤醒与定时执行，以及只读 CLI & MCP（含手动 `keep-awake` 与 `countdown`）。
 - **Pro — 一次买断（单份 US$19.99 / 1 台 Mac，两份 US$34.99 / 2 台 Mac，含税，7 天试用，14 天退款）：** 音画联合预设与场景自动化、应用/输出 EQ、离线耳机校正与 Audio Unit、2.0 立体声拆分与自动延迟校准、Input Mix / Split Input、屏幕亮度增益、实体控制器（iPhone 遥控、MIDI、Stream Deck、Raycast、快捷指令）与写控制 CLI & MCP。试用结束免费功能继续可用；2.x 免费更新。
 
 Tutti Remote 的 iPhone App 免费下载，遥控 Mac 需要 Mac 端 Tutti Pro。[比较权益与购买 Pro](https://tutti.barrybarrywu.com/zh/#pricing)。
